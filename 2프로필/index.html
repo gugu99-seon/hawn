@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f0">
+  <title>박선환 | Portfolio</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.js"></script>
+  <script defer src="js/vendor/jquery-3.7.1.min.js"></script>
+  <script defer src="js/vendor/gsap-3.13.0.min.js"></script>
+  <script defer src="js/vendor/ScrollTrigger-3.13.0.min.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body id="top">
+  <div class="loading-screen" role="status" aria-label="페이지 로딩 중" hidden>
+    <div class="loading-art" aria-hidden="true">
+      <img class="loading-halo" src="image/loading-halo.svg" width="752" height="752" alt="">
+      <img class="loading-ring" src="image/loading-ring.svg" width="542" height="542" alt="">
+      <div class="loading-orbit">
+        <img class="loading-dot" src="image/loading-dot.svg" width="22" height="22" alt="">
+      </div>
+    </div>
+    <p class="loading-label" aria-hidden="true"><strong><span>L</span><span>O</span><span>A</span><span>D</span><span>I</span><span>N</span><span>G</span></strong><span>.</span><span>.</span><span>.</span></p>
+  </div>
+  <script>
+    (() => {
+      const screen = document.querySelector('.loading-screen');
+      const motion = matchMedia('(prefers-reduced-motion: no-preference)');
+      const letters = screen.querySelectorAll('.loading-label span');
+      screen.hidden = false;
+
+      if (motion.matches && screen.animate) {
+        letters.forEach((letter, index) => {
+          const frames = [];
+          [0, 1500, 3000, 4500].forEach((start, wave) => {
+            const delay = start + index * (wave === 0 ? 133.66333 : 120.296997);
+            const duration = wave === 0 ? 297.03 : 267.327;
+            frames.push(
+              { offset: delay / 6000, transform: 'translateY(0)', easing: 'ease-in-out' },
+              { offset: (delay + duration / 2) / 6000, transform: 'translateY(22px)', easing: 'ease-in-out' },
+              { offset: (delay + duration) / 6000, transform: 'translateY(0)' }
+            );
+          });
+          frames.push({ offset: 1, transform: 'translateY(0)' });
+          letter.animate(frames, { duration: 6000, iterations: Infinity });
+        });
+      }
+
+      window.portfolioReady = new Promise(resolve => {
+        window.addEventListener('load', async () => {
+          await new Promise(resolveDelay => window.setTimeout(resolveDelay, 3000));
+          if (motion.matches && screen.animate) {
+            await screen.animate([{ opacity: 1 }, { opacity: 0 }], {
+              duration: 240, easing: 'ease-out', fill: 'forwards'
+            }).finished;
+          }
+          screen.hidden = true;
+          resolve();
+        }, { once: true });
+      });
+    })();
+  </script>
+  <div class="page">
+    <header class="header">
+      <a class="wordmark" href="#top">HAWN</a>
+      <nav aria-label="주 메뉴">
+        <a href="#about">ABOUT</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="portfolio-title" data-reveal-group>
+        <div class="hero-art">
+          <img src="image/figma-img01CoverLatestBackgroundImage.png" alt="" fetchpriority="high">
+        </div>
+        <div class="hero-copy">
+          <p class="hero-year" data-text-reveal>2026–2027</p>
+          <p class="hero-name" data-text-reveal>PARK SEON HAWN</p>
+          <h1 id="portfolio-title" data-text-reveal>PORTFOLIO</h1>
+          <p class="hero-description" data-text-reveal>일상에 새로운 리듬을 더하는<br>UI/UX · WEB · CONTENT DESIGNER</p>
+        </div>
+        <a class="explore" href="#about">EXPLORE ↓</a>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title" data-reveal-group>
+        <img class="about-ribbon" src="image/figma-img11.png" alt="">
+        <img class="about-arcs" src="image/figma-imgDecorExpandingArcsAbout.svg" alt="">
+        <div class="about-intro">
+          <h2 id="about-title" data-text-reveal>Keep going.</h2>
+          <p class="intro-lead" data-text-reveal>맡은 일에 끝까지 책임을 다하는</p>
+          <p class="intro-name" data-text-reveal>디자이너 <strong>박선환</strong>입니다.</p>
+        </div>
+        <div class="about-details">
+          <figure class="portrait">
+            <img src="image/figma-img.png" alt="박선환 프로필 사진">
+          </figure>
+          <dl class="profile-data">
+            <div><dt>EDUCATION</dt><dd>고등학교 졸업<br>AI 기반 UIUX 웹디자인·웹퍼블리셔 과정</dd></div>
+            <div><dt>CAREER</dt><dd>000 · 2000.0 — 2000.0<br>000 · 2000.0 — 2000.0</dd></div>
+            <div><dt>SKILLS</dt><dd>Figma · Photoshop · Illustrator · InDesign<br>HTML · CSS · JavaScript · PowerPoint</dd></div>
+            <div><dt>CONTACT</dt><dd>EMAIL&nbsp; OOO / PHONE&nbsp; OOO</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="projects" id="projects" aria-labelledby="projects-title">
+        <img class="projects-ribbon" src="image/figma-img01LeftGreenRibbon1.png" alt="">
+        <h2 id="projects-title" data-text-reveal>projects</h2>
+        <div class="project-viewport" tabindex="0" role="region" aria-label="프로젝트 목업">
+          <ul class="project-track">
+            <li class="project-card">
+              <div class="back">
+                <button type="button" class="WEBSITE">WEBSITE</button>
+                <button type="button" class="PROCESS">PROCESS</button>
+                <button type="button" class="PDF">PDF</button>
+              </div>
+              <img class="project-cover" src="image/figma-imgComputerMockup11.png" alt="모니터에 표시된 포트폴리오 표지">
+              <p class="project-status">PORTFOLIO / 진행 중</p>
+              <div class="project-caption"><p>PORTFOLIO DESIGN</p><h3>프로필 디자인</h3></div>
+            </li>
+            <li class="project-card">
+              <img class="project-desktop" src="image/figma-imgView11.png" alt="COMMONDEN 데스크톱 브랜딩 목업">
+              <p class="project-status">BRANDING / 진행 중</p>
+              <div class="project-caption"><p>BRANDING</p><h3>COMMONDEN</h3></div>
+            </li>
+            <li class="project-card">
+              <img class="project-mobile" src="image/figma-img41.png" alt="COMMONDEN UIUX 목업">
+              <p class="project-status">UIUX / 진행 중</p>
+              <div class="project-caption"><p>UIUX</p><h3>COMMONDEN</h3></div>
+            </li>
+          </ul>
+        </div>
+        <p class="project-hint">← <span id="project-current">01</span> / 03 → <span>SCROLL TO EXPLORE</span></p>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact" data-reveal-group>
+      <img class="footer-art" src="image/figma-imgFooterBackimg11.png" alt="">
+      <h2 data-text-reveal>STAY CURIOUS.</h2>
+      <p class="footer-message" data-text-reveal>익숙한 길을 벗어나, <span class="footer-emphasis">나만의 길</span>을 그려가다.</p>
+      <p class="footer-contact" data-text-reveal>PARK SEON HAWN · PORTFOLIO <span>CONTACT · OOO / OOO</span></p>
+      <small data-text-reveal>© 2026 PARK SEON HAWN. ALL RIGHTS RESERVED.</small>
+    </footer>
+  </div>
+</body>
+</html>
