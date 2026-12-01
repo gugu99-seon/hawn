@@ -11,8 +11,23 @@ $(document).ready(function() {
 });
 
 $(".popup-img").click(function() {
-  if () {
-    
+  if (num % 2 == 0) {
+    $().메서드();
   }
-  $("")
+  else {
+    $().메서드();
+  }
+});
+
+
+$(document).ready(function () {
+  $(".web-btn").click(function () {
+    const num = 4;
+
+    if (num % 2 === 0) {
+      $(".project-popup").addClass("active");
+    } else {
+      $(".project-popup").removeClass("active");
+    }
+  });
 });

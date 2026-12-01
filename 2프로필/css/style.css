@@ -494,7 +494,7 @@ a[data-text-reveal]:focus-visible .reveal-letter {
   gap: 20px;
 }
 .project-popup.active {
-  display: bock;
+  display: block;
 }
 .pj-top-box {
   display: flex;
