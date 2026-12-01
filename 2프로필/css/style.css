@@ -481,7 +481,7 @@ a[data-text-reveal]:focus-visible .reveal-letter {
   box-sizing: border-box;
   max-width: calc(100% - 32px);
   max-height: calc(100dvh - 32px);
-  padding: 24px;
+  padding: 80px;
   overflow: auto;
   border: 1px solid #333;
   background: #FFF;

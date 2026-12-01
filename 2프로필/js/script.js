@@ -1,11 +1,11 @@
 $(document).ready(function() {
   $(".web-btn").click(function(){
-    $(".project-popub").addClass("active")
+    $(".project-popup").addClass("active")
   })
 });
 
 $(document).ready(function() {
-  $(".web-btn").click(function(){
-    $(".project-popub").removeClass("active")
+  $(".popup-close").click(function(){
+    $(".project-popup").removeClass("active")
   })
 });
