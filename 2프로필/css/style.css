@@ -475,9 +475,7 @@ a[data-text-reveal]:focus-visible .reveal-letter {
   top: -5%;
 }
 .project-popup {
-  display: block;
-  justify-content: end;
-  align-items: flex-start;
+  display: none;
   width: 1440px;
   height: 1000px;
   box-sizing: border-box;
@@ -491,10 +489,13 @@ a[data-text-reveal]:focus-visible .reveal-letter {
   top: 50%; left: 50%;
   transform: translate(-50%, -50%);
   z-index: 2000;
-  gap: 20px;
-}
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-end;
+  gap: 20px;}
+
 .project-popup.active {
-  display: block;
+  display: flex;
 }
 .pj-top-box {
   display: flex;
@@ -506,7 +507,7 @@ a[data-text-reveal]:focus-visible .reveal-letter {
   width: 100%;
   background-color: #f1f1f1;
 }
-.pj-img:hover {
+.popup-img:hover {
   font-weight: 700;
 }
 .pj-img-box.active {

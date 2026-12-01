@@ -22,10 +22,9 @@ $(".popup-img").click(function() {
 
 $(document).ready(function () {
   $(".web-btn").click(function () {
-    const num = 4;
-
     if (num % 2 === 0) {
       $(".project-popup").addClass("active");
+
     } else {
       $(".project-popup").removeClass("active");
     }
