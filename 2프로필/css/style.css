@@ -475,7 +475,9 @@ a[data-text-reveal]:focus-visible .reveal-letter {
   top: -5%;
 }
 .project-popup {
-  display: none;
+  display: block;
+  justify-content: end;
+  align-items: flex-start;
   width: 1440px;
   height: 1000px;
   box-sizing: border-box;
@@ -489,11 +491,27 @@ a[data-text-reveal]:focus-visible .reveal-letter {
   top: 50%; left: 50%;
   transform: translate(-50%, -50%);
   z-index: 2000;
+  gap: 20px;
 }
 .project-popup.active {
+  display: bock;
+}
+.pj-top-box {
+  display: flex;
+  align-items: center;
+}
+.pj-img-box {
+  display: none;
+  flex-grow: 1;
+  width: 100%;
+  background-color: #f1f1f1;
+}
+.pj-img:hover {
+  font-weight: 700;
+}
+.pj-img-box.active {
   display: block;
 }
-
 .popup-close {
   position: absolute;
   top: 24px;

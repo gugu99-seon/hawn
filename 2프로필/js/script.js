@@ -9,3 +9,10 @@ $(document).ready(function() {
     $(".project-popup").removeClass("active")
   })
 });
+
+$(".popup-img").click(function() {
+  if () {
+    
+  }
+  $("")
+});
