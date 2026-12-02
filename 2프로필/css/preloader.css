@@ -16,7 +16,7 @@
 }
 .loading-screen[hidden], .loading-screen [hidden] { display: none; }
 html.is-preloading, html.is-preloading body { overflow: hidden; }
-.preloader-surface, .preloader-cover, .preloader-cover-half { position: absolute; inset: 0; }
+.preloader-surface, .preloader-cover { position: absolute; inset: 0; }
 .preloader-surface { background: var(--loader-paper); }
 .preloader-stage {
   position: absolute;
@@ -51,10 +51,7 @@ html.is-preloading, html.is-preloading body { overflow: hidden; }
 .preloader-variation-caption { position: absolute; top: 738px; left: 160px; width: 1120px; font-size: 24px; letter-spacing: -.015em; }
 /* 4. 커버 원본은 고정 크기, 부모 축척으로 뷰포트에 맞춰 수렴점을 유지합니다. */
 .preloader-cover { will-change: clip-path; }
-.preloader-cover-half { overflow: hidden; will-change: clip-path; }
-.preloader-cover-half img { position: absolute; top: 0; left: 0; max-width: none; transform-origin: top left; transform: scale(var(--cover-scale-x, 1), var(--cover-scale-y, 1)); }
-.preloader-cover-top { clip-path: polygon(0 0, 100% 0, 100% 50.05%, 0 50.05%); }
-.preloader-cover-bottom { clip-path: polygon(0 49.95%, 100% 49.95%, 100% 100%, 0 100%); }
+.preloader-cover img { position: absolute; top: 0; left: 0; max-width: none; transform-origin: top left; transform: scale(var(--cover-scale-x, 1), var(--cover-scale-y, 1)); }
 .preloader-guides { position: absolute; inset: clamp(24px, 4.444vw, 64px); pointer-events: none; }
 .preloader-guides i { position: absolute; width: 24px; height: 24px; border: solid #d7d9d1; opacity: .6; }
 .preloader-guides i:nth-child(1) { top: 0; left: 0; border-width: 1px 0 0 1px; }
@@ -65,9 +62,9 @@ html.is-preloading, html.is-preloading body { overflow: hidden; }
   .preloader-title { margin-top: 22px; margin-bottom: 24px; }
   .preloader-progress-labels { font-size: 12px; }
   .preloader-palette { margin-top: 24px; }
-  .preloader-variation-caption { font-size: 36px; }
+  .preloader-variation-caption { font-size: 28px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .preloader-title span { clip-path: none; }
-  .preloader-panel, .preloader-cover, .preloader-cover-half { will-change: auto; }
+  .preloader-panel, .preloader-cover { will-change: auto; }
 }

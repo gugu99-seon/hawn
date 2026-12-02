@@ -20,7 +20,8 @@
     new Promise(resolve => window.addEventListener('load', resolve, { once: true }));
 
   function resize() {
-    screen.style.setProperty('--ornament-scale', Math.min(1, innerWidth / 1440, innerHeight / 900));
+    const ornamentWidth = innerWidth <= 600 ? (innerWidth - 48) / 650 : innerWidth / 1440;
+    screen.style.setProperty('--ornament-scale', Math.min(1, ornamentWidth, innerHeight / 900));
     screen.style.setProperty('--cover-scale-x', innerWidth / 1440);
     screen.style.setProperty('--cover-scale-y', innerHeight / 900);
   }
@@ -156,20 +157,15 @@
     cover.style.clipPath = 'none';
     if (!motion.matches) await wait(160);
 
-    // 4b. Full Cover 아래의 기존 Hero 모션을 시작하고, 위/아래 마스크를 0.8초간 벌립니다.
+    // 4b. Full Cover 아래의 기존 Hero 모션을 시작하고, V형 구멍을 0.8초간 벌립니다.
+    // evenodd: 바깥 사각형에서 좌측 중앙의 삼각형을 빼므로 오른쪽은 틈이 닿기 전까지 유지됩니다.
     // Hero는 기존 DOM 그대로 사용하므로 중간 화면 교체나 배경 깜빡임이 없습니다.
     screen.dataset.stage = 'reveal';
     resolveReady();
-    await Promise.all([
-      animate(screen.querySelector('.preloader-cover-top'), [
-        { clipPath: 'polygon(0 0, 100% 0, 100% 50.05%, 0 50.05%)' },
-        { clipPath: 'polygon(0 0, 100% 0, 100% 0%, 0 -50%)' }
-      ], { duration: 800, easing: 'cubic-bezier(.65, 0, .35, 1)' }),
-      animate(screen.querySelector('.preloader-cover-bottom'), [
-        { clipPath: 'polygon(0 49.95%, 100% 49.95%, 100% 100%, 0 100%)' },
-        { clipPath: 'polygon(0 150%, 100% 100%, 100% 100%, 0 100%)' }
-      ], { duration: 800, easing: 'cubic-bezier(.65, 0, .35, 1)' })
-    ]);
+    await animate(cover, [
+      { clipPath: 'polygon(evenodd, 0 0, 100% 0, 100% 100%, 0 100%, 0 0, 0 50%, 0 50%, 0 50%, 0 50%, 0 50%, 0 0)' },
+      { clipPath: 'polygon(evenodd, 0 0, 100% 0, 100% 100%, 0 100%, 0 0, 0 50%, 0 -50%, 200% 50%, 0 150%, 0 50%, 0 0)' }
+    ], { duration: 800, easing: 'cubic-bezier(.65, 0, .35, 1)' });
     cleanup();
   }
 
