@@ -1,0 +1,91 @@
+- generic [active] [ref=e1]:
+  - status "포트폴리오 준비 중" [ref=e2]:
+    - generic [aria-hidden] [ref=e4]:
+      - paragraph [ref=e5]: Beyond with Hawn
+      - paragraph [ref=e6]:
+        - generic [ref=e7]: PORTFOLIO
+      - paragraph [ref=e8]: Curiosity shapes possibilities.
+  - generic [ref=e14]:
+    - banner [ref=e15]:
+      - link "HAWN" [ref=e16] [cursor=pointer]:
+        - /url: "#top"
+      - navigation "주 메뉴" [ref=e17]:
+        - link "ABOUT" [ref=e18] [cursor=pointer]:
+          - /url: "#about"
+        - link "PROJECTS" [ref=e19] [cursor=pointer]:
+          - /url: "#projects"
+        - link "CONTACT" [ref=e20] [cursor=pointer]:
+          - /url: "#contact"
+    - main [ref=e21]:
+      - region "PORTFOLIO" [ref=e22]:
+        - generic [ref=e24]:
+          - paragraph [ref=e25]: 2026–2027
+          - paragraph [ref=e26]: PARK SEON HAWN
+          - heading "PORTFOLIO" [level=1] [ref=e27]
+          - paragraph [ref=e28]: 일상에 새로운 리듬을 더하는UI/UX · WEB · CONTENT DESIGNER
+        - link "EXPLORE ↓" [ref=e29] [cursor=pointer]:
+          - /url: "#about"
+      - region "Keep going." [ref=e30]:
+        - generic [ref=e31]:
+          - heading "Keep going." [level=2] [ref=e32]
+          - paragraph [ref=e33]: 맡은 일에 끝까지 책임을 다하는
+          - paragraph [ref=e34]:
+            - text: 디자이너
+            - strong [ref=e35]: 박선환
+            - text: 입니다.
+        - generic [ref=e36]:
+          - figure [ref=e37]:
+            - img "박선환 프로필 사진" [ref=e38]
+          - generic [ref=e39]:
+            - generic [ref=e40]:
+              - term [ref=e41]: EDUCATION
+              - definition [ref=e42]: 고등학교 졸업AI 기반 UIUX 웹디자인·웹퍼블리셔 과정
+            - generic [ref=e43]:
+              - term [ref=e44]: CAREER
+              - definition [ref=e45]: 000 · 2000.0 — 2000.0000 · 2000.0 — 2000.0
+            - generic [ref=e46]:
+              - term [ref=e47]: SKILLS
+              - definition [ref=e48]: Figma · Photoshop · Illustrator · InDesignHTML · CSS · JavaScript · PowerPoint
+            - generic [ref=e49]:
+              - term [ref=e50]: CONTACT
+              - definition [ref=e51]: EMAIL OOO / PHONE OOO
+      - region "projects" [ref=e52]:
+        - heading "projects" [level=2] [ref=e53]
+        - region "프로젝트 목업" [ref=e54]:
+          - list [ref=e55]:
+            - listitem [ref=e56]:
+              - generic [ref=e57]:
+                - button "WEPSITE" [ref=e58]
+                - button "PROCESS" [ref=e59]
+                - button "PDF" [ref=e60]
+              - img "모니터에 표시된 포트폴리오 표지" [ref=e61]
+              - paragraph [ref=e62]: PORTFOLIO / 진행 중
+              - generic [ref=e63]:
+                - paragraph [ref=e64]: PORTFOLIO DESIGN
+                - heading "프로필 디자인" [level=3] [ref=e65]
+            - listitem [ref=e66]:
+              - generic [ref=e67]:
+                - button "WEPSITE" [ref=e68]
+                - button "PROCESS" [ref=e69]
+                - button "PDF" [ref=e70]
+              - img "COMMONDEN 데스크톱 브랜딩 목업" [ref=e71]
+              - paragraph [ref=e72]: BRANDING / 진행 중
+              - generic [ref=e73]:
+                - paragraph [ref=e74]: BRANDING
+                - heading "COMMONDEN" [level=3] [ref=e75]
+            - listitem [ref=e76]:
+              - generic [ref=e77]:
+                - button "WEPSITE" [ref=e78]
+                - button "PROCESS" [ref=e79]
+                - button "PDF" [ref=e80]
+              - img "COMMONDEN UIUX 목업" [ref=e81]
+              - paragraph [ref=e82]: UIUX / 진행 중
+              - generic [ref=e83]:
+                - paragraph [ref=e84]: UIUX
+                - heading "COMMONDEN" [level=3] [ref=e85]
+        - paragraph [ref=e86]: ← 01 / 03 → SCROLL TO EXPLORE
+    - contentinfo [ref=e87]:
+      - heading "STAY CURIOUS." [level=2] [ref=e88]
+      - paragraph [ref=e89]: 익숙한 길을 벗어나, 나만의 길을 그려가다.
+      - paragraph [ref=e90]: PARK SEON HAWN · PORTFOLIO CONTACT · OOO / OOO
+      - generic [ref=e91]: © 2026 PARK SEON HAWN. ALL RIGHTS RESERVED.

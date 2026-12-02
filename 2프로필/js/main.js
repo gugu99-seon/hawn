@@ -10,7 +10,7 @@
     const media = gsap.matchMedia();
     const projects = document.querySelector('.projects');
     const viewport = projects.querySelector('.project-viewport');
-    const track = projects.querySelector('.project-list');
+    const track = projects.querySelector('.project-track');
     const cards = Array.from(track.querySelectorAll(':scope > .project-card'));
     const $current = $('#project-current');
 
