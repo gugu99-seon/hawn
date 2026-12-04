@@ -1,0 +1,348 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e2]:
+    - list:
+      - listitem:
+        - link "주메뉴 바로가기":
+          - /url: "#gnb"
+      - listitem:
+        - link "본문 바로가기":
+          - /url: "#ct"
+      - listitem:
+        - link "하단 정보 바로가기":
+          - /url: "#ft"
+    - navigation "건양사이버대학교 사이트" [ref=f4e3]:
+      - link "입학지원센터" [ref=f4e4] [cursor=pointer]:
+        - /url: /
+      - link "대표홈페이지" [ref=f4e5] [cursor=pointer]:
+        - /url: https://www.kycu.ac.kr/kor.do
+      - link "대학원홈페이지" [ref=f4e6] [cursor=pointer]:
+        - /url: https://www.kycu.ac.kr/grad.do
+      - link "시간제(이론·실습)" [ref=f4e7] [cursor=pointer]:
+        - /url: https://parttime.kycu.ac.kr
+    - paragraph [ref=f4e8]:
+      - link "사이버대학교, 건양이답이다. 취업의 인큐베이터 | 창업의 엑셀러레이터" [ref=f4e9] [cursor=pointer]:
+        - /url: https://go.kycu.ac.kr/kycu/why-kycu
+        - generic [ref=f4e10]: 사이버대학교, 건양이답이다.
+        - generic [ref=f4e11]: 취업의 인큐베이터 | 창업의 엑셀러레이터
+    - navigation "관련 기관" [ref=f4e13]:
+      - link "평생교육원" [ref=f4e14] [cursor=pointer]:
+        - /url: https://edu.kycu.ac.kr/main/index.jsp
+      - link "재단" [ref=f4e15] [cursor=pointer]:
+        - /url: http://www.kycu.ac.kr/kyedu_foundation.do
+  - banner [ref=f4e16]:
+    - link "입학지원센터" [ref=f4e18] [cursor=pointer]:
+      - /url: /
+    - navigation "주메뉴" [ref=f4e19]:
+      - list [ref=f4e20]:
+        - listitem [ref=f4e21]:
+          - link "입학안내" [ref=f4e22] [cursor=pointer]:
+            - /url: /admission/notice
+        - listitem [ref=f4e23]:
+          - link "신입학" [ref=f4e24] [cursor=pointer]:
+            - /url: /freshman/general
+        - listitem [ref=f4e25]:
+          - link "편입학" [ref=f4e26] [cursor=pointer]:
+            - /url: /transfer/general
+        - listitem [ref=f4e27]:
+          - link "입학상담실" [ref=f4e28] [cursor=pointer]:
+            - /url: /counsel/qna
+        - listitem [ref=f4e29]:
+          - link "학과소개" [ref=f4e30] [cursor=pointer]:
+            - /url: /major/social-welfare
+        - listitem [ref=f4e31]:
+          - link "NO1. KYCU" [ref=f4e32] [cursor=pointer]:
+            - /url: /kycu/why-kycu
+    - generic [ref=f4e33]:
+      - generic [ref=f4e34]:
+        - link "나의지원관리" [ref=f4e35] [cursor=pointer]:
+          - /url: https://lms.kycu.ac.kr/ipsi/login_link.php
+        - link "지원서 작성하기" [ref=f4e36] [cursor=pointer]:
+          - /url: /apply
+      - button "전체메뉴 열기" [ref=f4e37] [cursor=pointer]
+  - complementary [ref=f4e39]:
+    - navigation "빠른 메뉴" [ref=f4e40]:
+      - list [ref=f4e41]:
+        - listitem [ref=f4e42]:
+          - link "지원서작성" [ref=f4e43] [cursor=pointer]:
+            - /url: /apply
+        - listitem [ref=f4e45]:
+          - link "전화상담" [ref=f4e46] [cursor=pointer]:
+            - /url: tel:1899-3330
+        - listitem [ref=f4e48]:
+          - link "카톡상담" [ref=f4e49] [cursor=pointer]:
+            - /url: https://pf.kakao.com/_ksPxoxj
+        - listitem [ref=f4e51]:
+          - link "협약신청" [ref=f4e52] [cursor=pointer]:
+            - /url: https://lms.kycu.ac.kr/local/agreement/req2.php
+  - main [ref=f4e54]:
+    - heading "입학지원센터" [level=1] [ref=f4e55]
+    - generic [ref=f4e56]:
+      - heading "모집 안내" [level=2] [ref=f4e57]
+      - generic [ref=f4e58]:
+        - generic [ref=f4e59]:
+          - generic [ref=f4e60]:
+            - generic [ref=f4e62]:
+              - paragraph [ref=f4e63]: 2027학년도 전기 1차 신·편입 모집 안내
+              - paragraph [ref=f4e64]: "일정: 26. 12. 1.(화)~27. 1. 13.(수)"
+            - generic [ref=f4e66]:
+              - generic [ref=f4e67]:
+                - strong [ref=f4e68]: 합격자 발표
+                - generic [ref=f4e69]: 27. 1. 19.(화) 14:00
+              - generic [ref=f4e70]:
+                - strong [ref=f4e71]: 등록 기간
+                - generic [ref=f4e72]: 1. 19.(화) 14:00 - 1. 21.(목) 17:00
+              - generic [ref=f4e73]:
+                - strong [ref=f4e74]: 개강
+                - generic [ref=f4e75]: 27. 3. 2(화)
+            - generic [ref=f4e76]:
+              - link "모집요강 확인하기" [ref=f4e77] [cursor=pointer]:
+                - /url: https://go.kycu.ac.kr/admission/notice/5uPe7MhzNQ
+              - link "원서접수 바로가기" [ref=f4e78] [cursor=pointer]:
+                - /url: /apply
+          - generic [ref=f4e80]:
+            - generic [ref=f4e81]:
+              - group "1 / 2" [ref=f4e82]:
+                - generic [ref=f4e84]:
+                  - paragraph [ref=f4e85]: KYCU NO.1
+                  - paragraph [ref=f4e86]:
+                    - strong [ref=f4e87]: 국내 최고 학업 유지율
+                  - paragraph [ref=f4e88]: 91.7%
+              - group "2 / 2":
+                - generic:
+                  - generic:
+                    - paragraph: KYCU NO.1
+                    - paragraph:
+                      - strong: 브랜드평판 비수도권
+                    - paragraph: 1위
+            - link "자세히보기 →" [ref=f4e91] [cursor=pointer]:
+              - /url: /kycu/why-kycu
+        - generic [ref=f4e95]:
+          - generic [ref=f4e96]:
+            - group "1 / 4" [ref=f4e97]
+            - group "2 / 4" [ref=f4e99]
+            - group "3 / 4" [ref=f4e101]
+            - group "4 / 4" [ref=f4e103]
+          - generic [ref=f4e106]:
+            - generic [ref=f4e107]:
+              - generic [ref=f4e108]: "1"
+              - text: /
+              - generic [ref=f4e109]: "4"
+            - button "자동 재생 정지" [ref=f4e110] [cursor=pointer]
+    - generic [ref=f4e114]:
+      - heading "입학 소식" [level=2] [ref=f4e115]
+      - generic [ref=f4e116]:
+        - generic [ref=f4e117]:
+          - navigation [ref=f4e118]:
+            - tablist [ref=f4e119]:
+              - link "입학공지" [ref=f4e120] [cursor=pointer]:
+                - /url: "#bbs-noti"
+              - link "입학 Q&A" [ref=f4e121] [cursor=pointer]:
+                - /url: "#bbs-qna"
+              - link "입학 FAQ" [ref=f4e122] [cursor=pointer]:
+                - /url: "#bbs-faq"
+              - link "언론보도" [ref=f4e123] [cursor=pointer]:
+                - /url: "#bbs-press"
+          - tabpanel [ref=f4e125]:
+            - link "더 보기" [ref=f4e126] [cursor=pointer]:
+              - /url: /admission/notice
+            - list [ref=f4e129]:
+              - listitem [ref=f4e130]:
+                - link "중요 한눈에 보는 2027학년도 전기 신·편입생 모집 안내 26.11.12" [ref=f4e131] [cursor=pointer]:
+                  - /url: /admission/notice/5uPe7MhzNQ
+                  - generic [ref=f4e132]: 중요
+                  - strong [ref=f4e133]: 한눈에 보는 2027학년도 전기 신·편입생 모집 안내
+                  - generic [ref=f4e134]: 26.11.12
+              - listitem [ref=f4e135]:
+                - link "중요 2027학년도 전기 지원자 대상 1차 국가장학금 신청 안내 (26년 11월 24일~27년 1월 7일) 26.11.20" [ref=f4e136] [cursor=pointer]:
+                  - /url: /admission/notice/7Iuhv1j8oU
+                  - generic [ref=f4e137]: 중요
+                  - strong [ref=f4e138]: 2027학년도 전기 지원자 대상 1차 국가장학금 신청 안내 (26년 11월 24일~27년 1월 7일)
+                  - generic [ref=f4e139]: 26.11.20
+              - listitem [ref=f4e140]:
+                - link "중요 2027학년도 전기(1학기) 신·편입생 모집 안내 (요약) 26.11.02" [ref=f4e141] [cursor=pointer]:
+                  - /url: /admission/notice/nFiCguHmAF
+                  - generic [ref=f4e142]: 중요
+                  - strong [ref=f4e143]: 2027학년도 전기(1학기) 신·편입생 모집 안내 (요약)
+                  - generic [ref=f4e144]: 26.11.02
+              - listitem [ref=f4e145]:
+                - link "중요 더드림장학금 더 알아보기 (3학년 편입 대신 1·2학년 입학 시 장학금 70~60% 감면 및 3개 학위 취득 과정 안내) 26.11.23" [ref=f4e146] [cursor=pointer]:
+                  - /url: /admission/notice/DGX0xolOzQ
+                  - generic [ref=f4e147]: 중요
+                  - strong [ref=f4e148]: 더드림장학금 더 알아보기 (3학년 편입 대신 1·2학년 입학 시 장학금 70~60% 감면 및 3개 학위 취득 과정 안내)
+                  - generic [ref=f4e149]: 26.11.23
+              - listitem [ref=f4e150]:
+                - link "중요 다학점 이수과정 (조기졸업으로 1년 단축 가능) 안내 26.11.19" [ref=f4e151] [cursor=pointer]:
+                  - /url: /admission/notice/GgnLR7BMBm
+                  - generic [ref=f4e152]: 중요
+                  - strong [ref=f4e153]: 다학점 이수과정 (조기졸업으로 1년 단축 가능) 안내
+                  - generic [ref=f4e154]: 26.11.19
+              - listitem [ref=f4e155]:
+                - link "중요 직장인, 1인 사업자(자영업, 농·어업 경영인) 등 졸업시까지 50% 장학금 지원 혜택 안내 26.11.19" [ref=f4e156] [cursor=pointer]:
+                  - /url: /admission/notice/sXwKDQ0go8
+                  - generic [ref=f4e157]: 중요
+                  - strong [ref=f4e158]: 직장인, 1인 사업자(자영업, 농·어업 경영인) 등 졸업시까지 50% 장학금 지원 혜택 안내
+                  - generic [ref=f4e159]: 26.11.19
+        - generic [ref=f4e160]:
+          - link "2027학년도 모집요강 모집요강을 확인해 보세요. 바로가기" [ref=f4e161] [cursor=pointer]:
+            - /url: https://is.gd/kycu2027v
+            - generic [ref=f4e162]:
+              - heading "2027학년도 모집요강" [level=3] [ref=f4e163]
+              - paragraph [ref=f4e164]: 모집요강을 확인해 보세요.
+            - generic [ref=f4e165]: 바로가기
+          - generic [ref=f4e167]:
+            - generic [ref=f4e168]:
+              - heading "입학 관련 상담" [level=3] [ref=f4e169]
+              - paragraph [ref=f4e170]: 입학 관련 도움이 필요하다면
+            - link "1899-3330" [ref=f4e171] [cursor=pointer]:
+              - /url: tel:1899-3330
+          - link "입학 안내 자료 신청하기" [ref=f4e172] [cursor=pointer]:
+            - /url: /counsel/pre-counsel
+    - generic [ref=f4e176]:
+      - generic [ref=f4e177]: ACADEMIC
+      - heading "KYCU 학과소개" [level=2] [ref=f4e179]
+      - generic [ref=f4e180]:
+        - navigation [ref=f4e181]:
+          - list [ref=f4e182]:
+            - listitem [ref=f4e183]:
+              - button "전체" [pressed] [ref=f4e184] [cursor=pointer]
+            - listitem [ref=f4e185]:
+              - button "휴먼복지학부" [ref=f4e186] [cursor=pointer]
+            - listitem [ref=f4e187]:
+              - button "심리·재활학부" [ref=f4e188] [cursor=pointer]
+            - listitem [ref=f4e189]:
+              - button "창의교육학부" [ref=f4e190] [cursor=pointer]
+            - listitem [ref=f4e191]:
+              - button "미래공학부" [ref=f4e192] [cursor=pointer]
+            - listitem [ref=f4e193]:
+              - button "실용서비스학부" [ref=f4e194] [cursor=pointer]
+        - generic [ref=f4e195]:
+          - button "자동 재생 정지" [ref=f4e196] [cursor=pointer]
+          - button "이전 슬라이드" [disabled] [ref=f4e198]:
+            - generic [ref=f4e199]: 이전 학과
+            - generic [aria-hidden] [ref=f4e200]: ←
+          - button "다음 슬라이드" [ref=f4e201] [cursor=pointer]:
+            - generic [ref=f4e202]: 다음 학과
+            - generic [aria-hidden] [ref=f4e203]: →
+      - generic [ref=f4e206]:
+        - group "1 / 15" [ref=f4e207]:
+          - link [ref=f4e208] [cursor=pointer]:
+            - /url: /major/social-welfare
+            - strong [ref=f4e211]: 사회복지학과
+        - group "2 / 15" [ref=f4e213]:
+          - link [ref=f4e214] [cursor=pointer]:
+            - /url: /major/elderly-welfare
+            - strong [ref=f4e217]: 노인복지학과
+        - group "3 / 15" [ref=f4e219]:
+          - link [ref=f4e220] [cursor=pointer]:
+            - /url: /major/health-welfare
+            - strong [ref=f4e223]: 보건의료복지학과
+        - group "4 / 15" [ref=f4e225]:
+          - link [ref=f4e226] [cursor=pointer]:
+            - /url: /major/welfare-management
+            - strong [ref=f4e229]: 사회복지경영학과
+        - group "5 / 15" [ref=f4e231]:
+          - link [ref=f4e232] [cursor=pointer]:
+            - /url: /major/counseling-psychology
+            - strong [ref=f4e235]: 상담심리치료학과
+        - group "6 / 15" [ref=f4e237]:
+          - link [ref=f4e238] [cursor=pointer]:
+            - /url: /major/behavior-therapy
+            - strong [ref=f4e241]: 행동발달치료학과
+        - group "7 / 15" [ref=f4e243]:
+          - link [ref=f4e244] [cursor=pointer]:
+            - /url: /major/psychomotor-therapy
+            - strong [ref=f4e247]: 심리운동치료학과
+        - group "8 / 15" [ref=f4e249]:
+          - link [ref=f4e250] [cursor=pointer]:
+            - /url: /major/multicultural-korean
+            - strong [ref=f4e253]: 다문화한국어학과
+        - group "9 / 15" [ref=f4e255]:
+          - link [ref=f4e256] [cursor=pointer]:
+            - /url: /major/child-welfare
+            - strong [ref=f4e259]: 아동복지학과
+        - group "10 / 15" [ref=f4e261]:
+          - link [ref=f4e262] [cursor=pointer]:
+            - /url: /major/ai-education
+            - strong [ref=f4e265]: AI융합교육학과
+        - group "11 / 15" [ref=f4e267]:
+          - link [ref=f4e268] [cursor=pointer]:
+            - /url: /major/safety-fire
+            - strong [ref=f4e271]: 산업안전소방학과
+        - group "12 / 15" [ref=f4e273]:
+          - link [ref=f4e274] [cursor=pointer]:
+            - /url: /major/electrical-electronic
+            - strong [ref=f4e277]: 전기전자공학과
+        - group "13 / 15" [ref=f4e279]:
+          - link [ref=f4e280] [cursor=pointer]:
+            - /url: /major/global-beauty
+            - strong [ref=f4e283]: 글로벌뷰티학과
+        - group "14 / 15" [ref=f4e285]:
+          - link [ref=f4e286] [cursor=pointer]:
+            - /url: /major/digital-marketing
+            - strong [ref=f4e289]: 디지털마케팅학과
+        - group "15 / 15" [ref=f4e291]:
+          - link [ref=f4e292] [cursor=pointer]:
+            - /url: /major/pet-care
+            - strong [ref=f4e295]: 반려동물관리학과
+  - contentinfo [ref=f4e297]:
+    - generic [ref=f4e298]:
+      - generic [ref=f4e299]:
+        - navigation "이용 안내" [ref=f4e300]:
+          - list [ref=f4e301]:
+            - listitem [ref=f4e302]:
+              - link "이용약관" [ref=f4e303] [cursor=pointer]:
+                - /url: https://www.kycu.ac.kr/kor/sitemap_12.do
+            - listitem [ref=f4e304]:
+              - link "개인정보처리방침" [ref=f4e305] [cursor=pointer]:
+                - /url: https://www.kycu.ac.kr/kor/sitemap_13.do
+            - listitem [ref=f4e306]:
+              - link "이메일주소무단수집거부" [ref=f4e307] [cursor=pointer]:
+                - /url: https://www.kycu.ac.kr/kor/sitemap_15.do
+            - listitem [ref=f4e308]:
+              - link "예결산공고" [ref=f4e309] [cursor=pointer]:
+                - /url: https://www.kycu.ac.kr/cop/bbs/BBSMSTR_000000000078/selectBoardList.do
+            - listitem [ref=f4e310]:
+              - link "찾아오시는 길" [ref=f4e311] [cursor=pointer]:
+                - /url: https://www.kycu.ac.kr/kor/sub05_02_06.do
+        - button "바로가기" [ref=f4e314] [cursor=pointer]
+      - generic [ref=f4e315]:
+        - generic [ref=f4e316]:
+          - link [ref=f4e318] [cursor=pointer]:
+            - /url: /
+            - img "건양사이버대학교" [ref=f4e319]
+          - generic [ref=f4e320]:
+            - generic [ref=f4e321]:
+              - generic [ref=f4e322]: 35365, 대전광역시 서구 관저동로 158 건양사이버대학교
+              - paragraph [ref=f4e323]:
+                - text: TEL
+                - link "1899-3330" [ref=f4e324] [cursor=pointer]:
+                  - /url: tel:1899-3330
+              - paragraph [ref=f4e325]: FAX 042-722-0069
+              - paragraph [ref=f4e326]: 대표자 이동진
+              - paragraph [ref=f4e327]: 등록번호 314-82-15223
+            - list [ref=f4e329]:
+              - listitem [ref=f4e330]:
+                - link [ref=f4e331] [cursor=pointer]:
+                  - /url: https://blog.naver.com/konyangcu
+                  - img "네이버 블로그" [ref=f4e332]
+              - listitem [ref=f4e333]:
+                - link [ref=f4e334] [cursor=pointer]:
+                  - /url: https://www.youtube.com/channel/UCul7a5RIJZ1x57QSah92BqQ
+                  - img "유튜브" [ref=f4e335]
+              - listitem [ref=f4e336]:
+                - link [ref=f4e337] [cursor=pointer]:
+                  - /url: https://www.instagram.com/kycu_official/
+                  - img "인스타그램" [ref=f4e338]
+              - listitem [ref=f4e339]:
+                - link [ref=f4e340] [cursor=pointer]:
+                  - /url: https://www.facebook.com/KonYangCU
+                  - img "페이스북" [ref=f4e341]
+        - generic [ref=f4e342]:
+          - generic [ref=f4e343]:
+            - paragraph [ref=f4e344]: 대표번호
+            - link "1899-3330" [ref=f4e345] [cursor=pointer]:
+              - /url: tel:1899-3330
+          - paragraph [ref=f4e346]: 평일 09:00~18:00 토요일 10:00~18:00
+      - generic [ref=f4e347]:
+        - paragraph [ref=f4e348]: 우리 대학 홈페이지 내의 모든 콘텐츠 및 이미지에 대한 무단도용을 금함
+        - paragraph [ref=f4e349]: Copyright©Konyang Cyber University. All right reserved.

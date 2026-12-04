@@ -1,0 +1,2 @@
+[     285ms] [WARNING] [Buzzvil Pixel] - event_source_id is required for startBuzzvilTracking() @ https://buzz-js.buzzvil.com/buzzvil-pixel-sdk/buzzvil-pixel.js:6800
+[  305776ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1

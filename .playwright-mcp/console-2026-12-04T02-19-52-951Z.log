@@ -1,0 +1,7 @@
+[     444ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://gdweb.co.kr/_common/js/sb_common.js?var=2026120440773630195258:1
+[     627ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://gdweb.co.kr/_common/fonts/NanumBarunGothic.woff2:1
+[     628ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://gdweb.co.kr/_common/fonts/NanumBarunGothicBold.woff2:1
+[     661ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://gdweb.co.kr/_common/fonts/NanumBarunGothicBold.woff:1
+[     662ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://gdweb.co.kr/_common/fonts/NanumBarunGothic.woff:1
+[     679ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://gdweb.co.kr/_common/fonts/NanumBarunGothicBold.ttf:1
+[     789ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://gdweb.co.kr/_common/fonts/NanumBarunGothic.ttf:1

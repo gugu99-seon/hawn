@@ -1,0 +1,12 @@
+[      79ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://www.hywoman.ac.kr/favicon.ico:1
+[    6681ms] [ERROR] Permissions policy violation: compute-pressure is not allowed in this document. @ https://www.youtube.com/s/player/05692067/player_embed_es6.vflset/ko_KR/base.js:5920
+[    7376ms] [LOG] getCurrentLanguage [lang] :: ko @ https://www.hywoman.ac.kr/ko/index.do:531
+[    7376ms] [LOG] load [lang] :: ko @ https://www.hywoman.ac.kr/ko/index.do:691
+[    8156ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1
+[    8214ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1
+[    8226ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1
+[    8243ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1
+[    8262ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1
+[    8331ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1
+[    8346ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1
+[    8372ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1

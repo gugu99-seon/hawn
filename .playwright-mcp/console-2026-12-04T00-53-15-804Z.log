@@ -1,0 +1,32 @@
+[     191ms] [WARNING] Failed to decode downloaded font: https://www.serveq.co.kr/layout/basic/fonts/SamyangNeo-Bold.woff2 @ https://www.serveq.co.kr/:7269
+[     191ms] [WARNING] OTS parsing error: invalid sfntVersion: -2147392239 @ https://www.serveq.co.kr/:7269
+[     282ms] [LOG] --------------------------------------------------- @ https://serveq.co.kr/web/upload/appfiles/0zdpAngaKBFnlCcCqpCU4A/f2324093b78aad53eb9f9eb0b05eb39f.js?v=1796345596064:1
+[     282ms] [LOG] %c  PANDASSI . Banner   font-family:verdana; line-height:32px; font-size:19px; padding:8px 2px 5px 40px; color: undefined; background:#47415a url(http://www.pandassi.com/web/upload/_panda/logo.white.gif) 15px center / auto auto no-repeat; @ https://serveq.co.kr/web/upload/appfiles/0zdpAngaKBFnlCcCqpCU4A/f2324093b78aad53eb9f9eb0b05eb39f.js?v=1796345596064:1
+[     282ms] [LOG] %c . ver : 1.1.6 (2026-12-03 17:25:20) padding:4px 17px 3px 13px; font-family:tahoma; line-height:15px; font-size:10px; background-color: #343a40; color: #fff @ https://serveq.co.kr/web/upload/appfiles/0zdpAngaKBFnlCcCqpCU4A/f2324093b78aad53eb9f9eb0b05eb39f.js?v=1796345596064:1
+[     282ms] [LOG] %c . site-name : 서브큐 padding:4px 17px 3px 13px; font-family:tahoma; line-height:15px; font-size:10px; background-color: #343a40; color: #fff @ https://serveq.co.kr/web/upload/appfiles/0zdpAngaKBFnlCcCqpCU4A/f2324093b78aad53eb9f9eb0b05eb39f.js?v=1796345596064:1
+[     282ms] [LOG] %c . site-code : a0064f5163236e4e90d2 padding:4px 17px 3px 13px; font-family:tahoma; line-height:15px; font-size:10px; background-color: #343a40; color: #fff @ https://serveq.co.kr/web/upload/appfiles/0zdpAngaKBFnlCcCqpCU4A/f2324093b78aad53eb9f9eb0b05eb39f.js?v=1796345596064:1
+[     282ms] [LOG] --------------------------------------------------- @ https://serveq.co.kr/web/upload/appfiles/0zdpAngaKBFnlCcCqpCU4A/f2324093b78aad53eb9f9eb0b05eb39f.js?v=1796345596064:1
+[     486ms] [LOG] DOM loaded @ https://fin.rainbownine.net/js/across_adn_onsight_1.0.0.js:2345
+[     554ms] [WARNING] Failed to decode downloaded font: https://www.serveq.co.kr/layout/basic/fonts/SamyangNeo-Bold.woff2 @ https://www.serveq.co.kr/adm/js/swiper-bundle.js:667
+[     554ms] [WARNING] OTS parsing error: invalid sfntVersion: -2147392239 @ https://www.serveq.co.kr/adm/js/swiper-bundle.js:667
+[    1182ms] [LOG] jQuery가 이미 존재합니다. @ https://fin.rainbownine.net/js/across_adn_onsight_1.0.0.js:2331
+[    1184ms] [LOG] {ui: 110106, ti: 61937230603, ref_times: 20261204095315, ref_host: gdweb.co.kr, ref_url: https://gdweb.co.kr/} @ https://fin.rainbownine.net/js/across_adn_onsight_1.0.0.js:951
+[    1385ms] [LOG] %cKEEPGROW KAKAOSYNC / COPYRIGHT ⓒUNEEDCOMMS ALL RIGHTS RESERVED. font-size:12px;font-weight:bold;color:#5e81f4; @ https://storage.keepgrow.com/admin/kakaosync/cafe24/pc/kg_kakaoSync_pc_cafe24.js:3560
+[    1418ms] [LOG] %c IF %c A %c DO %c B %c 이프두 %c 마케팅 자동화 & 온사이트 마케팅 서비스 font-weight: bold;background-color:#313235;color:#ffffff; font-weight: bold;background-color:#313235;color:#ffffff;color:#ffc400 font-weight: bold;background-color:#313235;color:#ffffff; font-weight: bold;background-color:#313235;color:#ffffff;color:#ffc400 font-weight: bold font-weight: bold;background-color:#313235;color:#ffffff;background: linear-gradient(91.59deg, #107BF9 -0.96%, #E20A65 99.96%);border-radius:3px;padding:8px; @ https://script.ifdo.co.kr/jfullscript.js:1
+[    1422ms] [WARNING] Failed to decode downloaded font: https://www.serveq.co.kr/layout/basic/fonts/SamyangNeo-Bold.woff2 @ https://www.serveq.co.kr/:1
+[    1422ms] [WARNING] OTS parsing error: invalid sfntVersion: -2147392239 @ https://www.serveq.co.kr/:1
+[    1507ms] [WARNING] Failed to decode downloaded font: https://www.serveq.co.kr/layout/basic/fonts/SamyangNeo-Bold.woff2 @ https://openfpcdn.io/fingerprintjs/v3/iife.min.js:8
+[    1507ms] [WARNING] OTS parsing error: invalid sfntVersion: -2147392239 @ https://openfpcdn.io/fingerprintjs/v3/iife.min.js:8
+[    1834ms] [WARNING] Failed to decode downloaded font: https://www.serveq.co.kr/layout/basic/fonts/SamyangNeo-Bold.woff2 @ https://www.googletagmanager.com/gtag/js?id=G-C1H0H98MS5:942
+[    1834ms] [WARNING] OTS parsing error: invalid sfntVersion: -2147392239 @ https://www.googletagmanager.com/gtag/js?id=G-C1H0H98MS5:942
+[    2020ms] [LOG] {pushad: Array(0), closing: Array(0), feedad: Array(0), quicklink: Array(0), uid: serveq_thesmc} @ https://fin.rainbownine.net/js/across_adn_onsight_1.0.0.js:964
+[    2100ms] [WARNING] [Meta Pixel] - Invalid parameter format for currency. Please refer https://developers.facebook.com/docs/meta-pixel/reference/ for valid parameter specifications. @ https://connect.facebook.net/en_US/fbevents.js:206
+[    2310ms] [WARNING] Failed to decode downloaded font: https://www.serveq.co.kr/layout/basic/fonts/SamyangNeo-Bold.woff2 @ https://www.serveq.co.kr/:1
+[    2310ms] [WARNING] OTS parsing error: invalid sfntVersion: -2147392239 @ https://www.serveq.co.kr/:1
+[    5821ms] [LOG] [RTPlugin] Bootstrap version: v1.8.0 OK! @ https://rtplugin.rocket-tools.io/script/rt/bootstrap.js?vs=20261117095830.1&client_id=2JDcQeX3PiDZhDyf6eD4oB:2
+[    5858ms] [LOG] SKIN_CODE:  skin16 @ https://app4you.cafe24.com/SmartPopup/tunnel/scriptTagContent:557
+[    5909ms] [ERROR] [RTPlugin] Legacy SEO Header script detected. New Runtime was not loaded to prevent duplicate events. Remove the RocketTools SEO Header script. @ https://rtplugin.rocket-tools.io/script/rt/releases/v1.8.0/loader.js?vs=20261117095830.1&client_id=2JDcQeX3PiDZhDyf6eD4oB:2
+[    5916ms] [WARNING] Failed to decode downloaded font: https://www.serveq.co.kr/layout/basic/fonts/SamyangNeo-Bold.woff2 @ https://www.serveq.co.kr/:1
+[    5916ms] [WARNING] OTS parsing error: invalid sfntVersion: -2147392239 @ https://www.serveq.co.kr/:1
+[   84967ms] [WARNING] Failed to decode downloaded font: https://www.serveq.co.kr/layout/basic/fonts/SamyangNeo-Bold.woff2 @ https://www.serveq.co.kr/:1
+[   84967ms] [WARNING] OTS parsing error: invalid sfntVersion: -2147392239 @ https://www.serveq.co.kr/:1

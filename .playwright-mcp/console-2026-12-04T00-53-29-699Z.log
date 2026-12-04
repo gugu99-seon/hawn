@@ -1,0 +1,23 @@
+[     182ms] [LOG] [Wishlist] Sync Script Loaded @ https://millilayer.com/:5566
+[     388ms] [WARNING] Alpine Expression Error: Unexpected token '}'
+
+Expression: "
+            xTabAttention({
+              message1: "
+
+ JSHandle@node @ https://millilayer.com/cdn/shop/t/9/assets/vendors.js?v=21726020999429958561795504832:1
+[     493ms] SyntaxError: Unexpected token '}'
+    at new AsyncFunction (<anonymous>)
+    at https://millilayer.com/cdn/shop/t/9/assets/vendors.js?v=21726020999429958561795504832:5:648
+    at _n (https://millilayer.com/cdn/shop/t/9/assets/vendors.js?v=21726020999429958561795504832:5:806)
+    at hn (https://millilayer.com/cdn/shop/t/9/assets/vendors.js?v=21726020999429958561795504832:5:851)
+    at ct (https://millilayer.com/cdn/shop/t/9/assets/vendors.js?v=21726020999429958561795504832:5:301)
+    at g (https://millilayer.com/cdn/shop/t/9/assets/vendors.js?v=21726020999429958561795504832:5:165)
+    at P (https://millilayer.com/cdn/shop/t/9/assets/vendors.js?v=21726020999429958561795504832:5:122)
+    at https://millilayer.com/cdn/shop/t/9/assets/vendors.js?v=21726020999429958561795504832:5:29923
+    at Function.<anonymous> (https://millilayer.com/cdn/shop/t/9/assets/vendors.js?v=21726020999429958561795504832:5:10670)
+    at r (https://millilayer.com/cdn/shop/t/9/assets/vendors.js?v=21726020999429958561795504832:5:1924)
+[    1057ms] [LOG] %c Avada Order Limit has initialized.  background: #054597; color: white @ https://cdn-odl.avada.io/scripttag/avada-order-limit.min.js?v=1796345610001:1
+[    1057ms] [LOG] Out of free impression limits @ https://cdn-odl.avada.io/scripttag/avada-order-limit.min.js?v=1796345610001:1
+[    1268ms] [LOG] [Wishlist] ✅ Badge confirmed: 0 @ https://millilayer.com/:5684
+[    2683ms] [LOG] [Wishlist] ✅ Badge confirmed: 0 @ https://millilayer.com/:5684

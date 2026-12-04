@@ -1,0 +1,12 @@
+[     342ms] [LOG] 배너매니저 실행 @ https://kalokut-k.com/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/fe6151ee8ec711646f631b6ce545d1ee.js?v=1796348011495:2
+[     342ms] [LOG] 프로젝트: 기본 @ https://kalokut-k.com/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/fe6151ee8ec711646f631b6ce545d1ee.js?v=1796348011495:2
+[     342ms] [LOG] 수정일자: 2026-12-01 11:12:54 @ https://kalokut-k.com/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/fe6151ee8ec711646f631b6ce545d1ee.js?v=1796348011495:2
+[     342ms] [LOG] 트래커 작동 중 @ https://kalokut-k.com/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/fe6151ee8ec711646f631b6ce545d1ee.js?v=1796348011495:2
+[     405ms] [LOG] Incento script does not run on an iframe @ https://s3.incento.kr/scripts/incentoSEOScriptV1.js:23
+[     655ms] [LOG] %cKEEPGROW KAKAOSYNC / COPYRIGHT ⓒUNEEDCOMMS ALL RIGHTS RESERVED. font-size:12px;font-weight:bold;color:#5e81f4; @ https://storage.keepgrow.com/admin/kakaosync/cafe24/pc/kg_kakaoSync_pc_cafe24.js:3560
+[     820ms] [LOG] ✅ cafe24 initialized @ https://s3.incento.kr/scripts/incentoSEOScriptV1.js:1
+[     905ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://s3.incento.kr/scripts/cafe24/manifest/kalokutk/1/incento_manifest.json:1
+[     906ms] [ERROR] Access to fetch at 'https://realtime-profiling.datarize.io/12082/user-profile/aab3b7e1815e2189?cur_url=https%253A%252F%252Fkalokut-k.com%252F' from origin 'https://kalokut-k.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://kalokut-k.com/:1
+[     906ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://realtime-profiling.datarize.io/12082/user-profile/aab3b7e1815e2189?cur_url=https%253A%252F%252Fkalokut-k.com%252F:1
+[    1075ms] [ERROR] Access to fetch at 'https://realtime-profiling.datarize.io/12082/user-profile/aab3b7e1815e2189?cur_url=https%253A%252F%252Fkalokut-k.com%252Fprotected%252FloginSns.html%253F__popupPage%253DT' from origin 'https://kalokut-k.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://kalokut-k.com/protected/loginSns.html?__popupPage=T:1
+[    1075ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://realtime-profiling.datarize.io/12082/user-profile/aab3b7e1815e2189?cur_url=https%253A%252F%252Fkalokut-k.com%252Fprotected%252FloginSns.html%253F__popupPage%253DT:1

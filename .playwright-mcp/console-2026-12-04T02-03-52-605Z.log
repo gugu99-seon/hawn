@@ -1,0 +1,15 @@
+[     168ms] [WARNING] Allow attribute will take precedence over 'allowfullscreen'. @ https://xn--9m1bw2f3rksoeb6bl4oj1g.kr/:384
+[     386ms] [LOG] fullPage 초기화 진입 @ https://xn--9m1bw2f3rksoeb6bl4oj1g.kr/js/min.js?ver=261120b:1341
+[     415ms] [LOG] fullPage 초기화 완료 @ https://xn--9m1bw2f3rksoeb6bl4oj1g.kr/js/min.js?ver=261120b:1507
+[     615ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://f.vimeocdn.com/p/4.46.161/js/vendor.module.js:4
+[     615ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://f.vimeocdn.com/p/4.46.161/js/vendor.module.js:4
+[     615ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://f.vimeocdn.com/p/4.46.161/js/vendor.module.js:4
+[     615ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://f.vimeocdn.com/p/4.46.161/js/vendor.module.js:4
+[     615ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://f.vimeocdn.com/p/4.46.161/js/vendor.module.js:4
+[     615ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://f.vimeocdn.com/p/4.46.161/js/vendor.module.js:4
+[     615ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://f.vimeocdn.com/p/4.46.161/js/vendor.module.js:4
+[     615ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://f.vimeocdn.com/p/4.46.161/js/vendor.module.js:4
+[     615ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://f.vimeocdn.com/p/4.46.161/js/vendor.module.js:4
+[     615ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://f.vimeocdn.com/p/4.46.161/js/vendor.module.js:4
+[     615ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://f.vimeocdn.com/p/4.46.161/js/vendor.module.js:4
+[     968ms] [WARNING] [Meta Pixel] - Duplicate Pixel ID: 1684681863662803. @ https://connect.facebook.net/en_US/fbevents.js:206

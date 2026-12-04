@@ -1,0 +1,38 @@
+[     952ms] [LOG] JQMIGRATE: Migrate is installed, version 3.4.1 @ https://www.sdu.ac.kr/js/jquery-migrate-3.4.1.min.js:2
+[    1070ms] [WARNING] Failed to decode downloaded font: https://www.sdu.ac.kr/type/common/font/Pretendard-Regular.woff @ https://www.sdu.ac.kr/:3949
+[    1070ms] [WARNING] OTS parsing error: invalid sfntVersion: 169871882 @ https://www.sdu.ac.kr/:3949
+[    1070ms] [WARNING] Failed to decode downloaded font: https://www.sdu.ac.kr/type/common/font/Pretendard-Regular.woff @ https://www.sdu.ac.kr/:3949
+[    1070ms] [WARNING] OTS parsing error: invalid sfntVersion: 169871882 @ https://www.sdu.ac.kr/:3949
+[    1070ms] [WARNING] Failed to decode downloaded font: https://www.sdu.ac.kr/type/common/font/Pretendard-SemiBold.woff @ https://www.sdu.ac.kr/:3949
+[    1070ms] [WARNING] OTS parsing error: invalid sfntVersion: 169871882 @ https://www.sdu.ac.kr/:3949
+[    1070ms] [WARNING] Failed to decode downloaded font: https://www.sdu.ac.kr/type/common/font/Pretendard-SemiBold.woff @ https://www.sdu.ac.kr/:3949
+[    1070ms] [WARNING] OTS parsing error: invalid sfntVersion: 169871882 @ https://www.sdu.ac.kr/:3949
+[    1070ms] [WARNING] Failed to decode downloaded font: https://www.sdu.ac.kr/type/common/font/Pretendard-Medium.woff @ https://www.sdu.ac.kr/:3949
+[    1070ms] [WARNING] OTS parsing error: invalid sfntVersion: 169871882 @ https://www.sdu.ac.kr/:3949
+[    1070ms] [WARNING] Failed to decode downloaded font: https://www.sdu.ac.kr/type/common/font/Pretendard-Medium.woff @ https://www.sdu.ac.kr/:3949
+[    1070ms] [WARNING] OTS parsing error: invalid sfntVersion: 169871882 @ https://www.sdu.ac.kr/:3949
+[    1139ms] [WARNING] Failed to decode downloaded font: https://www.sdu.ac.kr/type/common/font/Pretendard-Light.woff @ https://www.sdu.ac.kr/:5354
+[    1139ms] [WARNING] OTS parsing error: invalid sfntVersion: 169871882 @ https://www.sdu.ac.kr/:5354
+[    1139ms] [WARNING] Failed to decode downloaded font: https://www.sdu.ac.kr/type/common/font/Pretendard-Light.woff @ https://www.sdu.ac.kr/:5354
+[    1139ms] [WARNING] OTS parsing error: invalid sfntVersion: 169871882 @ https://www.sdu.ac.kr/:5354
+[    1247ms] [LOG] [common.js] loaded: https://www.sdu.ac.kr/ @ https://www.sdu.ac.kr/type/common/js/common.js:53
+[    1247ms] [WARNING] [common.js] jQuery 또는 slick이 없습니다 @ https://www.sdu.ac.kr/type/common/js/common.js:71
+[    1294ms] [WARNING] ▶ dept-grid-group 요소를 찾을 수 없습니다. @ https://www.sdu.ac.kr/type/KOR_2027/js/2027_main_top.js:506
+[    1294ms] [WARNING] 필요한 요소를 찾을 수 없습니다. @ https://www.sdu.ac.kr/type/KOR_2027/js/2027_main_top.js:639
+[    1294ms] [WARNING] sdu-people: 필수 요소를 찾을 수 없습니다. @ https://www.sdu.ac.kr/type/KOR_2027/js/2027_main_top.js:958
+[    1299ms] [WARNING] Failed to decode downloaded font: https://www.sdu.ac.kr/type/common/font/Pretendard-Light.woff @ https://www.sdu.ac.kr/:1
+[    1299ms] [WARNING] OTS parsing error: invalid sfntVersion: 169871882 @ https://www.sdu.ac.kr/:1
+[    1299ms] [WARNING] Failed to decode downloaded font: https://www.sdu.ac.kr/type/common/font/Pretendard-Regular.woff @ https://www.sdu.ac.kr/:1
+[    1299ms] [WARNING] OTS parsing error: invalid sfntVersion: 169871882 @ https://www.sdu.ac.kr/:1
+[    1299ms] [WARNING] Failed to decode downloaded font: https://www.sdu.ac.kr/type/common/font/Pretendard-Medium.woff @ https://www.sdu.ac.kr/:1
+[    1299ms] [WARNING] OTS parsing error: invalid sfntVersion: 169871882 @ https://www.sdu.ac.kr/:1
+[    1299ms] [WARNING] Failed to decode downloaded font: https://www.sdu.ac.kr/type/common/font/Pretendard-SemiBold.woff @ https://www.sdu.ac.kr/:1
+[    1299ms] [WARNING] OTS parsing error: invalid sfntVersion: 169871882 @ https://www.sdu.ac.kr/:1
+[    1896ms] [WARNING] Failed to decode downloaded font: https://www.sdu.ac.kr/type/common/font/Pretendard-Light.woff @ https://www.sdu.ac.kr/:1
+[    1896ms] [WARNING] OTS parsing error: invalid sfntVersion: 169871882 @ https://www.sdu.ac.kr/:1
+[    1896ms] [WARNING] Failed to decode downloaded font: https://www.sdu.ac.kr/type/common/font/Pretendard-Regular.woff @ https://www.sdu.ac.kr/:1
+[    1896ms] [WARNING] OTS parsing error: invalid sfntVersion: 169871882 @ https://www.sdu.ac.kr/:1
+[    1896ms] [WARNING] Failed to decode downloaded font: https://www.sdu.ac.kr/type/common/font/Pretendard-Medium.woff @ https://www.sdu.ac.kr/:1
+[    1896ms] [WARNING] OTS parsing error: invalid sfntVersion: 169871882 @ https://www.sdu.ac.kr/:1
+[    1896ms] [WARNING] Failed to decode downloaded font: https://www.sdu.ac.kr/type/common/font/Pretendard-SemiBold.woff @ https://www.sdu.ac.kr/:1
+[    1896ms] [WARNING] OTS parsing error: invalid sfntVersion: 169871882 @ https://www.sdu.ac.kr/:1

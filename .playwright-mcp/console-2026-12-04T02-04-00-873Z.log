@@ -1,0 +1,5 @@
+[      48ms] [WARNING] Manifest: property 'start_url' ignored, should be same origin as document. @ https://notefolio.net/client/7284098/manifest.json:1
+[     433ms] [INFO] [LaunchDarkly] LaunchDarkly client initialized @ https://notefolio.net/client/7284098/static/js/npm..pnpm.c418d260.chunk.js:7452
+[     433ms] [INFO] [LaunchDarkly] Opening stream connection to https://clientstream.launchdarkly.com/eval/6437b39450008e1361643f5f/eyJraW5kIjoidXNlciIsIm5hbWUiOiJ3YWZmbGUiLCJhbm9ueW1vdXMiOnRydWUsImtleSI6ImUyZTc0NzIwLWVmODYtMTFmMS1iMjRlLTBiMmNiMDY0YzMzNyJ9 @ https://notefolio.net/client/7284098/static/js/npm..pnpm.c418d260.chunk.js:7452
+[     460ms] [INFO] [LaunchDarkly] Closing stream connection @ https://notefolio.net/client/7284098/static/js/npm..pnpm.c418d260.chunk.js:7452
+[     460ms] [INFO] [LaunchDarkly] Opening stream connection to https://clientstream.launchdarkly.com/eval/6437b39450008e1361643f5f/eyJraW5kIjoidXNlciIsIm5hbWUiOiJ3YWZmbGUiLCJhbm9ueW1vdXMiOnRydWUsImtleSI6ImUyZTc0NzIwLWVmODYtMTFmMS1iMjRlLTBiMmNiMDY0YzMzNyJ9 @ https://notefolio.net/client/7284098/static/js/npm..pnpm.c418d260.chunk.js:7452

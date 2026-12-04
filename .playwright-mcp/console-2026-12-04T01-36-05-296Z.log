@@ -1,0 +1,12 @@
+[     757ms] [WARNING] You are using the in-browser Babel transformer. Be sure to precompile your scripts for production - https://babeljs.io/docs/setup/ @ https://career.kia.com/static/assets/babel.js:60934
+[     758ms] [LOG] NetFunnel_Action @ https://career.kia.com/static/assets/netfunnel-debug-kia.js:4110
+[     984ms] [WARNING] Allow attribute will take precedence over 'allowfullscreen'. @ https://career.kia.com/main/main.kc:840
+[    1031ms] [WARNING] You are using the in-browser Babel transformer. Be sure to precompile your scripts for production - https://babeljs.io/docs/setup/ @ https://career.kia.com/static/assets/babel.js:60934
+[    1419ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://f.vimeocdn.com/p/4.46.161/js/vendor.module.js:4
+[    1657ms] TypeError: fnSetSwiper(...) is not a function
+    at <anonymous>:427:19
+[    1419ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://f.vimeocdn.com/p/4.46.161/js/vendor.module.js:4
+[    1813ms] TypeError: fnSetSwiper(...) is not a function
+    at <anonymous>:427:19
+[    1963ms] TypeError: fnSetSwiper(...) is not a function
+    at <anonymous>:427:19

@@ -1,0 +1,14 @@
+[     427ms] [LOG] 배너매니저 실행 @ https://kalokut-k.com/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/fe6151ee8ec711646f631b6ce545d1ee.js?v=1796347922032:2
+[     427ms] [LOG] 프로젝트: 기본 @ https://kalokut-k.com/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/fe6151ee8ec711646f631b6ce545d1ee.js?v=1796347922032:2
+[     427ms] [LOG] 수정일자: 2026-12-01 11:12:54 @ https://kalokut-k.com/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/fe6151ee8ec711646f631b6ce545d1ee.js?v=1796347922032:2
+[     427ms] [LOG] 트래커 작동 중 @ https://kalokut-k.com/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/fe6151ee8ec711646f631b6ce545d1ee.js?v=1796347922032:2
+[     540ms] [LOG] Incento script does not run on an iframe @ https://s3.incento.kr/scripts/incentoSEOScriptV1.js:23
+[     561ms] [LOG] %cKEEPGROW KAKAOSYNC / COPYRIGHT ⓒUNEEDCOMMS ALL RIGHTS RESERVED. font-size:12px;font-weight:bold;color:#5e81f4; @ https://storage.keepgrow.com/admin/kakaosync/cafe24/pc/kg_kakaoSync_pc_cafe24.js:3560
+[     932ms] [LOG] ✅ cafe24 initialized @ https://s3.incento.kr/scripts/incentoSEOScriptV1.js:1
+[    1055ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://s3.incento.kr/scripts/cafe24/manifest/kalokutk/1/incento_manifest.json:1
+[    1145ms] [ERROR] Access to fetch at 'https://realtime-profiling.datarize.io/12082/user-profile/aab3b7e1815e2189?cur_url=https%253A%252F%252Fkalokut-k.com%252F' from origin 'https://kalokut-k.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://kalokut-k.com/:1
+[    1145ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://realtime-profiling.datarize.io/12082/user-profile/aab3b7e1815e2189?cur_url=https%253A%252F%252Fkalokut-k.com%252F:1
+[    1412ms] [ERROR] Access to fetch at 'https://realtime-profiling.datarize.io/12082/user-profile/aab3b7e1815e2189?cur_url=https%253A%252F%252Fkalokut-k.com%252F' from origin 'https://kalokut-k.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://kalokut-k.com/:1
+[    1412ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://realtime-profiling.datarize.io/12082/user-profile/aab3b7e1815e2189?cur_url=https%253A%252F%252Fkalokut-k.com%252F:1
+[    1515ms] [WARNING] Warning: onBoot API is deprecated and will be removed in a future release. Consider using boot callback instead. See https://developers.channel.io/docs/web-channelio#boot for more information. @ https://cdn.channel.io/plugin/ch-plugin-core-20261203170813.js:272
+[    1529ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://assets.poxo.com/jet/jet.js:6
