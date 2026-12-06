@@ -1,0 +1,3 @@
+[    2067ms] [LOG] [ui.js] GNB DOM 조립 완료 후 UI 상태 정밀 재설정 @ http://www.samsungsds.com/resource/kr/js/ui.js:3424
+[    2141ms] [LOG] [ui.js] GNB DOM 조립 완료 후 UI 상태 정밀 재설정 @ http://www.samsungsds.com/resource/kr/js/ui.js:3424
+[    3546ms] [ERROR] The method FB.getLoginStatus can no longer be called from http pages. https://developers.facebook.com/blog/post/2018/06/08/enforce-https-facebook-login/ @ https://connect.facebook.net/en_US/bundle/sdk.js/:77

@@ -1,0 +1,45 @@
+[    1207ms] [WARNING] A parser-blocking, cross site (i.e. different eTLD+1) script, https://ecimg.cafe24img.com/pg3094b43854876054/zeropointone/web/upload/appfiles/bSlMhqeKC6dKlJU1rI43jE/aed0d19f846b41b46256297beb2725b2.js?v=1796520057646, is invoked via document.write. The network request for this script MAY be blocked by the browser in this or a future page load due to poor network connectivity. If blocked in this page load, it will be confirmed in a subsequent console message. See https://www.chromestatus.com/feature/5718547946799104 for more details. @ https://kommini.com/:1918
+[    1207ms] [WARNING] A parser-blocking, cross site (i.e. different eTLD+1) script, https://ecimg.cafe24img.com/pg3094b43854876054/zeropointone/web/upload/appfiles/bSlMhqeKC6dKlJU1rI43jE/aed0d19f846b41b46256297beb2725b2.js?v=1796520057646, is invoked via document.write. The network request for this script MAY be blocked by the browser in this or a future page load due to poor network connectivity. If blocked in this page load, it will be confirmed in a subsequent console message. See https://www.chromestatus.com/feature/5718547946799104 for more details. @ https://kommini.com/:1918
+[    1936ms] [LOG] 
+%cWe Are Builders.%c
+
+ %chttps://codeform.co.kr
+
+ border-radius:18px;padding:8px 18px;font-weight:bold;font-size:14px;background: linear-gradient(135deg, #6732AE, #A535DB);  color:white;font-size:12px;text-align:center; @ https://kommini.com/ind-script/optimizer_user.php?filename=jZFBDgIhDEUPoFvPQTwS0g52tJS0MBNvLwtXbtpVSfry4T8M8AJoVFuyF7V7MhyzX3e72f-mCOAmymm3dVZ0oQxMzaViF3L2og5sILryTuqov-HmPlROC3Bz0Ntcqk4C30vJA6voJ2CZWXyDT8wQqJAt8rhNZATCugrMMlxO8SA8_W-QrOA3aMTLne9t2hBe2Bc&type=js&k=85added2dc25a3b029d93cdd7ae1ebe28dd9b444&t=1795939111&user=T:461
+[    4774ms] [ERROR] Permissions policy violation: compute-pressure is not allowed in this document. @ https://www.youtube.com/s/player/05692067/player_embed_es6_tcl.vflset/ko_KR/base.js:6117
+[    6320ms] [LOG] start push main script loading undefined @ https://static-ab.alphwidget.com/script/Push-Script/PRODUCTION/alphapush_main.js?vs=20261201104936.1&client_id=tgHZp6LCG5KuklqvIYgrtB:1
+[    6320ms] [LOG] %c 구매 과정을 편하게, %c알파푸시%c
+Homepage: https://store.cafe24.com/kr/apps/20261 
+            background: #246be7;
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 400;
+            padding: 10px 0px 10px 18px;
+            border-radius: 10px 0 0 10px;
+            box-shadow: 0 3px 10px rgba(62, 126, 255, 0.3);
+            font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+            line-height: 1.5;
+           
+            background: #246be7;
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 600;
+            padding: 10px 18px 10px 0px;
+            border-radius: 0 10px 10px 0;
+            box-shadow: 0 3px 10px rgba(62, 126, 255, 0.3);
+            font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+            line-height: 1.5;
+           background: none; padding: 0; color: #FFFFFF; font-size: 12px; font-weight: bold; margin-top: 4px; @ https://static-ab.alphwidget.com/script/Push-Script/PRODUCTION/alphapush_main.js?vs=20261201104936.1&client_id=tgHZp6LCG5KuklqvIYgrtB:1
+[    6336ms] [LOG] AlphaReview - CDP Integration initialized @ https://static-ab.alphwidget.com/script/Common-Script/PRODUCTION/alphacore_alpha_data.js?vs=20261126122741.1&client_id=tgHZp6LCG5KuklqvIYgrtB:1
+[    6363ms] [LOG] AlphaReview - Existing DB 'ALPHAREVIEW_FRONT_DB_SHOP_1' deleted successfully or did not exist. @ https://static-ab.alphwidget.com/script/Common-Script/PRODUCTION/alphacore_alpha_data.js?vs=20261126122741.1&client_id=tgHZp6LCG5KuklqvIYgrtB:1
+[    6366ms] [LOG] AlphaReview - ALPHAREVIEW_FRONT_DB_SHOP_1 init. @ https://static-ab.alphwidget.com/script/Common-Script/PRODUCTION/alphacore_alpha_data.js?vs=20261126122741.1&client_id=tgHZp6LCG5KuklqvIYgrtB:1
+[    6366ms] [LOG] AlphaReview - AlphaData init. @ https://static-ab.alphwidget.com/script/Common-Script/PRODUCTION/alphacore_alpha_data.js?vs=20261126122741.1&client_id=tgHZp6LCG5KuklqvIYgrtB:1
+[    6375ms] [WARNING] [alpha-core] [collect] 회원을 읽지 못했다 — 이번 PV 의 회원 축을 비우고 주인 키는 그대로 둔다 @ https://static-ab.alphwidget.com/script/Common-Script/PRODUCTION/alphacore_alpha_data.js?vs=20261126122741.1&client_id=tgHZp6LCG5KuklqvIYgrtB:1
+[    6415ms] [LOG] [workflow-script] kernel ready — zeropointone:1 role=MAIN mobile=false @ https://static-ab.alphwidget.com/script/Workflow-Script/PRODUCTION/alpha-apps-workflow.js:617
+[    6532ms] [LOG] [workflow-script][pending] pending — 예약 0건 · 후보 0건 (문맥 core · epoch 1) @ https://static-ab.alphwidget.com/script/Workflow-Script/PRODUCTION/alpha-apps-workflow.js:617
+[    6535ms] [LOG] [workflow-script][filter] 진입 discover 생략 — hints.filter_watch=false @ https://static-ab.alphwidget.com/script/Workflow-Script/PRODUCTION/alpha-apps-workflow.js:617
+[    6585ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1
+[    6606ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1
+[    6710ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1
+[    6722ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://assets.poxo.com/jet/jet.js:6
+[    6752ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1

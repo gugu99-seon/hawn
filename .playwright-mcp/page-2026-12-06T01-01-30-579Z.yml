@@ -1,0 +1,3513 @@
+- generic [ref=f9e2]:
+  - link [ref=f9e6] [cursor=pointer]:
+    - /url: /sub/portfolio.asp?Txt_agnumber=619
+  - generic [ref=f9e9]:
+    - generic [ref=f9e10]:
+      - link "GEWEB":
+        - /url: /main/index.asp
+        - img "GEWEB" [ref=f9e11] [cursor=pointer]
+    - generic [ref=f9e12]:
+      - generic [ref=f9e16]:
+        - textbox [ref=f9e17]
+        - link [ref=f9e19] [cursor=pointer]:
+          - /url: javascript:void(0);
+      - generic [ref=f9e21]:
+        - list [ref=f9e22]:
+          - listitem [ref=f9e23]:
+            - link "AWARDS 안내" [ref=f9e24] [cursor=pointer]:
+              - /url: /sub/about.asp
+          - listitem [ref=f9e25]:
+            - link "2026 선정작품" [ref=f9e26] [cursor=pointer]:
+              - /url: /sub/list.asp
+          - listitem [ref=f9e27]:
+            - link "수상안내" [ref=f9e28] [cursor=pointer]:
+              - /url: /sub/mark.asp
+          - listitem [ref=f9e29]:
+            - link "문의하기" [ref=f9e30] [cursor=pointer]:
+              - /url: /sub/inquery.asp
+          - listitem [ref=f9e31]:
+            - link "심사등록" [ref=f9e32] [cursor=pointer]:
+              - /url: /mypage/business_nsite.asp
+        - generic [ref=f9e33]:
+          - definition [ref=f9e34]:
+            - link "에이전시 통합검색" [ref=f9e35] [cursor=pointer]:
+              - /url: /sub/recommend.asp
+          - definition [ref=f9e36]:
+            - link "에이전시 견적받기" [ref=f9e37] [cursor=pointer]:
+              - /url: /sub/inquery_project.asp
+          - definition [ref=f9e38]:
+            - link "에이전시 순위정보" [ref=f9e39] [cursor=pointer]:
+              - /url: /sub/agency.asp
+      - list [ref=f9e41]:
+        - listitem [ref=f9e42]:
+          - link "로그인" [ref=f9e43] [cursor=pointer]:
+            - /url: /member/login.asp?loc=%2Fmain%2Findex%2Easp%3F
+        - listitem [ref=f9e44]:
+          - text: /
+          - link "회원가입" [ref=f9e45] [cursor=pointer]:
+            - /url: /member/simple_join_1.asp
+  - generic [ref=f9e46]:
+    - generic [ref=f9e47]:
+      - generic [ref=f9e48]:
+        - generic [ref=f9e49]: 연도별 FINALIST
+        - combobox [ref=f9e51] [cursor=pointer]:
+          - option "연도별 선정작" [selected]
+          - option "2025년"
+          - option "2024년"
+          - option "2023년"
+          - option "2022년"
+          - option "2021년"
+          - option "2020년"
+          - option "2019년"
+          - option "2018년"
+          - option "2017년"
+          - option "2016년"
+      - generic [ref=f9e52]:
+        - list [ref=f9e53]:
+          - listitem [ref=f9e54]:
+            - link "GDWEB 선정작" [ref=f9e55] [cursor=pointer]:
+              - /url: /sub/list.asp
+          - listitem [ref=f9e56]:
+            - link "- WEB 부문" [ref=f9e57] [cursor=pointer]:
+              - /url: /sub/list.asp
+          - listitem [ref=f9e58]:
+            - link "- MOBILE 부문" [ref=f9e59] [cursor=pointer]:
+              - /url: /sub/list.asp?Txt_fgbn=7
+        - list [ref=f9e60]:
+          - listitem [ref=f9e61]:
+            - link "심사방법 및 절차" [ref=f9e62] [cursor=pointer]:
+              - /url: /sub/process.asp
+          - listitem [ref=f9e63]:
+            - link "심사위원" [ref=f9e64] [cursor=pointer]:
+              - /url: /sub/judge.asp
+          - listitem [ref=f9e65]:
+            - link "심사등록" [ref=f9e66] [cursor=pointer]:
+              - /url: /mypage/business_nsite.asp
+          - listitem [ref=f9e67]:
+            - link "수상 신청" [ref=f9e68] [cursor=pointer]:
+              - /url: /sub/mark.asp
+        - list [ref=f9e69]:
+          - listitem [ref=f9e70]:
+            - link "에이전시 검색" [ref=f9e71] [cursor=pointer]:
+              - /url: /sub/recommend.asp
+          - listitem [ref=f9e72]:
+            - link "에이전시 순위" [ref=f9e73] [cursor=pointer]:
+              - /url: /sub/agency.asp
+          - listitem [ref=f9e74]:
+            - link "채용뉴스" [ref=f9e75] [cursor=pointer]:
+              - /url: /boad/bd_free/2/egolist.asp?bd=2
+          - listitem [ref=f9e76]:
+            - link "무료이미지" [ref=f9e77] [cursor=pointer]:
+              - /url: /sharing/index.asp
+        - list [ref=f9e78]:
+          - listitem [ref=f9e79]:
+            - link "일본 웹사이트" [ref=f9e80] [cursor=pointer]:
+              - /url: /sub/list.asp?Txt_fgbn=23
+          - listitem [ref=f9e81]:
+            - link "해외 웹사이트" [ref=f9e82] [cursor=pointer]:
+              - /url: /sub/list.asp?Txt_fgbn=6
+        - list [ref=f9e83]:
+          - listitem [ref=f9e84]:
+            - link "GDWEB 이야기" [ref=f9e85] [cursor=pointer]:
+              - /url: /boad/bd_news/1/egoread.asp?bd=5&typ=0&val=0&itm=&txt=&pg=1&seq=976
+      - generic [ref=f9e86]:
+        - paragraph [ref=f9e87]: 문의
+        - paragraph [ref=f9e88]: TEL 031.994.1250
+        - paragraph [ref=f9e89]: contact@gdweb.co.kr
+        - paragraph [ref=f9e90]: 오전 10시 ~ 오후 6시
+    - generic [ref=f9e91]:
+      - generic [ref=f9e92]:
+        - generic [ref=f9e94]:
+          - generic [ref=f9e97]:
+            - generic [ref=f9e99]:
+              - generic [ref=f9e100]: 수상 관련 기사
+              - list [ref=f9e102]:
+                - generic [ref=f9e104]:
+                  - listitem [ref=f9e107]:
+                    - link [ref=f9e108] [cursor=pointer]:
+                      - /url: http://www.ggilbo.com/news/articleView.html?idxno=856876
+                      - text: "[금강일보] 충남문화재단 홈페이지 '굿디자인웹 디자인 어워즈' 수상"
+                  - listitem [ref=f9e111]:
+                    - link "[한국섬유신문] 씨티케이, 디지털 플랫폼 ‘CTKCLIP’ 지디웹 디자인 어워즈 수상" [ref=f9e112] [cursor=pointer]:
+                      - /url: https://www.ktnews.com/news/articleView.html?idxno=145297
+                  - listitem [ref=f9e115]:
+                    - link [ref=f9e116] [cursor=pointer]:
+                      - /url: https://www.dnews.co.kr/uhtml/view.jsp?idxno=202607091417564670590
+                      - text: "[대한경제] ''더클라브60 워크앤 스테이 여의도'' 홈페이지, ‘2026 굿디자인웹 디자인 어워즈’ 수상"
+                  - listitem [ref=f9e119]:
+                    - link [ref=f9e120] [cursor=pointer]:
+                      - /url: https://v.daum.net/v/20250529112100455
+                      - text: "[매일경제] 코오롱글로벌 ‘대전 하늘채 루시에르’ 홈페이지, 2025 GDWEB 디자인 어워즈 본상 수상"
+                  - listitem [ref=f9e123]:
+                    - link [ref=f9e124] [cursor=pointer]:
+                      - /url: https://v.daum.net/v/20260222220239062
+                      - text: "[전자신문] 니어네트웍스 ''''링크키즈북'''', GDWEB 국내 우수 웹사이트 선정…GS인증 1등급으로 공공 신뢰성 확보"
+                  - listitem [ref=f9e127]:
+                    - link [ref=f9e128] [cursor=pointer]:
+                      - /url: https://v.daum.net/v/20260225000753729
+                      - text: "[강원도민일보] 춘천시의회 홈페이지 웹어워드 수상"
+                  - listitem [ref=f9e131]:
+                    - link [ref=f9e132] [cursor=pointer]:
+                      - /url: https://v.daum.net/v/20260303181323163
+                      - text: "[뉴스원] CHCM 참콤 ''''2025 GDWEB 디자인 어워즈'''' 브론즈 프라이즈 수상"
+                  - listitem [ref=f9e135]:
+                    - link [ref=f9e136] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/310/0000132614?sid=105
+                      - text: "[여성신문] 서로커뮤니케이션, ‘지디웹 디자인 어워즈 2025’ 그랜드 프라이즈 수상"
+                  - listitem [ref=f9e139]:
+                    - link [ref=f9e140] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/018/0006196121?sid=105
+                      - text: "[이데일리] 팀에버플, ‘2025 GDWEB 디자인 어워드’ 2관왕 석권… 디지털 혁신 역량 입증"
+                  - listitem [ref=f9e143]:
+                    - link [ref=f9e144] [cursor=pointer]:
+                      - /url: https://www.dailian.co.kr/news/view/1600507/?sc=Naver
+                      - text: "[데일리안] 하나은행, 금융권 최초 '은퇴준비 신호등·은퇴 MBTI' 서비스 출시"
+                  - listitem [ref=f9e147]:
+                    - link [ref=f9e148] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/016/0002592002?sid=101
+                      - text: "[해럴드경제] 재능그룹, 2025년 ‘지디웹 디자인 어워즈’ 위너 프라이즈 수상"
+                  - listitem [ref=f9e151]:
+                    - link [ref=f9e152] [cursor=pointer]:
+                      - /url: https://gamefocus.co.kr/detail.php?number=165139
+                      - text: "[게임포커스] 밸로프 '2025 지디웹 디자인 어워드' 웹부문 위너 프라이즈 수상"
+                  - listitem [ref=f9e155]:
+                    - link [ref=f9e156] [cursor=pointer]:
+                      - /url: https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578999915417
+                      - text: "[메가경제] 베스플러스, ‘2025 지디웹 위너 프라이즈’ 수상... 창립 10주년 맞아 디지털 혁신 인정받아"
+                  - listitem [ref=f9e159]:
+                    - link [ref=f9e160] [cursor=pointer]:
+                      - /url: https://edu.donga.com/news/articleView.html?idxno=82215
+                      - text: "[E동아] 천재교과서 해법독서논술, 20주년 기념 홈페이지 리뉴얼 오픈...’지디웹 디자인 어워즈’ 수상까지"
+                  - listitem [ref=f9e163]:
+                    - link [ref=f9e164] [cursor=pointer]:
+                      - /url: https://www.dailysecu.com/news/articleView.html?idxno=164104
+                      - text: "[데일리시큐] 디앤커머스, '2025 지디웹 디자인 어워드'서 웹 부문 Winner Prize 수상"
+                  - listitem [ref=f9e167]:
+                    - link [ref=f9e168] [cursor=pointer]:
+                      - /url: https://www.it-b.co.kr/news/articleView.html?idxno=80823
+                      - text: "[아이티비즈] 스퀘어노트 ‘깊카’, 2025 지디웹 디자인 어워드 수상 작품으로 선정"
+                  - listitem [ref=f9e171]:
+                    - link [ref=f9e172] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/003/0013016874?sid=101
+                      - text: "[뉴시스] 대교 써밋, ‘지디웹 디자인 어워드’ 웹 부문 브론즈 수상"
+                  - listitem [ref=f9e175]:
+                    - link [ref=f9e176] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/030/0003274286?sid=101
+                      - text: "[전자신문] 서로커뮤니케이션, '2024 웹 어워드 코리아'·'GDWEB DESIGN AWARDS'서 총 8개 수상"
+                  - listitem [ref=f9e179]:
+                    - link [ref=f9e180] [cursor=pointer]:
+                      - /url: https://v.daum.net/v/20250108143031716
+                      - text: "[이데일리] 티캐스트, <2024 지디웹 디자인 어워드> 골든 프라이즈 수상"
+                  - listitem [ref=f9e183]:
+                    - link [ref=f9e184] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/008/0005129346?sid=101
+                      - text: "[머니투데이] 이랜서, '2024지디웹 디자인 어워드' 위너프라이즈 수상"
+                  - listitem [ref=f9e187]:
+                    - link [ref=f9e188] [cursor=pointer]:
+                      - /url: https://www.sentv.co.kr/article/view/sentv202412100136
+                      - text: "[서울경제TV] 하이어코퍼레이션 HILO WAVE, 지디웹 디자인 어워즈서 혁신 디자인 인정받아"
+                  - listitem [ref=f9e191]:
+                    - link [ref=f9e192] [cursor=pointer]:
+                      - /url: https://www.dnews.co.kr/uhtml/view.jsp?idxno=202408131454332060366
+                      - text: "[대한경제] 선진엔지니어링, ‘2024 GDWEB 디자인 어워즈’ 수상"
+                  - listitem [ref=f9e195]:
+                    - link [ref=f9e196] [cursor=pointer]:
+                      - /url: https://v.daum.net/v/20240904110650669
+                      - text: "[이데일리] 천재교과서 밀크티초등, ‘2024 지디웹 디자인 어워즈’ 위너프라이즈 수상"
+                  - listitem [ref=f9e199]:
+                    - link [ref=f9e200] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/008/0005082718?sid=101
+                      - text: "[머니투데이] 듀얼소닉, '2024 지디웹 디자인 어워즈' 웹 부문 위너프라이즈 수상"
+                  - listitem [ref=f9e203]:
+                    - link [ref=f9e204] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/215/0001165974?sid=101
+                      - text: "[한국경제TV] 웹에이전시 디엘스, ‘2024 GDWEB 디자인 어워즈’ Winner Prize 수상"
+                  - listitem [ref=f9e207]:
+                    - link [ref=f9e208] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/081/0003445124?sid=101
+                      - text: "[서울신문] 교육지대 족보닷컴, ‘지디웹 디자인 어워드’ 위너프라이즈 수상"
+                  - listitem [ref=f9e211]:
+                    - link [ref=f9e212] [cursor=pointer]:
+                      - /url: https://www.itbiznews.com/news/articleView.html?idxno=124772
+                      - text: "[IT비즈뉴스] 뮤자인, 지디웹 디자인 어워드 2023 GRAND PRIZE 수상"
+                  - listitem [ref=f9e215]:
+                    - link [ref=f9e216] [cursor=pointer]:
+                      - /url: https://www.viva100.com/main/view.php?key=20240409010003068
+                      - text: "[브릿지경제] 대우건설, ‘블랑 써밋 74’ 홈페이지 ‘2024 굿디자인웹 디자인 어워즈’ 수상"
+                  - listitem [ref=f9e219]:
+                    - link [ref=f9e220] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/003/0012367008?sid=101
+                      - text: "[뉴시스] 오뚜기, '2023 지디웹 디자인 어워즈’ 웹 부문 식품분야 대상 수상"
+                  - listitem [ref=f9e223]:
+                    - link [ref=f9e224] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/003/0012338230?sid=102
+                      - text: "[뉴시스] GC \"'2023 지디웹 디자인 어워즈'서 건강분야 대상수상\""
+                  - listitem [ref=f9e227]:
+                    - link [ref=f9e228] [cursor=pointer]:
+                      - /url: https://www.ekn.kr/web/view.php?key=20240115001632052
+                      - text: "[에너지경제] 금성출판사 푸르넷, 지디웹 디자인 어워즈 위너프라이즈 수상"
+                  - listitem [ref=f9e231]:
+                    - link [ref=f9e232] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/011/0004222076?sid=101
+                      - text: "[서울경제] 라이브커머스 전문기업 세모라이브, 2023 지디웹 디자인 어워드 위너프라이즈 수상"
+                  - listitem [ref=f9e235]:
+                    - link [ref=f9e236] [cursor=pointer]:
+                      - /url: https://v.daum.net/v/20230629151641442
+                      - text: "[아이뉴스24] S-OIL, 2023국가서비스대상서 주유소 부문 '6년 연속 1위'"
+                  - listitem [ref=f9e239]:
+                    - link [ref=f9e240] [cursor=pointer]:
+                      - /url: http://www.m-i.kr/news/articleView.html?idxno=1009791
+                      - text: "[매일일보] 김포 문화공간 플랫폼 소곳소곳 김포 ‘2023 지디웹 디자인 어워즈’ 위너프라이즈 수상"
+                  - listitem [ref=f9e243]:
+                    - link [ref=f9e244] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/031/0000738929?sid=101
+                      - text: "[아이뉴스24] CJ프레시웨이, 공식 홈페이지 리뉴얼 오픈…ESG경영 강화"
+                  - listitem [ref=f9e247]:
+                    - link [ref=f9e248] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/031/0000724726?sid=101
+                      - text: "[아이뉴스24] 아이엘사이언스, 영문 홈페이지 개설...글로벌 진출 박차"
+                  - listitem [ref=f9e251]:
+                    - link [ref=f9e252] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/215/0001080109?sid=101
+                      - text: "[한국경제TV] 삼양화학그룹, '2022 지디웹 디자인 어워즈' 수상…\"전문성·비주얼 차별성 모두 갖춰\""
+                  - listitem [ref=f9e255]:
+                    - link [ref=f9e256] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/417/0000883541?sid=101
+                      - text: "[MoneyS] 파스텔몰, '2022 굿디자인웹디자인 어워즈' 수상"
+                  - listitem [ref=f9e259]:
+                    - link [ref=f9e260] [cursor=pointer]:
+                      - /url: https://v.daum.net/v/20221227085228879
+                      - text: "[스포츠조선] 365mc-김명중 작가 협업 '허파고리 사진전', GDWEB 디자인 어워즈 수상"
+                  - listitem [ref=f9e263]:
+                    - link [ref=f9e264] [cursor=pointer]:
+                      - /url: http://www.lawissue.co.kr/view.php?ud=202212050909147413204ead0791_12
+                      - text: "[로이슈] ‘KMPlex’ 굿디자인웹 GDWEB 디자인 어워즈 수상 外"
+                  - listitem [ref=f9e267]:
+                    - link [ref=f9e268] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/003/0011550048?sid=102
+                      - text: "[뉴시스] GC녹십자그룹 채용 홈페이지, 굿디자인웹 디자인 어워즈 수상"
+                  - listitem [ref=f9e271]:
+                    - link [ref=f9e272] [cursor=pointer]:
+                      - /url: http://www.kdpress.co.kr/news/articleView.html?idxno=116342
+                      - text: "[데일리경제] 소프트웨어 개발 전문기업 소통파이브, ‘2021 GDWEB(지디웹) 디자인 어워즈’ 동상 수상"
+                  - listitem [ref=f9e275]:
+                    - link [ref=f9e276] [cursor=pointer]:
+                      - /url: http://www.shinailbo.co.kr/news/articleView.html?idxno=1580247
+                      - text: "[신아일보] 금성출판사, 2022 굿디자인웹 디자인 어워즈 교육 부문 위너프라이즈 수상"
+                  - listitem [ref=f9e279]:
+                    - link [ref=f9e280] [cursor=pointer]:
+                      - /url: https://www.ekn.kr/web/view.php?key=20210126010005941
+                      - text: "[에너지경제신문 ] 한양사이버대 ‘굿디자인웹 디자인 어워즈’ 2020 교육기관분야 GRAND PRIZE 수상"
+                  - listitem [ref=f9e283]:
+                    - link [ref=f9e284] [cursor=pointer]:
+                      - /url: https://entertain.naver.com/read?oid=416&aid=0000270076
+                      - text: "[SBS연애뉴스] SBS연예뉴스 홈페이지, '굿디자인웹 디자인 어워즈' 엔터 부문 수상"
+                  - listitem [ref=f9e287]:
+                    - link [ref=f9e288] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/029/0000118805?sid=105
+                      - text: "[디지털타임스] 기아차 프라이드 홈피 `굿디자인웹`대상"
+                  - listitem [ref=f9e291]:
+                    - link [ref=f9e292] [cursor=pointer]:
+                      - /url: https://www.donga.com/news/article/all/20220617/113985358/1
+                      - text: "[동아일보] 서울랜드 “홈페이지 서버 가비아 클라우드로 전환, 온라인 서비스 강화에 큰 힘”"
+                  - listitem [ref=f9e295]:
+                    - link [ref=f9e296] [cursor=pointer]:
+                      - /url: http://www.busaneconomy.com/news/articleView.html?idxno=201376
+                      - text: "[부산제일경제] 국립해양박물관 ‘리뉴얼’ 홈페이지, 굿디자인‘ 사이트로 선정"
+                  - listitem [ref=f9e299]:
+                    - link [ref=f9e300] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/029/0002640807?sid=105
+                      - text: "[디지털타임스] 엔씨소프트, 홈페이지 시상식 3관왕 달성"
+                  - listitem [ref=f9e303]:
+                    - link [ref=f9e304] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/296/0000056892?sid=101
+                      - text: "[코메디닷컴] GC셀, 2022 굿디자인웹 디자인 어워즈 수상"
+                  - listitem [ref=f9e307]:
+                    - link [ref=f9e308] [cursor=pointer]:
+                      - /url: https://www.getnews.co.kr/news/articleView.html?idxno=579290
+                      - text: "[글로벌경제신문] GC녹십자웰빙, 2022 굿디자인웹 디자인 어워즈 위너프라이즈 수상"
+                  - listitem [ref=f9e311]:
+                    - link [ref=f9e312] [cursor=pointer]:
+                      - /url: https://www.etnews.com/20211129000003
+                      - text: "[전자신문] 글로벌 모빌리티 플랫폼 '무브', 굿디자인웹 디자인 어워즈 수상"
+                  - listitem [ref=f9e315]:
+                    - link [ref=f9e316] [cursor=pointer]:
+                      - /url: https://www.donga.com/news/article/all/20211015/109727145/1
+                      - text: "[동아일보] 한양건설 ‘더챔버’ 홈페이지, ‘굿디자인웹 디자인 어워즈’ 수상"
+                  - listitem [ref=f9e319]:
+                    - link [ref=f9e320] [cursor=pointer]:
+                      - /url: http://www.ggilbo.com/news/articleView.html?idxno=856876
+                      - text: "[금강일보] 충남문화재단 홈페이지 '굿디자인웹 디자인 어워즈' 수상"
+                  - listitem [ref=f9e323]:
+                    - link [ref=f9e324] [cursor=pointer]:
+                      - /url: https://www.ktnews.com/news/articleView.html?idxno=145297
+                      - text: "[한국섬유신문] 씨티케이, 디지털 플랫폼 ‘CTKCLIP’ 지디웹 디자인 어워즈 수상"
+                  - listitem [ref=f9e327]:
+                    - link [ref=f9e328] [cursor=pointer]:
+                      - /url: https://www.dnews.co.kr/uhtml/view.jsp?idxno=202607091417564670590
+                      - text: "[대한경제] ''더클라브60 워크앤 스테이 여의도'' 홈페이지, ‘2026 굿디자인웹 디자인 어워즈’ 수상"
+                  - listitem [ref=f9e331]:
+                    - link [ref=f9e332] [cursor=pointer]:
+                      - /url: https://v.daum.net/v/20250529112100455
+                      - text: "[매일경제] 코오롱글로벌 ‘대전 하늘채 루시에르’ 홈페이지, 2025 GDWEB 디자인 어워즈 본상 수상"
+                  - listitem [ref=f9e335]:
+                    - link [ref=f9e336] [cursor=pointer]:
+                      - /url: https://v.daum.net/v/20260222220239062
+                      - text: "[전자신문] 니어네트웍스 ''''링크키즈북'''', GDWEB 국내 우수 웹사이트 선정…GS인증 1등급으로 공공 신뢰성 확보"
+                  - listitem [ref=f9e339]:
+                    - link [ref=f9e340] [cursor=pointer]:
+                      - /url: https://v.daum.net/v/20260225000753729
+                      - text: "[강원도민일보] 춘천시의회 홈페이지 웹어워드 수상"
+                  - listitem [ref=f9e343]:
+                    - link [ref=f9e344] [cursor=pointer]:
+                      - /url: https://v.daum.net/v/20260303181323163
+                      - text: "[뉴스원] CHCM 참콤 ''''2025 GDWEB 디자인 어워즈'''' 브론즈 프라이즈 수상"
+                  - listitem [ref=f9e347]:
+                    - link [ref=f9e348] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/310/0000132614?sid=105
+                      - text: "[여성신문] 서로커뮤니케이션, ‘지디웹 디자인 어워즈 2025’ 그랜드 프라이즈 수상"
+                  - listitem [ref=f9e351]:
+                    - link [ref=f9e352] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/018/0006196121?sid=105
+                      - text: "[이데일리] 팀에버플, ‘2025 GDWEB 디자인 어워드’ 2관왕 석권… 디지털 혁신 역량 입증"
+                  - listitem [ref=f9e355]:
+                    - link [ref=f9e356] [cursor=pointer]:
+                      - /url: https://www.dailian.co.kr/news/view/1600507/?sc=Naver
+                      - text: "[데일리안] 하나은행, 금융권 최초 '은퇴준비 신호등·은퇴 MBTI' 서비스 출시"
+                  - listitem [ref=f9e359]:
+                    - link [ref=f9e360] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/016/0002592002?sid=101
+                      - text: "[해럴드경제] 재능그룹, 2025년 ‘지디웹 디자인 어워즈’ 위너 프라이즈 수상"
+                  - listitem [ref=f9e363]:
+                    - link [ref=f9e364] [cursor=pointer]:
+                      - /url: https://gamefocus.co.kr/detail.php?number=165139
+                      - text: "[게임포커스] 밸로프 '2025 지디웹 디자인 어워드' 웹부문 위너 프라이즈 수상"
+                  - listitem [ref=f9e367]:
+                    - link [ref=f9e368] [cursor=pointer]:
+                      - /url: https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578999915417
+                      - text: "[메가경제] 베스플러스, ‘2025 지디웹 위너 프라이즈’ 수상... 창립 10주년 맞아 디지털 혁신 인정받아"
+                  - listitem [ref=f9e371]:
+                    - link [ref=f9e372] [cursor=pointer]:
+                      - /url: https://edu.donga.com/news/articleView.html?idxno=82215
+                      - text: "[E동아] 천재교과서 해법독서논술, 20주년 기념 홈페이지 리뉴얼 오픈...’지디웹 디자인 어워즈’ 수상까지"
+                  - listitem [ref=f9e375]:
+                    - link [ref=f9e376] [cursor=pointer]:
+                      - /url: https://www.dailysecu.com/news/articleView.html?idxno=164104
+                      - text: "[데일리시큐] 디앤커머스, '2025 지디웹 디자인 어워드'서 웹 부문 Winner Prize 수상"
+                  - listitem [ref=f9e379]:
+                    - link [ref=f9e380] [cursor=pointer]:
+                      - /url: https://www.it-b.co.kr/news/articleView.html?idxno=80823
+                      - text: "[아이티비즈] 스퀘어노트 ‘깊카’, 2025 지디웹 디자인 어워드 수상 작품으로 선정"
+                  - listitem [ref=f9e383]:
+                    - link [ref=f9e384] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/003/0013016874?sid=101
+                      - text: "[뉴시스] 대교 써밋, ‘지디웹 디자인 어워드’ 웹 부문 브론즈 수상"
+                  - listitem [ref=f9e387]:
+                    - link [ref=f9e388] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/030/0003274286?sid=101
+                      - text: "[전자신문] 서로커뮤니케이션, '2024 웹 어워드 코리아'·'GDWEB DESIGN AWARDS'서 총 8개 수상"
+                  - listitem [ref=f9e391]:
+                    - link [ref=f9e392] [cursor=pointer]:
+                      - /url: https://v.daum.net/v/20250108143031716
+                      - text: "[이데일리] 티캐스트, <2024 지디웹 디자인 어워드> 골든 프라이즈 수상"
+                  - listitem [ref=f9e395]:
+                    - link [ref=f9e396] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/008/0005129346?sid=101
+                      - text: "[머니투데이] 이랜서, '2024지디웹 디자인 어워드' 위너프라이즈 수상"
+                  - listitem [ref=f9e399]:
+                    - link [ref=f9e400] [cursor=pointer]:
+                      - /url: https://www.sentv.co.kr/article/view/sentv202412100136
+                      - text: "[서울경제TV] 하이어코퍼레이션 HILO WAVE, 지디웹 디자인 어워즈서 혁신 디자인 인정받아"
+                  - listitem [ref=f9e403]:
+                    - link [ref=f9e404] [cursor=pointer]:
+                      - /url: https://www.dnews.co.kr/uhtml/view.jsp?idxno=202408131454332060366
+                      - text: "[대한경제] 선진엔지니어링, ‘2024 GDWEB 디자인 어워즈’ 수상"
+                  - listitem [ref=f9e407]:
+                    - link [ref=f9e408] [cursor=pointer]:
+                      - /url: https://v.daum.net/v/20240904110650669
+                      - text: "[이데일리] 천재교과서 밀크티초등, ‘2024 지디웹 디자인 어워즈’ 위너프라이즈 수상"
+                  - listitem [ref=f9e411]:
+                    - link [ref=f9e412] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/008/0005082718?sid=101
+                      - text: "[머니투데이] 듀얼소닉, '2024 지디웹 디자인 어워즈' 웹 부문 위너프라이즈 수상"
+                  - listitem [ref=f9e415]:
+                    - link [ref=f9e416] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/215/0001165974?sid=101
+                      - text: "[한국경제TV] 웹에이전시 디엘스, ‘2024 GDWEB 디자인 어워즈’ Winner Prize 수상"
+                  - listitem [ref=f9e419]:
+                    - link [ref=f9e420] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/081/0003445124?sid=101
+                      - text: "[서울신문] 교육지대 족보닷컴, ‘지디웹 디자인 어워드’ 위너프라이즈 수상"
+                  - listitem [ref=f9e423]:
+                    - link [ref=f9e424] [cursor=pointer]:
+                      - /url: https://www.itbiznews.com/news/articleView.html?idxno=124772
+                      - text: "[IT비즈뉴스] 뮤자인, 지디웹 디자인 어워드 2023 GRAND PRIZE 수상"
+                  - listitem [ref=f9e427]:
+                    - link [ref=f9e428] [cursor=pointer]:
+                      - /url: https://www.viva100.com/main/view.php?key=20240409010003068
+                      - text: "[브릿지경제] 대우건설, ‘블랑 써밋 74’ 홈페이지 ‘2024 굿디자인웹 디자인 어워즈’ 수상"
+                  - listitem [ref=f9e431]:
+                    - link [ref=f9e432] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/003/0012367008?sid=101
+                      - text: "[뉴시스] 오뚜기, '2023 지디웹 디자인 어워즈’ 웹 부문 식품분야 대상 수상"
+                  - listitem [ref=f9e435]:
+                    - link [ref=f9e436] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/003/0012338230?sid=102
+                      - text: "[뉴시스] GC \"'2023 지디웹 디자인 어워즈'서 건강분야 대상수상\""
+                  - listitem [ref=f9e439]:
+                    - link [ref=f9e440] [cursor=pointer]:
+                      - /url: https://www.ekn.kr/web/view.php?key=20240115001632052
+                      - text: "[에너지경제] 금성출판사 푸르넷, 지디웹 디자인 어워즈 위너프라이즈 수상"
+                  - listitem [ref=f9e443]:
+                    - link [ref=f9e444] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/011/0004222076?sid=101
+                      - text: "[서울경제] 라이브커머스 전문기업 세모라이브, 2023 지디웹 디자인 어워드 위너프라이즈 수상"
+                  - listitem [ref=f9e447]:
+                    - link [ref=f9e448] [cursor=pointer]:
+                      - /url: https://v.daum.net/v/20230629151641442
+                      - text: "[아이뉴스24] S-OIL, 2023국가서비스대상서 주유소 부문 '6년 연속 1위'"
+                  - listitem [ref=f9e451]:
+                    - link [ref=f9e452] [cursor=pointer]:
+                      - /url: http://www.m-i.kr/news/articleView.html?idxno=1009791
+                      - text: "[매일일보] 김포 문화공간 플랫폼 소곳소곳 김포 ‘2023 지디웹 디자인 어워즈’ 위너프라이즈 수상"
+                  - listitem [ref=f9e455]:
+                    - link [ref=f9e456] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/031/0000738929?sid=101
+                      - text: "[아이뉴스24] CJ프레시웨이, 공식 홈페이지 리뉴얼 오픈…ESG경영 강화"
+                  - listitem [ref=f9e459]:
+                    - link [ref=f9e460] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/031/0000724726?sid=101
+                      - text: "[아이뉴스24] 아이엘사이언스, 영문 홈페이지 개설...글로벌 진출 박차"
+                  - listitem [ref=f9e463]:
+                    - link [ref=f9e464] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/215/0001080109?sid=101
+                      - text: "[한국경제TV] 삼양화학그룹, '2022 지디웹 디자인 어워즈' 수상…\"전문성·비주얼 차별성 모두 갖춰\""
+                  - listitem [ref=f9e467]:
+                    - link [ref=f9e468] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/417/0000883541?sid=101
+                      - text: "[MoneyS] 파스텔몰, '2022 굿디자인웹디자인 어워즈' 수상"
+                  - listitem [ref=f9e471]:
+                    - link [ref=f9e472] [cursor=pointer]:
+                      - /url: https://v.daum.net/v/20221227085228879
+                      - text: "[스포츠조선] 365mc-김명중 작가 협업 '허파고리 사진전', GDWEB 디자인 어워즈 수상"
+                  - listitem [ref=f9e475]:
+                    - link [ref=f9e476] [cursor=pointer]:
+                      - /url: http://www.lawissue.co.kr/view.php?ud=202212050909147413204ead0791_12
+                      - text: "[로이슈] ‘KMPlex’ 굿디자인웹 GDWEB 디자인 어워즈 수상 外"
+                  - listitem [ref=f9e479]:
+                    - link [ref=f9e480] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/003/0011550048?sid=102
+                      - text: "[뉴시스] GC녹십자그룹 채용 홈페이지, 굿디자인웹 디자인 어워즈 수상"
+                  - listitem [ref=f9e483]:
+                    - link [ref=f9e484] [cursor=pointer]:
+                      - /url: http://www.kdpress.co.kr/news/articleView.html?idxno=116342
+                      - text: "[데일리경제] 소프트웨어 개발 전문기업 소통파이브, ‘2021 GDWEB(지디웹) 디자인 어워즈’ 동상 수상"
+                  - listitem [ref=f9e487]:
+                    - link [ref=f9e488] [cursor=pointer]:
+                      - /url: http://www.shinailbo.co.kr/news/articleView.html?idxno=1580247
+                      - text: "[신아일보] 금성출판사, 2022 굿디자인웹 디자인 어워즈 교육 부문 위너프라이즈 수상"
+                  - listitem [ref=f9e491]:
+                    - link [ref=f9e492] [cursor=pointer]:
+                      - /url: https://www.ekn.kr/web/view.php?key=20210126010005941
+                      - text: "[에너지경제신문 ] 한양사이버대 ‘굿디자인웹 디자인 어워즈’ 2020 교육기관분야 GRAND PRIZE 수상"
+                  - listitem [ref=f9e495]:
+                    - link [ref=f9e496] [cursor=pointer]:
+                      - /url: https://entertain.naver.com/read?oid=416&aid=0000270076
+                      - text: "[SBS연애뉴스] SBS연예뉴스 홈페이지, '굿디자인웹 디자인 어워즈' 엔터 부문 수상"
+                  - listitem [ref=f9e499]:
+                    - link [ref=f9e500] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/029/0000118805?sid=105
+                      - text: "[디지털타임스] 기아차 프라이드 홈피 `굿디자인웹`대상"
+                  - listitem [ref=f9e503]:
+                    - link [ref=f9e504] [cursor=pointer]:
+                      - /url: https://www.donga.com/news/article/all/20220617/113985358/1
+                      - text: "[동아일보] 서울랜드 “홈페이지 서버 가비아 클라우드로 전환, 온라인 서비스 강화에 큰 힘”"
+                  - listitem [ref=f9e507]:
+                    - link [ref=f9e508] [cursor=pointer]:
+                      - /url: http://www.busaneconomy.com/news/articleView.html?idxno=201376
+                      - text: "[부산제일경제] 국립해양박물관 ‘리뉴얼’ 홈페이지, 굿디자인‘ 사이트로 선정"
+                  - listitem [ref=f9e511]:
+                    - link [ref=f9e512] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/029/0002640807?sid=105
+                      - text: "[디지털타임스] 엔씨소프트, 홈페이지 시상식 3관왕 달성"
+                  - listitem [ref=f9e515]:
+                    - link [ref=f9e516] [cursor=pointer]:
+                      - /url: https://n.news.naver.com/mnews/article/296/0000056892?sid=101
+                      - text: "[코메디닷컴] GC셀, 2022 굿디자인웹 디자인 어워즈 수상"
+                  - listitem [ref=f9e519]:
+                    - link [ref=f9e520] [cursor=pointer]:
+                      - /url: https://www.getnews.co.kr/news/articleView.html?idxno=579290
+                      - text: "[글로벌경제신문] GC녹십자웰빙, 2022 굿디자인웹 디자인 어워즈 위너프라이즈 수상"
+                  - listitem [ref=f9e523]:
+                    - link [ref=f9e524] [cursor=pointer]:
+                      - /url: https://www.etnews.com/20211129000003
+                      - text: "[전자신문] 글로벌 모빌리티 플랫폼 '무브', 굿디자인웹 디자인 어워즈 수상"
+                  - listitem [ref=f9e527]:
+                    - link [ref=f9e528] [cursor=pointer]:
+                      - /url: https://www.donga.com/news/article/all/20211015/109727145/1
+                      - text: "[동아일보] 한양건설 ‘더챔버’ 홈페이지, ‘굿디자인웹 디자인 어워즈’ 수상"
+                  - listitem [ref=f9e531]:
+                    - link [ref=f9e532] [cursor=pointer]:
+                      - /url: http://www.ggilbo.com/news/articleView.html?idxno=856876
+                      - text: "[금강일보] 충남문화재단 홈페이지 '굿디자인웹 디자인 어워즈' 수상"
+              - generic [ref=f9e533]:
+                - link "전체보기":
+                  - /url: /sub/article_news.asp
+                  - paragraph [ref=f9e534] [cursor=pointer]: 전체보기
+            - generic [ref=f9e535]:
+              - generic [ref=f9e536]: 에이전시순위
+              - list [ref=f9e538]:
+                - generic [ref=f9e540]:
+                  - listitem [ref=f9e543]:
+                    - link [ref=f9e544] [cursor=pointer]:
+                      - /url: /sub/portfolio.asp?Txt_agnumber=15
+                      - paragraph [ref=f9e545]: 5위 거인소프트 (1,886.03)
+                  - listitem [ref=f9e548]:
+                    - link [ref=f9e549] [cursor=pointer]:
+                      - /url: /sub/portfolio.asp?Txt_agnumber=290
+                      - paragraph [ref=f9e550]: 1위 플러스엑스 (2,469.95)
+                  - listitem [ref=f9e553]:
+                    - link [ref=f9e554] [cursor=pointer]:
+                      - /url: /sub/portfolio.asp?Txt_agnumber=440
+                      - paragraph [ref=f9e555]: 2위 소이정 (2,081.24)
+                  - listitem [ref=f9e558]:
+                    - link [ref=f9e559] [cursor=pointer]:
+                      - /url: /sub/portfolio.asp?Txt_agnumber=132
+                      - paragraph [ref=f9e560]: 3위 스튜디오 제이티 (1,940.35)
+                  - listitem [ref=f9e563]:
+                    - link [ref=f9e564] [cursor=pointer]:
+                      - /url: /sub/portfolio.asp?Txt_agnumber=71
+                      - paragraph [ref=f9e565]: 4위 디파이 (DFY®) (1,909.93)
+                  - listitem [ref=f9e568]:
+                    - link [ref=f9e569] [cursor=pointer]:
+                      - /url: /sub/portfolio.asp?Txt_agnumber=15
+                      - paragraph [ref=f9e570]: 5위 거인소프트 (1,886.03)
+                  - listitem [ref=f9e573]:
+                    - link [ref=f9e574] [cursor=pointer]:
+                      - /url: /sub/portfolio.asp?Txt_agnumber=290
+                      - paragraph [ref=f9e575]: 1위 플러스엑스 (2,469.95)
+                  - listitem [ref=f9e578]:
+                    - link [ref=f9e579] [cursor=pointer]:
+                      - /url: /sub/portfolio.asp?Txt_agnumber=440
+                      - paragraph [ref=f9e580]: 2위 소이정 (2,081.24)
+                  - listitem [ref=f9e583]:
+                    - link [ref=f9e584] [cursor=pointer]:
+                      - /url: /sub/portfolio.asp?Txt_agnumber=132
+                      - paragraph [ref=f9e585]: 3위 스튜디오 제이티 (1,940.35)
+                  - listitem [ref=f9e588]:
+                    - link [ref=f9e589] [cursor=pointer]:
+                      - /url: /sub/portfolio.asp?Txt_agnumber=71
+                      - paragraph [ref=f9e590]: 4위 디파이 (DFY®) (1,909.93)
+                  - listitem [ref=f9e593]:
+                    - link [ref=f9e594] [cursor=pointer]:
+                      - /url: /sub/portfolio.asp?Txt_agnumber=15
+                      - paragraph [ref=f9e595]: 5위 거인소프트 (1,886.03)
+              - generic [ref=f9e596]:
+                - link "순위전체보기":
+                  - /url: /sub/agency.asp
+                  - paragraph [ref=f9e597] [cursor=pointer]: 순위전체보기
+          - heading [level=2] [ref=f9e598]:
+            - generic [ref=f9e599]:
+              - text: ※ [WEB/APP/AX 구축 및 운영. 에이전시 견적 받기 서비스]
+              - link "프로젝트의 성격/예산/업종에 적합한 에이전시들을 선별해 찾아 드립니다. ➡" [ref=f9e600] [cursor=pointer]:
+                - /url: /sub/inquery_project.asp
+          - list [ref=f9e603]:
+            - listitem [ref=f9e604]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=210
+                - img [ref=f9e605] [cursor=pointer]
+            - listitem [ref=f9e606]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=745
+                - img [ref=f9e607] [cursor=pointer]
+            - listitem [ref=f9e608]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=69
+                - img [ref=f9e609] [cursor=pointer]
+            - listitem [ref=f9e610]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=37
+                - img [ref=f9e611] [cursor=pointer]
+            - listitem [ref=f9e612]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=218
+                - img [ref=f9e613] [cursor=pointer]
+            - listitem [ref=f9e614]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=63
+                - img [ref=f9e615] [cursor=pointer]
+            - listitem [ref=f9e616]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=235
+                - img [ref=f9e617] [cursor=pointer]
+            - listitem [ref=f9e618]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=113
+                - img [ref=f9e619] [cursor=pointer]
+            - listitem [ref=f9e620]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=860
+                - img [ref=f9e621] [cursor=pointer]
+            - listitem [ref=f9e622]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=742
+                - img [ref=f9e623] [cursor=pointer]
+            - listitem [ref=f9e624]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=15
+                - img [ref=f9e625] [cursor=pointer]
+            - listitem [ref=f9e626]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=123
+                - img [ref=f9e627] [cursor=pointer]
+            - listitem [ref=f9e628]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=724
+                - img [ref=f9e629] [cursor=pointer]
+            - listitem [ref=f9e630]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=290
+                - img [ref=f9e631] [cursor=pointer]
+            - listitem [ref=f9e632]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=553
+                - img [ref=f9e633] [cursor=pointer]
+            - listitem [ref=f9e634]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=273
+                - img [ref=f9e635] [cursor=pointer]
+            - listitem [ref=f9e636]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=23
+                - img [ref=f9e637] [cursor=pointer]
+            - listitem [ref=f9e638]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=223
+                - img [ref=f9e639] [cursor=pointer]
+            - listitem [ref=f9e640]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=696
+                - img [ref=f9e641] [cursor=pointer]
+            - listitem [ref=f9e642]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=287
+                - img [ref=f9e643] [cursor=pointer]
+            - listitem [ref=f9e644]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=440
+                - img [ref=f9e645] [cursor=pointer]
+            - listitem [ref=f9e646]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=648
+                - img [ref=f9e647] [cursor=pointer]
+            - listitem [ref=f9e648]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=663
+                - img [ref=f9e649] [cursor=pointer]
+            - listitem [ref=f9e650]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=816
+                - img [ref=f9e651] [cursor=pointer]
+            - listitem [ref=f9e652]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=119
+                - img [ref=f9e653] [cursor=pointer]
+            - listitem [ref=f9e654]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=100
+                - img [ref=f9e655] [cursor=pointer]
+            - listitem [ref=f9e656]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=104
+                - img [ref=f9e657] [cursor=pointer]
+            - listitem [ref=f9e658]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=71
+                - img [ref=f9e659] [cursor=pointer]
+            - listitem [ref=f9e660]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=127
+                - img [ref=f9e661] [cursor=pointer]
+            - listitem [ref=f9e662]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=89
+                - img [ref=f9e663] [cursor=pointer]
+            - listitem [ref=f9e664]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=35
+                - img [ref=f9e665] [cursor=pointer]
+            - listitem [ref=f9e666]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=619
+                - img [ref=f9e667] [cursor=pointer]
+            - listitem [ref=f9e668]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=87
+                - img [ref=f9e669] [cursor=pointer]
+            - listitem [ref=f9e670]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=321
+                - img [ref=f9e671] [cursor=pointer]
+            - listitem [ref=f9e672]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=48
+                - img [ref=f9e673] [cursor=pointer]
+          - heading [level=2] [ref=f9e674]:
+            - generic [ref=f9e675]:
+              - text: "[2026년 선정작]"
+              - link:
+                - /url: /sub/list.asp
+          - heading [level=2] [ref=f9e676]
+          - generic [ref=f9e678]:
+            - list [ref=f9e679]:
+              - listitem [ref=f9e680]:
+                - generic [ref=f9e681]:
+                  - generic [ref=f9e682]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28913
+                      - img [ref=f9e683] [cursor=pointer]
+                  - generic [ref=f9e684]:
+                    - paragraph [ref=f9e685]:
+                      - link "Infinique 디자인 스튜디오 인피니크" [ref=f9e686] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e687]: 26.12.04
+                  - generic [ref=f9e688]:
+                    - generic [ref=f9e690]:
+                      - term [ref=f9e691]:
+                        - link [ref=f9e692] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e694]:
+                        - link [ref=f9e695] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e697]: 1,448
+              - listitem [ref=f9e698]:
+                - generic [ref=f9e699]:
+                  - generic [ref=f9e700]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28551
+                      - img [ref=f9e701] [cursor=pointer]
+                  - generic [ref=f9e702]:
+                    - paragraph [ref=f9e703]:
+                      - link "쌤랩스(SSAMLABS)" [ref=f9e704] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e705]: 26.12.03
+                  - generic [ref=f9e706]:
+                    - generic [ref=f9e708]:
+                      - term [ref=f9e709]:
+                        - link [ref=f9e710] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e712]:
+                        - link [ref=f9e713] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e715]: 4,042
+              - listitem [ref=f9e716]:
+                - generic [ref=f9e717]:
+                  - generic [ref=f9e718]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28356
+                      - img [ref=f9e719] [cursor=pointer]
+                  - generic [ref=f9e720]:
+                    - paragraph [ref=f9e721]:
+                      - link "서브큐" [ref=f9e722] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e723]: 26.12.03
+                  - generic [ref=f9e724]:
+                    - generic [ref=f9e726]:
+                      - term [ref=f9e727]:
+                        - link [ref=f9e728] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e730]:
+                        - link [ref=f9e731] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e733]: 2,937
+              - listitem [ref=f9e734]:
+                - generic [ref=f9e735]:
+                  - generic [ref=f9e736]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28360
+                      - img [ref=f9e737] [cursor=pointer]
+                  - generic [ref=f9e738]:
+                    - paragraph [ref=f9e739]:
+                      - link "ddai" [ref=f9e740] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e741]: 26.12.01
+                  - generic [ref=f9e742]:
+                    - generic [ref=f9e744]:
+                      - term [ref=f9e745]:
+                        - link [ref=f9e746] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e748]:
+                        - link [ref=f9e749] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e751]: 5,366
+              - listitem [ref=f9e752]:
+                - generic [ref=f9e753]:
+                  - generic [ref=f9e754]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28522
+                      - img [ref=f9e755] [cursor=pointer]
+                  - generic [ref=f9e756]:
+                    - paragraph [ref=f9e757]:
+                      - link "동탄제일병원" [ref=f9e758] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e759]: 26.11.30
+                  - generic [ref=f9e760]:
+                    - generic [ref=f9e762]:
+                      - term [ref=f9e763]:
+                        - link [ref=f9e764] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e766]:
+                        - link [ref=f9e767] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e769]: 7,395
+              - listitem [ref=f9e770]:
+                - generic [ref=f9e771]:
+                  - generic [ref=f9e772]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28542
+                      - img [ref=f9e773] [cursor=pointer]
+                  - generic [ref=f9e774]:
+                    - paragraph [ref=f9e775]:
+                      - link "모햇" [ref=f9e776] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e777]: 26.11.30
+                  - generic [ref=f9e778]:
+                    - generic [ref=f9e780]:
+                      - term [ref=f9e781]:
+                        - link [ref=f9e782] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e784]:
+                        - link [ref=f9e785] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e787]: 5,633
+              - listitem [ref=f9e788]:
+                - generic [ref=f9e789]:
+                  - generic [ref=f9e790]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28541
+                      - img [ref=f9e791] [cursor=pointer]
+                  - generic [ref=f9e792]:
+                    - paragraph [ref=f9e793]:
+                      - link "나우코스" [ref=f9e794] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e795]: 26.11.30
+                  - generic [ref=f9e796]:
+                    - generic [ref=f9e798]:
+                      - term [ref=f9e799]:
+                        - link [ref=f9e800] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e802]:
+                        - link [ref=f9e803] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e805]: 5,918
+              - listitem [ref=f9e806]:
+                - generic [ref=f9e807]:
+                  - generic [ref=f9e808]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28530
+                      - img [ref=f9e809] [cursor=pointer]
+                  - generic [ref=f9e810]:
+                    - paragraph [ref=f9e811]:
+                      - link "카카오스타일" [ref=f9e812] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e813]: 26.11.30
+                  - generic [ref=f9e814]:
+                    - generic [ref=f9e816]:
+                      - term [ref=f9e817]:
+                        - link [ref=f9e818] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e820]:
+                        - link [ref=f9e821] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e823]: 5,259
+              - listitem [ref=f9e824]:
+                - generic [ref=f9e825]:
+                  - generic [ref=f9e826]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28506
+                      - img [ref=f9e827] [cursor=pointer]
+                  - generic [ref=f9e828]:
+                    - paragraph [ref=f9e829]:
+                      - link "세컨드펭귄 에이전시" [ref=f9e830] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e831]: 26.11.28
+                  - generic [ref=f9e832]:
+                    - generic [ref=f9e834]:
+                      - term [ref=f9e835]:
+                        - link [ref=f9e836] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e838]:
+                        - link [ref=f9e839] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e841]: 5,537
+              - listitem [ref=f9e842]:
+                - generic [ref=f9e843]:
+                  - generic [ref=f9e844]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28466
+                      - img [ref=f9e845] [cursor=pointer]
+                  - generic [ref=f9e846]:
+                    - paragraph [ref=f9e847]:
+                      - link "밀리레이어" [ref=f9e848] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e849]: 26.11.28
+                  - generic [ref=f9e850]:
+                    - generic [ref=f9e852]:
+                      - term [ref=f9e853]:
+                        - link [ref=f9e854] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e856]:
+                        - link [ref=f9e857] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e859]: 5,642
+              - listitem [ref=f9e860]:
+                - generic [ref=f9e861]:
+                  - generic [ref=f9e862]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28468
+                      - img [ref=f9e863] [cursor=pointer]
+                  - generic [ref=f9e864]:
+                    - paragraph [ref=f9e865]:
+                      - link "건양사이버대학교 입학지원센터" [ref=f9e866] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e867]: 26.11.27
+                  - generic [ref=f9e868]:
+                    - generic [ref=f9e870]:
+                      - term [ref=f9e871]:
+                        - link [ref=f9e872] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e874]:
+                        - link [ref=f9e875] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e877]: 4,838
+              - listitem [ref=f9e878]:
+                - generic [ref=f9e879]:
+                  - generic [ref=f9e880]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28485
+                      - img [ref=f9e881] [cursor=pointer]
+                  - generic [ref=f9e882]:
+                    - paragraph [ref=f9e883]:
+                      - link "아젤라힐" [ref=f9e884] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e885]: 26.11.27
+                  - generic [ref=f9e886]:
+                    - generic [ref=f9e888]:
+                      - term [ref=f9e889]:
+                        - link [ref=f9e890] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e892]:
+                        - link [ref=f9e893] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e895]: 5,668
+              - listitem [ref=f9e896]:
+                - generic [ref=f9e897]:
+                  - generic [ref=f9e898]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28465
+                      - img [ref=f9e899] [cursor=pointer]
+                  - generic [ref=f9e900]:
+                    - paragraph [ref=f9e901]:
+                      - link "어반베리어" [ref=f9e902] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e903]: 26.11.27
+                  - generic [ref=f9e904]:
+                    - generic [ref=f9e906]:
+                      - term [ref=f9e907]:
+                        - link [ref=f9e908] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e910]:
+                        - link [ref=f9e911] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e913]: 6,137
+              - listitem [ref=f9e914]:
+                - generic [ref=f9e915]:
+                  - generic [ref=f9e916]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28446
+                      - img [ref=f9e917] [cursor=pointer]
+                  - generic [ref=f9e918]:
+                    - paragraph [ref=f9e919]:
+                      - link "칼로커트" [ref=f9e920] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e921]: 26.11.27
+                  - generic [ref=f9e922]:
+                    - generic [ref=f9e924]:
+                      - term [ref=f9e925]:
+                        - link [ref=f9e926] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e928]:
+                        - link [ref=f9e929] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e931]: 4,011
+              - listitem [ref=f9e932]:
+                - generic [ref=f9e933]:
+                  - generic [ref=f9e934]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28312
+                      - img [ref=f9e935] [cursor=pointer]
+                  - generic [ref=f9e936]:
+                    - paragraph [ref=f9e937]:
+                      - link "기아 텔런트 라운지" [ref=f9e938] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e939]: 26.11.27
+                  - generic [ref=f9e940]:
+                    - generic [ref=f9e942]:
+                      - term [ref=f9e943]:
+                        - link [ref=f9e944] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e946]:
+                        - link [ref=f9e947] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e949]: 3,404
+              - listitem [ref=f9e950]:
+                - generic [ref=f9e951]:
+                  - generic [ref=f9e952]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28424
+                      - img [ref=f9e953] [cursor=pointer]
+                  - generic [ref=f9e954]:
+                    - paragraph [ref=f9e955]:
+                      - link "aL" [ref=f9e956] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e957]: 26.11.27
+                  - generic [ref=f9e958]:
+                    - generic [ref=f9e960]:
+                      - term [ref=f9e961]:
+                        - link [ref=f9e962] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e964]:
+                        - link [ref=f9e965] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e967]: 6,060
+              - listitem [ref=f9e968]:
+                - generic [ref=f9e969]:
+                  - generic [ref=f9e970]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28419
+                      - img [ref=f9e971] [cursor=pointer]
+                  - generic [ref=f9e972]:
+                    - paragraph [ref=f9e973]:
+                      - link "선비꼬마김밥" [ref=f9e974] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e975]: 26.11.26
+                  - generic [ref=f9e976]:
+                    - generic [ref=f9e978]:
+                      - term [ref=f9e979]:
+                        - link [ref=f9e980] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e982]:
+                        - link [ref=f9e983] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e985]: 5,972
+              - listitem [ref=f9e986]:
+                - generic [ref=f9e987]:
+                  - generic [ref=f9e988]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28416
+                      - img [ref=f9e989] [cursor=pointer]
+                  - generic [ref=f9e990]:
+                    - paragraph [ref=f9e991]:
+                      - link "이스타항공" [ref=f9e992] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e993]: 26.11.26
+                  - generic [ref=f9e994]:
+                    - generic [ref=f9e996]:
+                      - term [ref=f9e997]:
+                        - link [ref=f9e998] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1000]:
+                        - link [ref=f9e1001] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1003]: 6,469
+              - listitem [ref=f9e1004]:
+                - generic [ref=f9e1005]:
+                  - generic [ref=f9e1006]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28443
+                      - img [ref=f9e1007] [cursor=pointer]
+                  - generic [ref=f9e1008]:
+                    - paragraph [ref=f9e1009]:
+                      - link "코르디아" [ref=f9e1010] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1011]: 26.11.25
+                  - generic [ref=f9e1012]:
+                    - generic [ref=f9e1014]:
+                      - term [ref=f9e1015]:
+                        - link [ref=f9e1016] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1018]:
+                        - link [ref=f9e1019] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1021]: 12,530
+              - listitem [ref=f9e1022]:
+                - generic [ref=f9e1023]:
+                  - generic [ref=f9e1024]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28442
+                      - img [ref=f9e1025] [cursor=pointer]
+                  - generic [ref=f9e1026]:
+                    - paragraph [ref=f9e1027]:
+                      - link "THE MARE" [ref=f9e1028] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1029]: 26.11.25
+                  - generic [ref=f9e1030]:
+                    - generic [ref=f9e1032]:
+                      - term [ref=f9e1033]:
+                        - link [ref=f9e1034] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1036]:
+                        - link [ref=f9e1037] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1039]: 5,930
+              - listitem [ref=f9e1040]:
+                - generic [ref=f9e1041]:
+                  - generic [ref=f9e1042]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28432
+                      - img [ref=f9e1043] [cursor=pointer]
+                  - generic [ref=f9e1044]:
+                    - paragraph [ref=f9e1045]:
+                      - link "스튜디오 제이티" [ref=f9e1046] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1047]: 26.11.24
+                  - generic [ref=f9e1048]:
+                    - generic [ref=f9e1050]:
+                      - term [ref=f9e1051]:
+                        - link [ref=f9e1052] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1054]:
+                        - link [ref=f9e1055] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1057]: 11,076
+              - listitem [ref=f9e1058]:
+                - generic [ref=f9e1059]:
+                  - generic [ref=f9e1060]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28361
+                      - img [ref=f9e1061] [cursor=pointer]
+                  - generic [ref=f9e1062]:
+                    - paragraph [ref=f9e1063]:
+                      - link "Daum기업소개" [ref=f9e1064] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1065]: 26.11.24
+                  - generic [ref=f9e1066]:
+                    - generic [ref=f9e1068]:
+                      - term [ref=f9e1069]:
+                        - link [ref=f9e1070] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1072]:
+                        - link [ref=f9e1073] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1075]: 9,197
+              - listitem [ref=f9e1076]:
+                - generic [ref=f9e1077]:
+                  - generic [ref=f9e1078]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28422
+                      - img [ref=f9e1079] [cursor=pointer]
+                  - generic [ref=f9e1080]:
+                    - paragraph [ref=f9e1081]:
+                      - link "더샵천안라크원 본사이트" [ref=f9e1082] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1083]: 26.11.23
+                  - generic [ref=f9e1084]:
+                    - generic [ref=f9e1086]:
+                      - term [ref=f9e1087]:
+                        - link [ref=f9e1088] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1090]:
+                        - link [ref=f9e1091] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1093]: 7,656
+              - listitem [ref=f9e1094]:
+                - generic [ref=f9e1095]:
+                  - generic [ref=f9e1096]:
+                    - link:
+                      - /url: /sub/view.asp?displayrow=24&Txt_key=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28415
+                      - img [ref=f9e1097] [cursor=pointer]
+                  - generic [ref=f9e1098]:
+                    - paragraph [ref=f9e1099]:
+                      - link "서울디지털대학교 입학지원센터" [ref=f9e1100] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1101]: 26.11.23
+                  - generic [ref=f9e1102]:
+                    - generic [ref=f9e1104]:
+                      - term [ref=f9e1105]:
+                        - link [ref=f9e1106] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1108]:
+                        - link [ref=f9e1109] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1111]: 6,211
+            - link [ref=f9e1113] [cursor=pointer]:
+              - /url: /sub/list.asp?Txt_bcode1=
+              - paragraph [ref=f9e1114]: WEB부문 전체보기
+            - list [ref=f9e1115]:
+              - listitem [ref=f9e1116]:
+                - generic [ref=f9e1117]:
+                  - generic [ref=f9e1118]:
+                    - link:
+                      - /url: /sub/view.asp?Txt_fgbn=7&str_no=28501
+                      - img [ref=f9e1119] [cursor=pointer]
+                  - generic [ref=f9e1120]:
+                    - paragraph [ref=f9e1121]:
+                      - link "팟딜" [ref=f9e1122] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1123]: 26.11.26
+                  - generic [ref=f9e1124]:
+                    - generic [ref=f9e1126]:
+                      - term [ref=f9e1127]:
+                        - link [ref=f9e1128] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1130]:
+                        - link [ref=f9e1131] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1133]: 1,559
+              - listitem [ref=f9e1134]:
+                - generic [ref=f9e1135]:
+                  - generic [ref=f9e1136]:
+                    - link:
+                      - /url: /sub/view.asp?Txt_fgbn=7&str_no=28370
+                      - img [ref=f9e1137] [cursor=pointer]
+                  - generic [ref=f9e1138]:
+                    - paragraph [ref=f9e1139]:
+                      - link "경기신용보증재단 이지원 모바일" [ref=f9e1140] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1141]: 26.11.18
+                  - generic [ref=f9e1142]:
+                    - generic [ref=f9e1144]:
+                      - term [ref=f9e1145]:
+                        - link [ref=f9e1146] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1148]:
+                        - link [ref=f9e1149] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1151]: 2,353
+              - listitem [ref=f9e1152]:
+                - generic [ref=f9e1153]:
+                  - generic [ref=f9e1154]:
+                    - link:
+                      - /url: /sub/view.asp?Txt_fgbn=7&str_no=28075
+                      - img [ref=f9e1155] [cursor=pointer]
+                  - generic [ref=f9e1156]:
+                    - paragraph [ref=f9e1157]:
+                      - link "모잇" [ref=f9e1158] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1159]: 26.11.02
+                  - generic [ref=f9e1160]:
+                    - generic [ref=f9e1162]:
+                      - term [ref=f9e1163]:
+                        - link [ref=f9e1164] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1166]:
+                        - link [ref=f9e1167] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1169]: 4,193
+              - listitem [ref=f9e1170]:
+                - generic [ref=f9e1171]:
+                  - generic [ref=f9e1172]:
+                    - link:
+                      - /url: /sub/view.asp?Txt_fgbn=7&str_no=28074
+                      - img [ref=f9e1173] [cursor=pointer]
+                  - generic [ref=f9e1174]:
+                    - paragraph [ref=f9e1175]:
+                      - link "Lexus Lounge" [ref=f9e1176] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1177]: 26.10.30
+                  - generic [ref=f9e1178]:
+                    - generic [ref=f9e1180]:
+                      - term [ref=f9e1181]:
+                        - link [ref=f9e1182] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1184]:
+                        - link [ref=f9e1185] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1187]: 3,140
+              - listitem [ref=f9e1188]:
+                - generic [ref=f9e1189]:
+                  - generic [ref=f9e1190]:
+                    - link:
+                      - /url: /sub/view.asp?Txt_fgbn=7&str_no=28041
+                      - img [ref=f9e1191] [cursor=pointer]
+                  - generic [ref=f9e1192]:
+                    - paragraph [ref=f9e1193]:
+                      - link "슥삭" [ref=f9e1194] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1195]: 26.10.29
+                  - generic [ref=f9e1196]:
+                    - generic [ref=f9e1198]:
+                      - term [ref=f9e1199]:
+                        - link [ref=f9e1200] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1202]:
+                        - link [ref=f9e1203] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1205]: 4,815
+              - listitem [ref=f9e1206]:
+                - generic [ref=f9e1207]:
+                  - generic [ref=f9e1208]:
+                    - link:
+                      - /url: /sub/view.asp?Txt_fgbn=7&str_no=27967
+                      - img [ref=f9e1209] [cursor=pointer]
+                  - generic [ref=f9e1210]:
+                    - paragraph [ref=f9e1211]:
+                      - link "보카플" [ref=f9e1212] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1213]: 26.10.22
+                  - generic [ref=f9e1214]:
+                    - generic [ref=f9e1216]:
+                      - term [ref=f9e1217]:
+                        - link [ref=f9e1218] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1220]:
+                        - link [ref=f9e1221] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1223]: 5,610
+              - listitem [ref=f9e1224]:
+                - generic [ref=f9e1225]:
+                  - generic [ref=f9e1226]:
+                    - link:
+                      - /url: /sub/view.asp?Txt_fgbn=7&str_no=27982
+                      - img [ref=f9e1227] [cursor=pointer]
+                  - generic [ref=f9e1228]:
+                    - paragraph [ref=f9e1229]:
+                      - link "홈앤쇼핑" [ref=f9e1230] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1231]: 26.10.21
+                  - generic [ref=f9e1232]:
+                    - generic [ref=f9e1234]:
+                      - term [ref=f9e1235]:
+                        - link [ref=f9e1236] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1238]:
+                        - link [ref=f9e1239] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1241]: 3,348
+              - listitem [ref=f9e1242]:
+                - generic [ref=f9e1243]:
+                  - generic [ref=f9e1244]:
+                    - link:
+                      - /url: /sub/view.asp?Txt_fgbn=7&str_no=27790
+                      - img [ref=f9e1245] [cursor=pointer]
+                  - generic [ref=f9e1246]:
+                    - paragraph [ref=f9e1247]:
+                      - link "NETFLIX 넷플릭스 코리아 10주년" [ref=f9e1248] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1249]: 26.10.13
+                  - generic [ref=f9e1250]:
+                    - generic [ref=f9e1252]:
+                      - term [ref=f9e1253]:
+                        - link [ref=f9e1254] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1256]:
+                        - link [ref=f9e1257] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1259]: 4,358
+              - listitem [ref=f9e1260]:
+                - generic [ref=f9e1261]:
+                  - generic [ref=f9e1262]:
+                    - link:
+                      - /url: /sub/view.asp?Txt_fgbn=7&str_no=27829
+                      - img [ref=f9e1263] [cursor=pointer]
+                  - generic [ref=f9e1264]:
+                    - paragraph [ref=f9e1265]:
+                      - link "MG새마을금고보험 모바일웹" [ref=f9e1266] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1267]: 26.10.13
+                  - generic [ref=f9e1268]:
+                    - generic [ref=f9e1270]:
+                      - term [ref=f9e1271]:
+                        - link [ref=f9e1272] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1274]:
+                        - link [ref=f9e1275] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1277]: 5,450
+              - listitem [ref=f9e1278]:
+                - generic [ref=f9e1279]:
+                  - generic [ref=f9e1280]:
+                    - link:
+                      - /url: /sub/view.asp?Txt_fgbn=7&str_no=27595
+                      - img [ref=f9e1281] [cursor=pointer]
+                  - generic [ref=f9e1282]:
+                    - paragraph [ref=f9e1283]:
+                      - link "매쓰플랫" [ref=f9e1284] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1285]: 26.09.16
+                  - generic [ref=f9e1286]:
+                    - generic [ref=f9e1288]:
+                      - term [ref=f9e1289]:
+                        - link [ref=f9e1290] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1292]:
+                        - link [ref=f9e1293] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1295]: 10,162
+              - listitem [ref=f9e1296]:
+                - generic [ref=f9e1297]:
+                  - generic [ref=f9e1298]:
+                    - link:
+                      - /url: /sub/view.asp?Txt_fgbn=7&str_no=27596
+                      - img [ref=f9e1299] [cursor=pointer]
+                  - generic [ref=f9e1300]:
+                    - paragraph [ref=f9e1301]:
+                      - link "현대자동차 보안이벤트" [ref=f9e1302] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1303]: 26.09.16
+                  - generic [ref=f9e1304]:
+                    - generic [ref=f9e1306]:
+                      - term [ref=f9e1307]:
+                        - link [ref=f9e1308] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1310]:
+                        - link [ref=f9e1311] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1313]: 7,925
+              - listitem [ref=f9e1314]:
+                - generic [ref=f9e1315]:
+                  - generic [ref=f9e1316]:
+                    - link:
+                      - /url: /sub/view.asp?Txt_fgbn=7&str_no=27574
+                      - img [ref=f9e1317] [cursor=pointer]
+                  - generic [ref=f9e1318]:
+                    - paragraph [ref=f9e1319]:
+                      - link "포동" [ref=f9e1320] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1321]: 26.09.15
+                  - generic [ref=f9e1322]:
+                    - generic [ref=f9e1324]:
+                      - term [ref=f9e1325]:
+                        - link [ref=f9e1326] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1328]:
+                        - link [ref=f9e1329] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1331]: 8,553
+              - listitem [ref=f9e1332]:
+                - generic [ref=f9e1333]:
+                  - generic [ref=f9e1334]:
+                    - link:
+                      - /url: /sub/view.asp?Txt_fgbn=7&str_no=27592
+                      - img [ref=f9e1335] [cursor=pointer]
+                  - generic [ref=f9e1336]:
+                    - paragraph [ref=f9e1337]:
+                      - link "봄결성형외과" [ref=f9e1338] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1339]: 26.09.14
+                  - generic [ref=f9e1340]:
+                    - generic [ref=f9e1342]:
+                      - term [ref=f9e1343]:
+                        - link [ref=f9e1344] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1346]:
+                        - link [ref=f9e1347] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1349]: 4,028
+              - listitem [ref=f9e1350]:
+                - generic [ref=f9e1351]:
+                  - generic [ref=f9e1352]:
+                    - link:
+                      - /url: /sub/view.asp?Txt_fgbn=7&str_no=27579
+                      - img [ref=f9e1353] [cursor=pointer]
+                  - generic [ref=f9e1354]:
+                    - paragraph [ref=f9e1355]:
+                      - link "기가비스 주식회사" [ref=f9e1356] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1357]: 26.09.14
+                  - generic [ref=f9e1358]:
+                    - generic [ref=f9e1360]:
+                      - term [ref=f9e1361]:
+                        - link [ref=f9e1362] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1364]:
+                        - link [ref=f9e1365] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1367]: 4,293
+              - listitem [ref=f9e1368]:
+                - generic [ref=f9e1369]:
+                  - generic [ref=f9e1370]:
+                    - link:
+                      - /url: /sub/view.asp?Txt_fgbn=7&str_no=27455
+                      - img [ref=f9e1371] [cursor=pointer]
+                  - generic [ref=f9e1372]:
+                    - paragraph [ref=f9e1373]:
+                      - link "파티마여성병원" [ref=f9e1374] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1375]: 26.08.21
+                  - generic [ref=f9e1376]:
+                    - generic [ref=f9e1378]:
+                      - term [ref=f9e1379]:
+                        - link [ref=f9e1380] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1382]:
+                        - link [ref=f9e1383] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1385]: 6,887
+              - listitem [ref=f9e1386]:
+                - generic [ref=f9e1387]:
+                  - generic [ref=f9e1388]:
+                    - link:
+                      - /url: /sub/view.asp?Txt_fgbn=7&str_no=28471
+                      - img [ref=f9e1389] [cursor=pointer]
+                  - generic [ref=f9e1390]:
+                    - paragraph [ref=f9e1391]:
+                      - link "REREV - 리레브" [ref=f9e1392] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f9e1393]: 26.07.30
+                  - generic [ref=f9e1394]:
+                    - generic [ref=f9e1396]:
+                      - term [ref=f9e1397]:
+                        - link [ref=f9e1398] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f9e1400]:
+                        - link [ref=f9e1401] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                    - paragraph [ref=f9e1403]: "450"
+            - link [ref=f9e1405] [cursor=pointer]:
+              - /url: /sub/list.asp?Txt_fgbn=7
+              - paragraph [ref=f9e1406]: MOBILE부문 전체보기
+          - generic [ref=f9e1408]:
+            - generic [ref=f9e1411]:
+              - generic [ref=f9e1412]: 개인별 수상 경력 조회 및 증명서 발급
+              - generic [ref=f9e1413]:
+                - textbox "ID를 입력하시면 조회가 가능합니다." [ref=f9e1414]
+                - link "조회하기" [ref=f9e1416] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - generic [ref=f9e1422]:
+              - link:
+                - /url: https://musign.net/
+                - img [ref=f9e1423] [cursor=pointer]
+        - generic [ref=f9e1424]:
+          - generic [ref=f9e1425]:
+            - heading "GDWEB 매거진" [level=1] [ref=f9e1426]
+            - paragraph [ref=f9e1427]: 2026년 12월 06일
+          - generic [ref=f9e1428]:
+            - generic [ref=f9e1429]:
+              - heading [level=1] [ref=f9e1430]:
+                - paragraph [ref=f9e1431]: 에이전시 리뷰
+              - list [ref=f9e1432]:
+                - listitem [ref=f9e1433]:
+                  - link "고객의 비즈니스 성장을 함께 고민하는 파트너 인피아드" [ref=f9e1434] [cursor=pointer]:
+                    - /url: /sub/portfolio.asp?Txt_agnumber=358
+                - listitem [ref=f9e1435]:
+                  - link "감성이 넘치는 크리에이티브 뉴턴그룹" [ref=f9e1436] [cursor=pointer]:
+                    - /url: /sub/portfolio.asp?Txt_agnumber=37
+                - listitem [ref=f9e1437]:
+                  - link "매력적인 사람들이 있는 곳. 플랜에이제트를 가다" [ref=f9e1438] [cursor=pointer]:
+                    - /url: /sub/portfolio.asp?Txt_agnumber=287
+                - listitem [ref=f9e1439]:
+                  - link "새로움을 향해 달리다. 1인 기업 레이레이랩" [ref=f9e1440] [cursor=pointer]:
+                    - /url: /sub/portfolio.asp?Txt_agnumber=647
+            - generic [ref=f9e1441]:
+              - heading [level=1] [ref=f9e1442]:
+                - link "채용뉴스" [ref=f9e1443] [cursor=pointer]:
+                  - /url: /boad/bd_free/2/egolist.asp?bd=2
+              - list [ref=f9e1444]:
+                - listitem [ref=f9e1445]:
+                  - link "브이더블유, 디지털 디자이너 모십니다" [ref=f9e1446] [cursor=pointer]:
+                    - /url: /boad/bd_free/2/egoread.asp?bd=2&seq=1761
+                - listitem [ref=f9e1447]:
+                  - link "브이더블유, 디지털 기획자/PM 모십니다" [ref=f9e1448] [cursor=pointer]:
+                    - /url: /boad/bd_free/2/egoread.asp?bd=2&seq=1760
+                - listitem [ref=f9e1449]:
+                  - link "영상제작 편집자 구합니다" [ref=f9e1450] [cursor=pointer]:
+                    - /url: /boad/bd_free/2/egoread.asp?bd=2&seq=1750
+                - listitem [ref=f9e1451]:
+                  - link "[정규직] 웹에이전시 상공, UI/UX 웹·앱 디자이너 모집" [ref=f9e1452] [cursor=pointer]:
+                    - /url: /boad/bd_free/2/egoread.asp?bd=2&seq=1749
+                - listitem [ref=f9e1453]:
+                  - link "[화성 동탄/경력직] 하이엔드 모빌리티 서비스 (주)벙커와 함께할 소중한 인재를 기다립니다." [ref=f9e1454] [cursor=pointer]:
+                    - /url: /boad/bd_free/2/egoread.asp?bd=2&seq=1748
+                - listitem [ref=f9e1455]:
+                  - link "[나인원랩스] UI/UX 웹디자이너 경력 모집" [ref=f9e1456] [cursor=pointer]:
+                    - /url: /boad/bd_free/2/egoread.asp?bd=2&seq=1746
+                - listitem [ref=f9e1457]:
+                  - link "[이한크리에이티브] UX/UI 디자이너를 찾습니다. (경력)" [ref=f9e1458] [cursor=pointer]:
+                    - /url: /boad/bd_free/2/egoread.asp?bd=2&seq=1745
+              - link [ref=f9e1460] [cursor=pointer]:
+                - /url: /boad/bd_free/2/egolist.asp?bd=2
+                - paragraph [ref=f9e1461]: 전체채용보기
+      - generic [ref=f9e1462]:
+        - link [ref=f9e1464] [cursor=pointer]:
+          - /url: /sub/judge.asp
+          - generic [ref=f9e1469]:
+            - paragraph [ref=f9e1470]: 심사위원소개
+            - paragraph [ref=f9e1471]: 교수진과 아트디렉터들로 구성된 심사위원단 소개
+        - link [ref=f9e1473] [cursor=pointer]:
+          - /url: /sub/mark.asp
+          - generic [ref=f9e1478]:
+            - paragraph [ref=f9e1479]: 수상증서/상패/마크 수상안내
+            - paragraph [ref=f9e1480]: GDWEB에 선정된 작품들에 대한 수상증서/상패/마크 안내
+        - link [ref=f9e1482] [cursor=pointer]:
+          - /url: /sub/process.asp
+          - generic [ref=f9e1487]:
+            - paragraph [ref=f9e1488]: 심사방법 및 절차
+            - paragraph [ref=f9e1489]: 객관적이고 공정한 작품 선정을 위한 심사를 약속합니다
+      - generic [ref=f9e1491]:
+        - generic [ref=f9e1492]:
+          - generic [ref=f9e1493]:
+            - generic [ref=f9e1494]: 2025년 FINALIST
+            - link [ref=f9e1496] [cursor=pointer]:
+              - /url: /vote/result/?gcode=210710001
+              - paragraph [ref=f9e1497]: 더보기
+          - table [ref=f9e1498]:
+            - rowgroup [ref=f9e1505]:
+              - row [ref=f9e1506]:
+                - cell "브랜드 프로모션" [ref=f9e1507] [cursor=pointer]
+                - cell "-" [ref=f9e1508] [cursor=pointer]
+                - cell "쏘카 브랜드 (https://brand.socar.kr/)" [ref=f9e1509] [cursor=pointer]
+                - cell "-" [ref=f9e1510] [cursor=pointer]
+                - cell [ref=f9e1511] [cursor=pointer]:
+                  - link [ref=f9e1512]:
+                    - /url: /sub/view.asp?Txt_fgbn=5&str_no=25376
+              - row [ref=f9e1514]:
+                - cell "기업" [ref=f9e1515] [cursor=pointer]
+                - cell "-" [ref=f9e1516] [cursor=pointer]
+                - cell "HD현대중공업 (https://www.hhi.co.kr/)" [ref=f9e1517] [cursor=pointer]
+                - cell "인픽스" [ref=f9e1518] [cursor=pointer]
+                - cell [ref=f9e1519] [cursor=pointer]:
+                  - link [ref=f9e1520]:
+                    - /url: /sub/view.asp?Txt_fgbn=5&str_no=25536
+              - row [ref=f9e1522]:
+                - cell "모빌리티/첨" [ref=f9e1523] [cursor=pointer]
+                - cell "-" [ref=f9e1524] [cursor=pointer]
+                - cell "두산로보틱스 (https://www.doosanrobotics.com/kr)" [ref=f9e1525] [cursor=pointer]
+                - cell "서로커뮤니케이션" [ref=f9e1526] [cursor=pointer]
+                - cell [ref=f9e1527] [cursor=pointer]:
+                  - link [ref=f9e1528]:
+                    - /url: /sub/view.asp?Txt_fgbn=5&str_no=23971
+              - row [ref=f9e1530]:
+                - cell "디지털에이전시" [ref=f9e1531] [cursor=pointer]
+                - cell "-" [ref=f9e1532] [cursor=pointer]
+                - cell "PLAN A-Z (https://plan-az.com/)" [ref=f9e1533] [cursor=pointer]
+                - cell "플랜에이제트" [ref=f9e1534] [cursor=pointer]
+                - cell [ref=f9e1535] [cursor=pointer]:
+                  - link [ref=f9e1536]:
+                    - /url: /sub/view.asp?Txt_fgbn=5&str_no=26118
+              - row [ref=f9e1538]:
+                - cell "기업홍보" [ref=f9e1539] [cursor=pointer]
+                - cell "-" [ref=f9e1540] [cursor=pointer]
+                - cell "TJ미디어 (https://www.tjmedia.com/)" [ref=f9e1541] [cursor=pointer]
+                - cell "파인너츠" [ref=f9e1542] [cursor=pointer]
+                - cell [ref=f9e1543] [cursor=pointer]:
+                  - link [ref=f9e1544]:
+                    - /url: /sub/view.asp?Txt_fgbn=5&str_no=24733
+              - row [ref=f9e1546]:
+                - cell "패션몰" [ref=f9e1547] [cursor=pointer]
+                - cell "-" [ref=f9e1548] [cursor=pointer]
+                - cell "STCO (https://www.stco.co.kr/)" [ref=f9e1549] [cursor=pointer]
+                - cell "-" [ref=f9e1550] [cursor=pointer]
+                - cell [ref=f9e1551] [cursor=pointer]:
+                  - link [ref=f9e1552]:
+                    - /url: /sub/view.asp?Txt_fgbn=5&str_no=24118
+              - row [ref=f9e1554]:
+                - cell "프로모션" [ref=f9e1555] [cursor=pointer]
+                - cell "-" [ref=f9e1556] [cursor=pointer]
+                - cell "SOI.LAB 3D (https://3d.soijeong.com/)" [ref=f9e1557] [cursor=pointer]
+                - cell "소이정" [ref=f9e1558] [cursor=pointer]
+                - cell [ref=f9e1559] [cursor=pointer]:
+                  - link [ref=f9e1560]:
+                    - /url: /sub/view.asp?Txt_fgbn=5&str_no=24543
+              - row [ref=f9e1562]:
+                - cell "콘텐츠/정보" [ref=f9e1563] [cursor=pointer]
+                - cell "-" [ref=f9e1564] [cursor=pointer]
+                - cell "더블유 코리아 (https://www.wkorea.com/)" [ref=f9e1565] [cursor=pointer]
+                - cell "-" [ref=f9e1566] [cursor=pointer]
+                - cell [ref=f9e1567] [cursor=pointer]:
+                  - link [ref=f9e1568]:
+                    - /url: /sub/view.asp?Txt_fgbn=5&str_no=24757
+              - row [ref=f9e1570]:
+                - cell "여행/레져" [ref=f9e1571] [cursor=pointer]
+                - cell "-" [ref=f9e1572] [cursor=pointer]
+                - cell "롯데호텔앤리조트 (https://www.lottehotel.com/)" [ref=f9e1573] [cursor=pointer]
+                - cell "-" [ref=f9e1574] [cursor=pointer]
+                - cell [ref=f9e1575] [cursor=pointer]:
+                  - link [ref=f9e1576]:
+                    - /url: /sub/view.asp?Txt_fgbn=5&str_no=25983
+              - row [ref=f9e1578]:
+                - cell "행사/캠페인" [ref=f9e1579] [cursor=pointer]
+                - cell "-" [ref=f9e1580] [cursor=pointer]
+                - cell "돕는 AI컨퍼런스 2025 (https://aicon.kakaoimpact.org/)" [ref=f9e1581] [cursor=pointer]
+                - cell "-" [ref=f9e1582] [cursor=pointer]
+                - cell [ref=f9e1583] [cursor=pointer]:
+                  - link [ref=f9e1584]:
+                    - /url: /sub/view.asp?Txt_fgbn=5&str_no=25588
+        - generic [ref=f9e1586]:
+          - generic [ref=f9e1587]:
+            - generic [ref=f9e1588]: 주간 디지털에이전시 순위정보
+            - generic [ref=f9e1589]: 2026.11.30 적용순위
+            - link [ref=f9e1591] [cursor=pointer]:
+              - /url: /sub/agency.asp
+              - paragraph [ref=f9e1592]: 더보기
+          - table [ref=f9e1593]:
+            - rowgroup [ref=f9e1600]:
+              - row [ref=f9e1601]:
+                - cell "1" [ref=f9e1602] [cursor=pointer]
+                - cell "-" [ref=f9e1603] [cursor=pointer]
+                - cell [ref=f9e1604] [cursor=pointer]:
+                  - link "플러스엑스" [ref=f9e1605]:
+                    - /url: javascript:void(0);
+                - cell "2,469.95" [ref=f9e1606] [cursor=pointer]
+                - cell [ref=f9e1607] [cursor=pointer]:
+                  - link [ref=f9e1608]:
+                    - /url: /sub/portfolio.asp?Txt_agnumber=290
+              - row [ref=f9e1610]:
+                - cell "2" [ref=f9e1611] [cursor=pointer]
+                - cell "-" [ref=f9e1612] [cursor=pointer]
+                - cell [ref=f9e1613] [cursor=pointer]:
+                  - link "소이정" [ref=f9e1614]:
+                    - /url: javascript:void(0);
+                - cell "2,081.24" [ref=f9e1615] [cursor=pointer]
+                - cell [ref=f9e1616] [cursor=pointer]:
+                  - link [ref=f9e1617]:
+                    - /url: /sub/portfolio.asp?Txt_agnumber=440
+              - row [ref=f9e1619]:
+                - cell "3" [ref=f9e1620] [cursor=pointer]
+                - cell "-" [ref=f9e1621] [cursor=pointer]
+                - cell [ref=f9e1622] [cursor=pointer]:
+                  - link "스튜디오 제이티" [ref=f9e1623]:
+                    - /url: javascript:void(0);
+                - cell "1,940.35" [ref=f9e1624] [cursor=pointer]
+                - cell [ref=f9e1625] [cursor=pointer]:
+                  - link [ref=f9e1626]:
+                    - /url: /sub/portfolio.asp?Txt_agnumber=132
+              - row [ref=f9e1628]:
+                - cell "4" [ref=f9e1629] [cursor=pointer]
+                - cell "-" [ref=f9e1630] [cursor=pointer]
+                - cell [ref=f9e1631] [cursor=pointer]:
+                  - link "디파이 (DFY®)" [ref=f9e1632]:
+                    - /url: javascript:void(0);
+                - cell "1,909.93" [ref=f9e1633] [cursor=pointer]
+                - cell [ref=f9e1634] [cursor=pointer]:
+                  - link [ref=f9e1635]:
+                    - /url: /sub/portfolio.asp?Txt_agnumber=71
+              - row [ref=f9e1637]:
+                - cell "5" [ref=f9e1638] [cursor=pointer]
+                - cell "-" [ref=f9e1639] [cursor=pointer]
+                - cell [ref=f9e1640] [cursor=pointer]:
+                  - link "거인소프트" [ref=f9e1641]:
+                    - /url: javascript:void(0);
+                - cell "1,886.03" [ref=f9e1642] [cursor=pointer]
+                - cell [ref=f9e1643] [cursor=pointer]:
+                  - link [ref=f9e1644]:
+                    - /url: /sub/portfolio.asp?Txt_agnumber=15
+              - row [ref=f9e1646]:
+                - cell "6" [ref=f9e1647] [cursor=pointer]
+                - cell "-" [ref=f9e1648] [cursor=pointer]
+                - cell [ref=f9e1649] [cursor=pointer]:
+                  - link "뉴타입 이미지웍스" [ref=f9e1650]:
+                    - /url: javascript:void(0);
+                - cell "1,821.88" [ref=f9e1651] [cursor=pointer]
+                - cell [ref=f9e1652] [cursor=pointer]:
+                  - link [ref=f9e1653]:
+                    - /url: /sub/portfolio.asp?Txt_agnumber=833
+              - row [ref=f9e1655]:
+                - cell "7" [ref=f9e1656] [cursor=pointer]
+                - cell "-" [ref=f9e1657] [cursor=pointer]
+                - cell [ref=f9e1658] [cursor=pointer]:
+                  - link "더즈 인터랙티브" [ref=f9e1659]:
+                    - /url: javascript:void(0);
+                - cell "1,675.05" [ref=f9e1660] [cursor=pointer]
+                - cell [ref=f9e1661] [cursor=pointer]:
+                  - link [ref=f9e1662]:
+                    - /url: /sub/portfolio.asp?Txt_agnumber=321
+              - row [ref=f9e1664]:
+                - cell "8" [ref=f9e1665] [cursor=pointer]
+                - cell "-" [ref=f9e1666] [cursor=pointer]
+                - cell [ref=f9e1667] [cursor=pointer]:
+                  - link "이지미디어" [ref=f9e1668]:
+                    - /url: javascript:void(0);
+                - cell "1,645.31" [ref=f9e1669] [cursor=pointer]
+                - cell [ref=f9e1670] [cursor=pointer]:
+                  - link [ref=f9e1671]:
+                    - /url: /sub/portfolio.asp?Txt_agnumber=223
+              - row [ref=f9e1673]:
+                - cell "9" [ref=f9e1674] [cursor=pointer]
+                - cell "-" [ref=f9e1675] [cursor=pointer]
+                - cell [ref=f9e1676] [cursor=pointer]:
+                  - link "플립커뮤니케이션즈" [ref=f9e1677]:
+                    - /url: javascript:void(0);
+                - cell "1,475.27" [ref=f9e1678] [cursor=pointer]
+                - cell [ref=f9e1679] [cursor=pointer]:
+                  - link [ref=f9e1680]:
+                    - /url: /sub/portfolio.asp?Txt_agnumber=294
+              - row [ref=f9e1682]:
+                - cell "10" [ref=f9e1683] [cursor=pointer]
+                - cell "-" [ref=f9e1684] [cursor=pointer]
+                - cell [ref=f9e1685] [cursor=pointer]:
+                  - link "유엘디자인" [ref=f9e1686]:
+                    - /url: javascript:void(0);
+                - cell "1,426.74" [ref=f9e1687] [cursor=pointer]
+                - cell [ref=f9e1688] [cursor=pointer]:
+                  - link [ref=f9e1689]:
+                    - /url: /sub/portfolio.asp?Txt_agnumber=210
+      - generic [ref=f9e1692]:
+        - heading "최근등록 에이전시 포트폴리오" [level=2] [ref=f9e1693]
+        - list [ref=f9e1696]:
+          - listitem [ref=f9e1697]:
+            - generic [ref=f9e1698]:
+              - generic [ref=f9e1699]:
+                - link:
+                  - /url: javascript:void(0);
+                  - img [ref=f9e1700] [cursor=pointer]
+              - generic [ref=f9e1701]:
+                - paragraph [ref=f9e1702]:
+                  - link "주식회사 유니크짐" [ref=f9e1703] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e1704]: 26.03.30
+              - generic [ref=f9e1705]:
+                - generic [ref=f9e1707]:
+                  - term [ref=f9e1708]:
+                    - link [ref=f9e1709] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e1711]:
+                    - link [ref=f9e1712] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e1714]: "13"
+          - listitem [ref=f9e1715]:
+            - generic [ref=f9e1716]:
+              - generic [ref=f9e1717]:
+                - link:
+                  - /url: javascript:void(0);
+                  - img [ref=f9e1718] [cursor=pointer]
+              - generic [ref=f9e1719]:
+                - paragraph [ref=f9e1720]:
+                  - link "친환경소재신기술연구조합" [ref=f9e1721] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e1722]: 26.12.01
+              - generic [ref=f9e1723]:
+                - generic [ref=f9e1725]:
+                  - term [ref=f9e1726]:
+                    - link [ref=f9e1727] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e1729]:
+                    - link [ref=f9e1730] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e1732]: "8"
+          - listitem [ref=f9e1733]:
+            - generic [ref=f9e1734]:
+              - generic [ref=f9e1735]:
+                - link:
+                  - /url: javascript:void(0);
+                  - img [ref=f9e1736] [cursor=pointer]
+              - generic [ref=f9e1737]:
+                - paragraph [ref=f9e1738]:
+                  - link "경북글로벌게임센터" [ref=f9e1739] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e1740]: 26.11.25
+              - generic [ref=f9e1741]:
+                - generic [ref=f9e1743]:
+                  - term [ref=f9e1744]:
+                    - link [ref=f9e1745] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e1747]:
+                    - link [ref=f9e1748] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e1750]: "11"
+          - listitem [ref=f9e1751]:
+            - generic [ref=f9e1752]:
+              - generic [ref=f9e1753]:
+                - link:
+                  - /url: javascript:void(0);
+                  - img [ref=f9e1754] [cursor=pointer]
+              - generic [ref=f9e1755]:
+                - paragraph [ref=f9e1756]:
+                  - link "네오컷스튜디오" [ref=f9e1757] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e1758]: 26.11.24
+              - generic [ref=f9e1759]:
+                - generic [ref=f9e1761]:
+                  - term [ref=f9e1762]:
+                    - link [ref=f9e1763] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e1765]:
+                    - link [ref=f9e1766] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e1768]: "18"
+          - listitem [ref=f9e1769]:
+            - generic [ref=f9e1770]:
+              - generic [ref=f9e1771]:
+                - link:
+                  - /url: javascript:void(0);
+                  - img [ref=f9e1772] [cursor=pointer]
+              - generic [ref=f9e1773]:
+                - paragraph [ref=f9e1774]:
+                  - link "HSG 코칭센터" [ref=f9e1775] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e1776]: 26.12.01
+              - generic [ref=f9e1777]:
+                - generic [ref=f9e1779]:
+                  - term [ref=f9e1780]:
+                    - link [ref=f9e1781] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e1783]:
+                    - link [ref=f9e1784] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e1786]: "23"
+          - listitem [ref=f9e1787]:
+            - generic [ref=f9e1788]:
+              - generic [ref=f9e1789]:
+                - link:
+                  - /url: javascript:void(0);
+                  - img [ref=f9e1790] [cursor=pointer]
+              - generic [ref=f9e1791]:
+                - paragraph [ref=f9e1792]:
+                  - link "빛과소리한방병원" [ref=f9e1793] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e1794]: 26.11.27
+              - generic [ref=f9e1795]:
+                - generic [ref=f9e1797]:
+                  - term [ref=f9e1798]:
+                    - link [ref=f9e1799] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e1801]:
+                    - link [ref=f9e1802] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e1804]: "24"
+          - listitem [ref=f9e1805]:
+            - generic [ref=f9e1806]:
+              - generic [ref=f9e1807]:
+                - link:
+                  - /url: javascript:void(0);
+                  - img [ref=f9e1808] [cursor=pointer]
+              - generic [ref=f9e1809]:
+                - paragraph [ref=f9e1810]:
+                  - link "마리오부킹" [ref=f9e1811] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e1812]: 26.11.30
+              - generic [ref=f9e1813]:
+                - generic [ref=f9e1815]:
+                  - term [ref=f9e1816]:
+                    - link [ref=f9e1817] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e1819]:
+                    - link [ref=f9e1820] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e1822]: "21"
+          - listitem [ref=f9e1823]:
+            - generic [ref=f9e1824]:
+              - generic [ref=f9e1825]:
+                - link:
+                  - /url: javascript:void(0);
+                  - img [ref=f9e1826] [cursor=pointer]
+              - generic [ref=f9e1827]:
+                - paragraph [ref=f9e1828]:
+                  - link "원앤(WONAND)" [ref=f9e1829] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e1830]: 26.09.01
+              - generic [ref=f9e1831]:
+                - generic [ref=f9e1833]:
+                  - term [ref=f9e1834]:
+                    - link [ref=f9e1835] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e1837]:
+                    - link [ref=f9e1838] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e1840]: "17"
+          - listitem [ref=f9e1841]:
+            - generic [ref=f9e1842]:
+              - generic [ref=f9e1843]:
+                - link:
+                  - /url: javascript:void(0);
+                  - img [ref=f9e1844] [cursor=pointer]
+              - generic [ref=f9e1845]:
+                - paragraph [ref=f9e1846]:
+                  - link "NOOK" [ref=f9e1847] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e1848]: 26.07.28
+              - generic [ref=f9e1849]:
+                - generic [ref=f9e1851]:
+                  - term [ref=f9e1852]:
+                    - link [ref=f9e1853] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e1855]:
+                    - link [ref=f9e1856] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e1858]: "36"
+          - listitem [ref=f9e1859]:
+            - generic [ref=f9e1860]:
+              - generic [ref=f9e1861]:
+                - link:
+                  - /url: javascript:void(0);
+                  - img [ref=f9e1862] [cursor=pointer]
+              - generic [ref=f9e1863]:
+                - paragraph [ref=f9e1864]:
+                  - link "제이디 디테일링" [ref=f9e1865] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e1866]: 26.08.31
+              - generic [ref=f9e1867]:
+                - generic [ref=f9e1869]:
+                  - term [ref=f9e1870]:
+                    - link [ref=f9e1871] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e1873]:
+                    - link [ref=f9e1874] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e1876]: "6"
+      - generic [ref=f9e1878]:
+        - heading [level=2] [ref=f9e1879]:
+          - text: 지디웹 BEST 선정작
+          - link [ref=f9e1881] [cursor=pointer]:
+            - /url: /sub/list.asp?Txt_gbflag=1
+            - paragraph [ref=f9e1882]: 더보기
+        - list [ref=f9e1885]:
+          - listitem [ref=f9e1886]:
+            - generic [ref=f9e1887]:
+              - generic [ref=f9e1888]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=5&str_no=28081
+                  - img [ref=f9e1889] [cursor=pointer]
+              - generic [ref=f9e1890]:
+                - paragraph [ref=f9e1891]:
+                  - link "아이파트너즈" [ref=f9e1892] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e1893]: 26.11.02
+              - generic [ref=f9e1894]:
+                - generic [ref=f9e1896]:
+                  - term [ref=f9e1897]:
+                    - link [ref=f9e1898] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e1900]:
+                    - link [ref=f9e1901] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e1903]: 10,417
+          - listitem [ref=f9e1904]:
+            - generic [ref=f9e1905]:
+              - generic [ref=f9e1906]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=5&str_no=27536
+                  - img [ref=f9e1907] [cursor=pointer]
+              - generic [ref=f9e1908]:
+                - paragraph [ref=f9e1909]:
+                  - link "소이정" [ref=f9e1910] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e1911]: 26.09.08
+              - generic [ref=f9e1912]:
+                - generic [ref=f9e1914]:
+                  - term [ref=f9e1915]:
+                    - link [ref=f9e1916] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e1918]:
+                    - link [ref=f9e1919] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e1921]: 23,346
+          - listitem [ref=f9e1922]:
+            - generic [ref=f9e1923]:
+              - generic [ref=f9e1924]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=5&str_no=27458
+                  - img [ref=f9e1925] [cursor=pointer]
+              - generic [ref=f9e1926]:
+                - paragraph [ref=f9e1927]:
+                  - link "토스" [ref=f9e1928] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e1929]: 26.08.24
+              - generic [ref=f9e1930]:
+                - generic [ref=f9e1932]:
+                  - term [ref=f9e1933]:
+                    - link [ref=f9e1934] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e1936]:
+                    - link [ref=f9e1937] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e1939]: 27,218
+          - listitem [ref=f9e1940]:
+            - generic [ref=f9e1941]:
+              - generic [ref=f9e1942]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=5&str_no=26118
+                  - img [ref=f9e1943] [cursor=pointer]
+              - generic [ref=f9e1944]:
+                - paragraph [ref=f9e1945]:
+                  - link "PLAN A-Z" [ref=f9e1946] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e1947]: 25.11.30
+              - generic [ref=f9e1948]:
+                - generic [ref=f9e1950]:
+                  - term [ref=f9e1951]:
+                    - link [ref=f9e1952] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e1954]:
+                    - link [ref=f9e1955] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e1957]: 48,306
+          - listitem [ref=f9e1958]:
+            - generic [ref=f9e1959]:
+              - generic [ref=f9e1960]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=5&str_no=26009
+                  - img [ref=f9e1961] [cursor=pointer]
+              - generic [ref=f9e1962]:
+                - paragraph [ref=f9e1963]:
+                  - link "유엘디자인" [ref=f9e1964] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e1965]: 25.11.17
+              - generic [ref=f9e1966]:
+                - generic [ref=f9e1968]:
+                  - term [ref=f9e1969]:
+                    - link [ref=f9e1970] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e1972]:
+                    - link [ref=f9e1973] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e1975]: 53,963
+          - listitem [ref=f9e1976]:
+            - generic [ref=f9e1977]:
+              - generic [ref=f9e1978]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=5&str_no=24808
+                  - img [ref=f9e1979] [cursor=pointer]
+              - generic [ref=f9e1980]:
+                - paragraph [ref=f9e1981]:
+                  - link "팀에버플" [ref=f9e1982] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e1983]: 25.05.12
+              - generic [ref=f9e1984]:
+                - generic [ref=f9e1986]:
+                  - term [ref=f9e1987]:
+                    - link [ref=f9e1988] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e1990]:
+                    - link [ref=f9e1991] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e1993]: 51,692
+          - listitem [ref=f9e1994]:
+            - generic [ref=f9e1995]:
+              - generic [ref=f9e1996]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=5&str_no=24088
+                  - img [ref=f9e1997] [cursor=pointer]
+              - generic [ref=f9e1998]:
+                - paragraph [ref=f9e1999]:
+                  - link "현대제철" [ref=f9e2000] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2001]: 25.02.12
+              - generic [ref=f9e2002]:
+                - generic [ref=f9e2004]:
+                  - term [ref=f9e2005]:
+                    - link [ref=f9e2006] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2008]:
+                    - link [ref=f9e2009] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2011]: 61,445
+          - listitem [ref=f9e2012]:
+            - generic [ref=f9e2013]:
+              - generic [ref=f9e2014]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=5&str_no=23375
+                  - img [ref=f9e2015] [cursor=pointer]
+              - generic [ref=f9e2016]:
+                - paragraph [ref=f9e2017]:
+                  - link "소이정" [ref=f9e2018] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2019]: 24.10.24
+              - generic [ref=f9e2020]:
+                - generic [ref=f9e2022]:
+                  - term [ref=f9e2023]:
+                    - link [ref=f9e2024] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2026]:
+                    - link [ref=f9e2027] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2029]: 74,324
+          - listitem [ref=f9e2030]:
+            - generic [ref=f9e2031]:
+              - generic [ref=f9e2032]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=5&str_no=23118
+                  - img [ref=f9e2033] [cursor=pointer]
+              - generic [ref=f9e2034]:
+                - paragraph [ref=f9e2035]:
+                  - link "코오롱몰" [ref=f9e2036] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2037]: 24.09.10
+              - generic [ref=f9e2038]:
+                - generic [ref=f9e2040]:
+                  - term [ref=f9e2041]:
+                    - link [ref=f9e2042] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2044]:
+                    - link [ref=f9e2045] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2047]: 60,099
+          - listitem [ref=f9e2048]:
+            - generic [ref=f9e2049]:
+              - generic [ref=f9e2050]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=5&str_no=22868
+                  - img [ref=f9e2051] [cursor=pointer]
+              - generic [ref=f9e2052]:
+                - paragraph [ref=f9e2053]:
+                  - link "네이버 한글 캠페인" [ref=f9e2054] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2055]: 24.08.08
+              - generic [ref=f9e2056]:
+                - generic [ref=f9e2058]:
+                  - term [ref=f9e2059]:
+                    - link [ref=f9e2060] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2062]:
+                    - link [ref=f9e2063] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2065]: 54,718
+      - generic [ref=f9e2067]:
+        - heading [level=2] [ref=f9e2068]:
+          - text: 지디웹 GOOD 선정작
+          - link [ref=f9e2070] [cursor=pointer]:
+            - /url: /sub/list.asp?Txt_gbflag=2
+            - paragraph [ref=f9e2071]: 더보기
+        - list [ref=f9e2074]:
+          - listitem [ref=f9e2075]:
+            - generic [ref=f9e2076]:
+              - generic [ref=f9e2077]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=5&str_no=28355
+                  - img [ref=f9e2078] [cursor=pointer]
+              - generic [ref=f9e2079]:
+                - paragraph [ref=f9e2080]:
+                  - link "유플리트" [ref=f9e2081] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2082]: 26.11.18
+              - generic [ref=f9e2083]:
+                - generic [ref=f9e2085]:
+                  - term [ref=f9e2086]:
+                    - link [ref=f9e2087] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2089]:
+                    - link [ref=f9e2090] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2092]: 9,026
+          - listitem [ref=f9e2093]:
+            - generic [ref=f9e2094]:
+              - generic [ref=f9e2095]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=5&str_no=28080
+                  - img [ref=f9e2096] [cursor=pointer]
+              - generic [ref=f9e2097]:
+                - paragraph [ref=f9e2098]:
+                  - link "소니스토어" [ref=f9e2099] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2100]: 26.11.02
+              - generic [ref=f9e2101]:
+                - generic [ref=f9e2103]:
+                  - term [ref=f9e2104]:
+                    - link [ref=f9e2105] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2107]:
+                    - link [ref=f9e2108] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2110]: 10,789
+          - listitem [ref=f9e2111]:
+            - generic [ref=f9e2112]:
+              - generic [ref=f9e2113]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=5&str_no=27664
+                  - img [ref=f9e2114] [cursor=pointer]
+              - generic [ref=f9e2115]:
+                - paragraph [ref=f9e2116]:
+                  - link "카카오뱅크 인재영입" [ref=f9e2117] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2118]: 26.09.28
+              - generic [ref=f9e2119]:
+                - generic [ref=f9e2121]:
+                  - term [ref=f9e2122]:
+                    - link [ref=f9e2123] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2125]:
+                    - link [ref=f9e2126] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2128]: 16,353
+          - listitem [ref=f9e2129]:
+            - generic [ref=f9e2130]:
+              - generic [ref=f9e2131]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=5&str_no=27544
+                  - img [ref=f9e2132] [cursor=pointer]
+              - generic [ref=f9e2133]:
+                - paragraph [ref=f9e2134]:
+                  - link "웍스피어" [ref=f9e2135] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2136]: 26.09.07
+              - generic [ref=f9e2137]:
+                - generic [ref=f9e2139]:
+                  - term [ref=f9e2140]:
+                    - link [ref=f9e2141] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2143]:
+                    - link [ref=f9e2144] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2146]: 20,714
+          - listitem [ref=f9e2147]:
+            - generic [ref=f9e2148]:
+              - generic [ref=f9e2149]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=5&str_no=27515
+                  - img [ref=f9e2150] [cursor=pointer]
+              - generic [ref=f9e2151]:
+                - paragraph [ref=f9e2152]:
+                  - link "나인원랩스" [ref=f9e2153] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2154]: 26.09.03
+              - generic [ref=f9e2155]:
+                - generic [ref=f9e2157]:
+                  - term [ref=f9e2158]:
+                    - link [ref=f9e2159] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2161]:
+                    - link [ref=f9e2162] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2164]: 19,790
+          - listitem [ref=f9e2165]:
+            - generic [ref=f9e2166]:
+              - generic [ref=f9e2167]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=5&str_no=27508
+                  - img [ref=f9e2168] [cursor=pointer]
+              - generic [ref=f9e2169]:
+                - paragraph [ref=f9e2170]:
+                  - link "think thing thank" [ref=f9e2171] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2172]: 26.09.01
+              - generic [ref=f9e2173]:
+                - generic [ref=f9e2175]:
+                  - term [ref=f9e2176]:
+                    - link [ref=f9e2177] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2179]:
+                    - link [ref=f9e2180] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2182]: 17,766
+          - listitem [ref=f9e2183]:
+            - generic [ref=f9e2184]:
+              - generic [ref=f9e2185]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=5&str_no=27489
+                  - img [ref=f9e2186] [cursor=pointer]
+              - generic [ref=f9e2187]:
+                - paragraph [ref=f9e2188]:
+                  - link "신세계V" [ref=f9e2189] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2190]: 26.08.28
+              - generic [ref=f9e2191]:
+                - generic [ref=f9e2193]:
+                  - term [ref=f9e2194]:
+                    - link [ref=f9e2195] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2197]:
+                    - link [ref=f9e2198] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2200]: 18,108
+          - listitem [ref=f9e2201]:
+            - generic [ref=f9e2202]:
+              - generic [ref=f9e2203]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=5&str_no=27386
+                  - img [ref=f9e2204] [cursor=pointer]
+              - generic [ref=f9e2205]:
+                - paragraph [ref=f9e2206]:
+                  - link "도아 DOA" [ref=f9e2207] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2208]: 26.08.10
+              - generic [ref=f9e2209]:
+                - generic [ref=f9e2211]:
+                  - term [ref=f9e2212]:
+                    - link [ref=f9e2213] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2215]:
+                    - link [ref=f9e2216] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2218]: 21,061
+          - listitem [ref=f9e2219]:
+            - generic [ref=f9e2220]:
+              - generic [ref=f9e2221]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=5&str_no=27341
+                  - img [ref=f9e2222] [cursor=pointer]
+              - generic [ref=f9e2223]:
+                - paragraph [ref=f9e2224]:
+                  - link "불닭닷컴" [ref=f9e2225] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2226]: 26.07.31
+              - generic [ref=f9e2227]:
+                - generic [ref=f9e2229]:
+                  - term [ref=f9e2230]:
+                    - link [ref=f9e2231] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2233]:
+                    - link [ref=f9e2234] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2236]: 15,974
+          - listitem [ref=f9e2237]:
+            - generic [ref=f9e2238]:
+              - generic [ref=f9e2239]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=5&str_no=27281
+                  - img [ref=f9e2240] [cursor=pointer]
+              - generic [ref=f9e2241]:
+                - paragraph [ref=f9e2242]:
+                  - link "SM 오디션" [ref=f9e2243] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2244]: 26.07.15
+              - generic [ref=f9e2245]:
+                - generic [ref=f9e2247]:
+                  - term [ref=f9e2248]:
+                    - link [ref=f9e2249] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2251]:
+                    - link [ref=f9e2252] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2254]: 16,794
+      - generic [ref=f9e2256]:
+        - heading [level=2] [ref=f9e2257]:
+          - text: 일본사이트 日本のWebデザイン
+          - link [ref=f9e2259] [cursor=pointer]:
+            - /url: /sub/list.asp?Txt_fgbn=23
+            - paragraph [ref=f9e2260]: 더보기
+        - list [ref=f9e2263]:
+          - listitem [ref=f9e2264]:
+            - generic [ref=f9e2265]:
+              - generic [ref=f9e2266]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=23&str_no=28325
+                  - img [ref=f9e2267] [cursor=pointer]
+              - generic [ref=f9e2268]:
+                - paragraph [ref=f9e2269]:
+                  - link "branding.4cs-ad" [ref=f9e2270] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2271]: 26.11.12
+              - generic [ref=f9e2272]:
+                - generic [ref=f9e2274]:
+                  - term [ref=f9e2275]:
+                    - link [ref=f9e2276] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2278]:
+                    - link [ref=f9e2279] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2281]: "835"
+          - listitem [ref=f9e2282]:
+            - generic [ref=f9e2283]:
+              - generic [ref=f9e2284]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=23&str_no=28324
+                  - img [ref=f9e2285] [cursor=pointer]
+              - generic [ref=f9e2286]:
+                - paragraph [ref=f9e2287]:
+                  - link "ecc.kyoto-unicap" [ref=f9e2288] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2289]: 26.11.12
+              - generic [ref=f9e2290]:
+                - generic [ref=f9e2292]:
+                  - term [ref=f9e2293]:
+                    - link [ref=f9e2294] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2296]:
+                    - link [ref=f9e2297] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2299]: "700"
+          - listitem [ref=f9e2300]:
+            - generic [ref=f9e2301]:
+              - generic [ref=f9e2302]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=23&str_no=28323
+                  - img [ref=f9e2303] [cursor=pointer]
+              - generic [ref=f9e2304]:
+                - paragraph [ref=f9e2305]:
+                  - link "sakuraproduction" [ref=f9e2306] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2307]: 26.11.12
+              - generic [ref=f9e2308]:
+                - generic [ref=f9e2310]:
+                  - term [ref=f9e2311]:
+                    - link [ref=f9e2312] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2314]:
+                    - link [ref=f9e2315] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2317]: "744"
+          - listitem [ref=f9e2318]:
+            - generic [ref=f9e2319]:
+              - generic [ref=f9e2320]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=23&str_no=28322
+                  - img [ref=f9e2321] [cursor=pointer]
+              - generic [ref=f9e2322]:
+                - paragraph [ref=f9e2323]:
+                  - link "grampixe" [ref=f9e2324] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2325]: 26.11.12
+              - generic [ref=f9e2326]:
+                - generic [ref=f9e2328]:
+                  - term [ref=f9e2329]:
+                    - link [ref=f9e2330] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2332]:
+                    - link [ref=f9e2333] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2335]: "799"
+          - listitem [ref=f9e2336]:
+            - generic [ref=f9e2337]:
+              - generic [ref=f9e2338]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=23&str_no=28321
+                  - img [ref=f9e2339] [cursor=pointer]
+              - generic [ref=f9e2340]:
+                - paragraph [ref=f9e2341]:
+                  - link "bash-support" [ref=f9e2342] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2343]: 26.11.12
+              - generic [ref=f9e2344]:
+                - generic [ref=f9e2346]:
+                  - term [ref=f9e2347]:
+                    - link [ref=f9e2348] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2350]:
+                    - link [ref=f9e2351] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2353]: "620"
+          - listitem [ref=f9e2354]:
+            - generic [ref=f9e2355]:
+              - generic [ref=f9e2356]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=23&str_no=28320
+                  - img [ref=f9e2357] [cursor=pointer]
+              - generic [ref=f9e2358]:
+                - paragraph [ref=f9e2359]:
+                  - link "recruit.smarthr" [ref=f9e2360] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2361]: 26.11.12
+              - generic [ref=f9e2362]:
+                - generic [ref=f9e2364]:
+                  - term [ref=f9e2365]:
+                    - link [ref=f9e2366] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2368]:
+                    - link [ref=f9e2369] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2371]: "620"
+          - listitem [ref=f9e2372]:
+            - generic [ref=f9e2373]:
+              - generic [ref=f9e2374]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=23&str_no=28319
+                  - img [ref=f9e2375] [cursor=pointer]
+              - generic [ref=f9e2376]:
+                - paragraph [ref=f9e2377]:
+                  - link "misotone.m-hand" [ref=f9e2378] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2379]: 26.11.12
+              - generic [ref=f9e2380]:
+                - generic [ref=f9e2382]:
+                  - term [ref=f9e2383]:
+                    - link [ref=f9e2384] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2386]:
+                    - link [ref=f9e2387] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2389]: "624"
+          - listitem [ref=f9e2390]:
+            - generic [ref=f9e2391]:
+              - generic [ref=f9e2392]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=23&str_no=28317
+                  - img [ref=f9e2393] [cursor=pointer]
+              - generic [ref=f9e2394]:
+                - paragraph [ref=f9e2395]:
+                  - link "designstudio-l" [ref=f9e2396] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2397]: 26.11.12
+              - generic [ref=f9e2398]:
+                - generic [ref=f9e2400]:
+                  - term [ref=f9e2401]:
+                    - link [ref=f9e2402] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2404]:
+                    - link [ref=f9e2405] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2407]: "598"
+          - listitem [ref=f9e2408]:
+            - generic [ref=f9e2409]:
+              - generic [ref=f9e2410]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=23&str_no=28306
+                  - img [ref=f9e2411] [cursor=pointer]
+              - generic [ref=f9e2412]:
+                - paragraph [ref=f9e2413]:
+                  - link "vc.prty" [ref=f9e2414] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2415]: 26.11.11
+              - generic [ref=f9e2416]:
+                - generic [ref=f9e2418]:
+                  - term [ref=f9e2419]:
+                    - link [ref=f9e2420] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2422]:
+                    - link [ref=f9e2423] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2425]: "649"
+          - listitem [ref=f9e2426]:
+            - generic [ref=f9e2427]:
+              - generic [ref=f9e2428]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=23&str_no=27808
+                  - img [ref=f9e2429] [cursor=pointer]
+              - generic [ref=f9e2430]:
+                - paragraph [ref=f9e2431]:
+                  - link "urbanex" [ref=f9e2432] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2433]: 26.10.08
+              - generic [ref=f9e2434]:
+                - generic [ref=f9e2436]:
+                  - term [ref=f9e2437]:
+                    - link [ref=f9e2438] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2440]:
+                    - link [ref=f9e2441] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2443]: 1,499
+          - listitem [ref=f9e2444]:
+            - generic [ref=f9e2445]:
+              - generic [ref=f9e2446]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=23&str_no=27807
+                  - img [ref=f9e2447] [cursor=pointer]
+              - generic [ref=f9e2448]:
+                - paragraph [ref=f9e2449]:
+                  - link "foodnia" [ref=f9e2450] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2451]: 26.10.08
+              - generic [ref=f9e2452]:
+                - generic [ref=f9e2454]:
+                  - term [ref=f9e2455]:
+                    - link [ref=f9e2456] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2458]:
+                    - link [ref=f9e2459] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2461]: 1,648
+          - listitem [ref=f9e2462]:
+            - generic [ref=f9e2463]:
+              - generic [ref=f9e2464]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=23&str_no=27806
+                  - img [ref=f9e2465] [cursor=pointer]
+              - generic [ref=f9e2466]:
+                - paragraph [ref=f9e2467]:
+                  - link "mediumlab" [ref=f9e2468] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2469]: 26.10.08
+              - generic [ref=f9e2470]:
+                - generic [ref=f9e2472]:
+                  - term [ref=f9e2473]:
+                    - link [ref=f9e2474] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2476]:
+                    - link [ref=f9e2477] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2479]: 1,296
+          - listitem [ref=f9e2480]:
+            - generic [ref=f9e2481]:
+              - generic [ref=f9e2482]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=23&str_no=27805
+                  - img [ref=f9e2483] [cursor=pointer]
+              - generic [ref=f9e2484]:
+                - paragraph [ref=f9e2485]:
+                  - link "plus_press" [ref=f9e2486] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2487]: 26.10.08
+              - generic [ref=f9e2488]:
+                - generic [ref=f9e2490]:
+                  - term [ref=f9e2491]:
+                    - link [ref=f9e2492] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2494]:
+                    - link [ref=f9e2495] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2497]: 1,312
+          - listitem [ref=f9e2498]:
+            - generic [ref=f9e2499]:
+              - generic [ref=f9e2500]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=23&str_no=27804
+                  - img [ref=f9e2501] [cursor=pointer]
+              - generic [ref=f9e2502]:
+                - paragraph [ref=f9e2503]:
+                  - link "tsg-jpn" [ref=f9e2504] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2505]: 26.10.08
+              - generic [ref=f9e2506]:
+                - generic [ref=f9e2508]:
+                  - term [ref=f9e2509]:
+                    - link [ref=f9e2510] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2512]:
+                    - link [ref=f9e2513] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2515]: 1,409
+          - listitem [ref=f9e2516]:
+            - generic [ref=f9e2517]:
+              - generic [ref=f9e2518]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=23&str_no=27803
+                  - img [ref=f9e2519] [cursor=pointer]
+              - generic [ref=f9e2520]:
+                - paragraph [ref=f9e2521]:
+                  - link "4kake" [ref=f9e2522] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2523]: 26.10.08
+              - generic [ref=f9e2524]:
+                - generic [ref=f9e2526]:
+                  - term [ref=f9e2527]:
+                    - link [ref=f9e2528] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2530]:
+                    - link [ref=f9e2531] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2533]: 1,356
+          - listitem [ref=f9e2534]:
+            - generic [ref=f9e2535]:
+              - generic [ref=f9e2536]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=23&str_no=27802
+                  - img [ref=f9e2537] [cursor=pointer]
+              - generic [ref=f9e2538]:
+                - paragraph [ref=f9e2539]:
+                  - link "boomboombrothers" [ref=f9e2540] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2541]: 26.10.08
+              - generic [ref=f9e2542]:
+                - generic [ref=f9e2544]:
+                  - term [ref=f9e2545]:
+                    - link [ref=f9e2546] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2548]:
+                    - link [ref=f9e2549] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2551]: 1,097
+          - listitem [ref=f9e2552]:
+            - generic [ref=f9e2553]:
+              - generic [ref=f9e2554]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=23&str_no=27801
+                  - img [ref=f9e2555] [cursor=pointer]
+              - generic [ref=f9e2556]:
+                - paragraph [ref=f9e2557]:
+                  - link "nagorioshi-yoru" [ref=f9e2558] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2559]: 26.10.08
+              - generic [ref=f9e2560]:
+                - generic [ref=f9e2562]:
+                  - term [ref=f9e2563]:
+                    - link [ref=f9e2564] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2566]:
+                    - link [ref=f9e2567] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2569]: 1,128
+          - listitem [ref=f9e2570]:
+            - generic [ref=f9e2571]:
+              - generic [ref=f9e2572]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=23&str_no=27439
+                  - img [ref=f9e2573] [cursor=pointer]
+              - generic [ref=f9e2574]:
+                - paragraph [ref=f9e2575]:
+                  - link "junkbranding" [ref=f9e2576] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2577]: 26.08.14
+              - generic [ref=f9e2578]:
+                - generic [ref=f9e2580]:
+                  - term [ref=f9e2581]:
+                    - link [ref=f9e2582] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2584]:
+                    - link [ref=f9e2585] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2587]: 2,506
+          - listitem [ref=f9e2588]:
+            - generic [ref=f9e2589]:
+              - generic [ref=f9e2590]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=23&str_no=27429
+                  - img [ref=f9e2591] [cursor=pointer]
+              - generic [ref=f9e2592]:
+                - paragraph [ref=f9e2593]:
+                  - link "beautiful-imperfections" [ref=f9e2594] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2595]: 26.08.13
+              - generic [ref=f9e2596]:
+                - generic [ref=f9e2598]:
+                  - term [ref=f9e2599]:
+                    - link [ref=f9e2600] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2602]:
+                    - link [ref=f9e2603] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2605]: 2,075
+          - listitem [ref=f9e2606]:
+            - generic [ref=f9e2607]:
+              - generic [ref=f9e2608]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=23&str_no=27412
+                  - img [ref=f9e2609] [cursor=pointer]
+              - generic [ref=f9e2610]:
+                - paragraph [ref=f9e2611]:
+                  - link "corekara" [ref=f9e2612] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2613]: 26.08.11
+              - generic [ref=f9e2614]:
+                - generic [ref=f9e2616]:
+                  - term [ref=f9e2617]:
+                    - link [ref=f9e2618] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2620]:
+                    - link [ref=f9e2621] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2623]: 2,284
+      - generic [ref=f9e2625]:
+        - heading [level=2] [ref=f9e2626]:
+          - text: 해외사이트 GLOBAL SITE
+          - link [ref=f9e2628] [cursor=pointer]:
+            - /url: /sub/list.asp?Txt_fgbn=6
+            - paragraph [ref=f9e2629]: 더보기
+        - list [ref=f9e2632]:
+          - listitem [ref=f9e2633]:
+            - generic [ref=f9e2634]:
+              - generic [ref=f9e2635]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=28308
+                  - img [ref=f9e2636] [cursor=pointer]
+              - generic [ref=f9e2637]:
+                - paragraph [ref=f9e2638]:
+                  - link "codeofsagar" [ref=f9e2639] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2640]: 26.11.11
+              - generic [ref=f9e2641]:
+                - generic [ref=f9e2643]:
+                  - term [ref=f9e2644]:
+                    - link [ref=f9e2645] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2647]:
+                    - link [ref=f9e2648] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2650]: 1,362
+          - listitem [ref=f9e2651]:
+            - generic [ref=f9e2652]:
+              - generic [ref=f9e2653]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=28307
+                  - img [ref=f9e2654] [cursor=pointer]
+              - generic [ref=f9e2655]:
+                - paragraph [ref=f9e2656]:
+                  - link "emblematica" [ref=f9e2657] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2658]: 26.11.11
+              - generic [ref=f9e2659]:
+                - generic [ref=f9e2661]:
+                  - term [ref=f9e2662]:
+                    - link [ref=f9e2663] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2665]:
+                    - link [ref=f9e2666] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2668]: 1,084
+          - listitem [ref=f9e2669]:
+            - generic [ref=f9e2670]:
+              - generic [ref=f9e2671]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=28305
+                  - img [ref=f9e2672] [cursor=pointer]
+              - generic [ref=f9e2673]:
+                - paragraph [ref=f9e2674]:
+                  - link "iamsunnywang" [ref=f9e2675] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2676]: 26.11.11
+              - generic [ref=f9e2677]:
+                - generic [ref=f9e2679]:
+                  - term [ref=f9e2680]:
+                    - link [ref=f9e2681] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2683]:
+                    - link [ref=f9e2684] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2686]: "935"
+          - listitem [ref=f9e2687]:
+            - generic [ref=f9e2688]:
+              - generic [ref=f9e2689]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=28304
+                  - img [ref=f9e2690] [cursor=pointer]
+              - generic [ref=f9e2691]:
+                - paragraph [ref=f9e2692]:
+                  - link "macmillan" [ref=f9e2693] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2694]: 26.11.11
+              - generic [ref=f9e2695]:
+                - generic [ref=f9e2697]:
+                  - term [ref=f9e2698]:
+                    - link [ref=f9e2699] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2701]:
+                    - link [ref=f9e2702] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2704]: "880"
+          - listitem [ref=f9e2705]:
+            - generic [ref=f9e2706]:
+              - generic [ref=f9e2707]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=28303
+                  - img [ref=f9e2708] [cursor=pointer]
+              - generic [ref=f9e2709]:
+                - paragraph [ref=f9e2710]:
+                  - link "allsorts" [ref=f9e2711] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2712]: 26.11.11
+              - generic [ref=f9e2713]:
+                - generic [ref=f9e2715]:
+                  - term [ref=f9e2716]:
+                    - link [ref=f9e2717] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2719]:
+                    - link [ref=f9e2720] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2722]: "866"
+          - listitem [ref=f9e2723]:
+            - generic [ref=f9e2724]:
+              - generic [ref=f9e2725]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=28302
+                  - img [ref=f9e2726] [cursor=pointer]
+              - generic [ref=f9e2727]:
+                - paragraph [ref=f9e2728]:
+                  - link "onecoldnight" [ref=f9e2729] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2730]: 26.11.11
+              - generic [ref=f9e2731]:
+                - generic [ref=f9e2733]:
+                  - term [ref=f9e2734]:
+                    - link [ref=f9e2735] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2737]:
+                    - link [ref=f9e2738] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2740]: "795"
+          - listitem [ref=f9e2741]:
+            - generic [ref=f9e2742]:
+              - generic [ref=f9e2743]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=28301
+                  - img [ref=f9e2744] [cursor=pointer]
+              - generic [ref=f9e2745]:
+                - paragraph [ref=f9e2746]:
+                  - link "book.sequel" [ref=f9e2747] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2748]: 26.11.11
+              - generic [ref=f9e2749]:
+                - generic [ref=f9e2751]:
+                  - term [ref=f9e2752]:
+                    - link [ref=f9e2753] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2755]:
+                    - link [ref=f9e2756] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2758]: "815"
+          - listitem [ref=f9e2759]:
+            - generic [ref=f9e2760]:
+              - generic [ref=f9e2761]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=28300
+                  - img [ref=f9e2762] [cursor=pointer]
+              - generic [ref=f9e2763]:
+                - paragraph [ref=f9e2764]:
+                  - link "daddyyankee" [ref=f9e2765] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2766]: 26.11.11
+              - generic [ref=f9e2767]:
+                - generic [ref=f9e2769]:
+                  - term [ref=f9e2770]:
+                    - link [ref=f9e2771] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2773]:
+                    - link [ref=f9e2774] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2776]: 1,033
+          - listitem [ref=f9e2777]:
+            - generic [ref=f9e2778]:
+              - generic [ref=f9e2779]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=28299
+                  - img [ref=f9e2780] [cursor=pointer]
+              - generic [ref=f9e2781]:
+                - paragraph [ref=f9e2782]:
+                  - link "allanleone" [ref=f9e2783] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2784]: 26.11.11
+              - generic [ref=f9e2785]:
+                - generic [ref=f9e2787]:
+                  - term [ref=f9e2788]:
+                    - link [ref=f9e2789] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2791]:
+                    - link [ref=f9e2792] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2794]: "820"
+          - listitem [ref=f9e2795]:
+            - generic [ref=f9e2796]:
+              - generic [ref=f9e2797]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=28298
+                  - img [ref=f9e2798] [cursor=pointer]
+              - generic [ref=f9e2799]:
+                - paragraph [ref=f9e2800]:
+                  - link "imdday" [ref=f9e2801] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2802]: 26.11.11
+              - generic [ref=f9e2803]:
+                - generic [ref=f9e2805]:
+                  - term [ref=f9e2806]:
+                    - link [ref=f9e2807] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2809]:
+                    - link [ref=f9e2810] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2812]: "734"
+          - listitem [ref=f9e2813]:
+            - generic [ref=f9e2814]:
+              - generic [ref=f9e2815]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=28297
+                  - img [ref=f9e2816] [cursor=pointer]
+              - generic [ref=f9e2817]:
+                - paragraph [ref=f9e2818]:
+                  - link "polpharmabiologics" [ref=f9e2819] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2820]: 26.11.11
+              - generic [ref=f9e2821]:
+                - generic [ref=f9e2823]:
+                  - term [ref=f9e2824]:
+                    - link [ref=f9e2825] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2827]:
+                    - link [ref=f9e2828] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2830]: 1,116
+          - listitem [ref=f9e2831]:
+            - generic [ref=f9e2832]:
+              - generic [ref=f9e2833]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=28296
+                  - img [ref=f9e2834] [cursor=pointer]
+              - generic [ref=f9e2835]:
+                - paragraph [ref=f9e2836]:
+                  - link "1minus1" [ref=f9e2837] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2838]: 26.11.11
+              - generic [ref=f9e2839]:
+                - generic [ref=f9e2841]:
+                  - term [ref=f9e2842]:
+                    - link [ref=f9e2843] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2845]:
+                    - link [ref=f9e2846] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2848]: "705"
+          - listitem [ref=f9e2849]:
+            - generic [ref=f9e2850]:
+              - generic [ref=f9e2851]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=28295
+                  - img [ref=f9e2852] [cursor=pointer]
+              - generic [ref=f9e2853]:
+                - paragraph [ref=f9e2854]:
+                  - link "thinkbigstudio" [ref=f9e2855] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2856]: 26.11.11
+              - generic [ref=f9e2857]:
+                - generic [ref=f9e2859]:
+                  - term [ref=f9e2860]:
+                    - link [ref=f9e2861] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2863]:
+                    - link [ref=f9e2864] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2866]: "829"
+          - listitem [ref=f9e2867]:
+            - generic [ref=f9e2868]:
+              - generic [ref=f9e2869]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=28294
+                  - img [ref=f9e2870] [cursor=pointer]
+              - generic [ref=f9e2871]:
+                - paragraph [ref=f9e2872]:
+                  - link "wearebulletproof" [ref=f9e2873] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2874]: 26.11.11
+              - generic [ref=f9e2875]:
+                - generic [ref=f9e2877]:
+                  - term [ref=f9e2878]:
+                    - link [ref=f9e2879] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2881]:
+                    - link [ref=f9e2882] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2884]: "629"
+          - listitem [ref=f9e2885]:
+            - generic [ref=f9e2886]:
+              - generic [ref=f9e2887]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=28293
+                  - img [ref=f9e2888] [cursor=pointer]
+              - generic [ref=f9e2889]:
+                - paragraph [ref=f9e2890]:
+                  - link "tenpoundfeather" [ref=f9e2891] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2892]: 26.11.11
+              - generic [ref=f9e2893]:
+                - generic [ref=f9e2895]:
+                  - term [ref=f9e2896]:
+                    - link [ref=f9e2897] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2899]:
+                    - link [ref=f9e2900] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2902]: "677"
+          - listitem [ref=f9e2903]:
+            - generic [ref=f9e2904]:
+              - generic [ref=f9e2905]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=28292
+                  - img [ref=f9e2906] [cursor=pointer]
+              - generic [ref=f9e2907]:
+                - paragraph [ref=f9e2908]:
+                  - link "aya" [ref=f9e2909] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2910]: 26.11.11
+              - generic [ref=f9e2911]:
+                - generic [ref=f9e2913]:
+                  - term [ref=f9e2914]:
+                    - link [ref=f9e2915] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2917]:
+                    - link [ref=f9e2918] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2920]: "707"
+          - listitem [ref=f9e2921]:
+            - generic [ref=f9e2922]:
+              - generic [ref=f9e2923]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=28291
+                  - img [ref=f9e2924] [cursor=pointer]
+              - generic [ref=f9e2925]:
+                - paragraph [ref=f9e2926]:
+                  - link "avara" [ref=f9e2927] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2928]: 26.11.11
+              - generic [ref=f9e2929]:
+                - generic [ref=f9e2931]:
+                  - term [ref=f9e2932]:
+                    - link [ref=f9e2933] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2935]:
+                    - link [ref=f9e2936] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2938]: "755"
+          - listitem [ref=f9e2939]:
+            - generic [ref=f9e2940]:
+              - generic [ref=f9e2941]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=28289
+                  - img [ref=f9e2942] [cursor=pointer]
+              - generic [ref=f9e2943]:
+                - paragraph [ref=f9e2944]:
+                  - link "studiomirage" [ref=f9e2945] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2946]: 26.11.11
+              - generic [ref=f9e2947]:
+                - generic [ref=f9e2949]:
+                  - term [ref=f9e2950]:
+                    - link [ref=f9e2951] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2953]:
+                    - link [ref=f9e2954] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2956]: "857"
+          - listitem [ref=f9e2957]:
+            - generic [ref=f9e2958]:
+              - generic [ref=f9e2959]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=27815
+                  - img [ref=f9e2960] [cursor=pointer]
+              - generic [ref=f9e2961]:
+                - paragraph [ref=f9e2962]:
+                  - link "matteocourquin" [ref=f9e2963] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2964]: 26.10.08
+              - generic [ref=f9e2965]:
+                - generic [ref=f9e2967]:
+                  - term [ref=f9e2968]:
+                    - link [ref=f9e2969] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2971]:
+                    - link [ref=f9e2972] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2974]: 1,542
+          - listitem [ref=f9e2975]:
+            - generic [ref=f9e2976]:
+              - generic [ref=f9e2977]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=27814
+                  - img [ref=f9e2978] [cursor=pointer]
+              - generic [ref=f9e2979]:
+                - paragraph [ref=f9e2980]:
+                  - link "agrumeafarm" [ref=f9e2981] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e2982]: 26.10.08
+              - generic [ref=f9e2983]:
+                - generic [ref=f9e2985]:
+                  - term [ref=f9e2986]:
+                    - link [ref=f9e2987] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e2989]:
+                    - link [ref=f9e2990] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e2992]: 1,654
+          - listitem [ref=f9e2993]:
+            - generic [ref=f9e2994]:
+              - generic [ref=f9e2995]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=27813
+                  - img [ref=f9e2996] [cursor=pointer]
+              - generic [ref=f9e2997]:
+                - paragraph [ref=f9e2998]:
+                  - link "eugeniagrab" [ref=f9e2999] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e3000]: 26.10.08
+              - generic [ref=f9e3001]:
+                - generic [ref=f9e3003]:
+                  - term [ref=f9e3004]:
+                    - link [ref=f9e3005] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e3007]:
+                    - link [ref=f9e3008] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e3010]: 1,655
+          - listitem [ref=f9e3011]:
+            - generic [ref=f9e3012]:
+              - generic [ref=f9e3013]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=27812
+                  - img [ref=f9e3014] [cursor=pointer]
+              - generic [ref=f9e3015]:
+                - paragraph [ref=f9e3016]:
+                  - link "virtuallyeverafter." [ref=f9e3017] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e3018]: 26.10.08
+              - generic [ref=f9e3019]:
+                - generic [ref=f9e3021]:
+                  - term [ref=f9e3022]:
+                    - link [ref=f9e3023] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e3025]:
+                    - link [ref=f9e3026] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e3028]: 1,243
+          - listitem [ref=f9e3029]:
+            - generic [ref=f9e3030]:
+              - generic [ref=f9e3031]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=27811
+                  - img [ref=f9e3032] [cursor=pointer]
+              - generic [ref=f9e3033]:
+                - paragraph [ref=f9e3034]:
+                  - link "flycrooked" [ref=f9e3035] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e3036]: 26.10.08
+              - generic [ref=f9e3037]:
+                - generic [ref=f9e3039]:
+                  - term [ref=f9e3040]:
+                    - link [ref=f9e3041] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e3043]:
+                    - link [ref=f9e3044] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e3046]: 1,199
+          - listitem [ref=f9e3047]:
+            - generic [ref=f9e3048]:
+              - generic [ref=f9e3049]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=27810
+                  - img [ref=f9e3050] [cursor=pointer]
+              - generic [ref=f9e3051]:
+                - paragraph [ref=f9e3052]:
+                  - link "guillaumecolombe" [ref=f9e3053] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e3054]: 26.10.08
+              - generic [ref=f9e3055]:
+                - generic [ref=f9e3057]:
+                  - term [ref=f9e3058]:
+                    - link [ref=f9e3059] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e3061]:
+                    - link [ref=f9e3062] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e3064]: 1,195
+          - listitem [ref=f9e3065]:
+            - generic [ref=f9e3066]:
+              - generic [ref=f9e3067]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=27438
+                  - img [ref=f9e3068] [cursor=pointer]
+              - generic [ref=f9e3069]:
+                - paragraph [ref=f9e3070]:
+                  - link "racing.porsche" [ref=f9e3071] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e3072]: 26.08.14
+              - generic [ref=f9e3073]:
+                - generic [ref=f9e3075]:
+                  - term [ref=f9e3076]:
+                    - link [ref=f9e3077] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e3079]:
+                    - link [ref=f9e3080] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e3082]: 3,074
+          - listitem [ref=f9e3083]:
+            - generic [ref=f9e3084]:
+              - generic [ref=f9e3085]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=27437
+                  - img [ref=f9e3086] [cursor=pointer]
+              - generic [ref=f9e3087]:
+                - paragraph [ref=f9e3088]:
+                  - link "leoparpeix" [ref=f9e3089] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e3090]: 26.08.14
+              - generic [ref=f9e3091]:
+                - generic [ref=f9e3093]:
+                  - term [ref=f9e3094]:
+                    - link [ref=f9e3095] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e3097]:
+                    - link [ref=f9e3098] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e3100]: 2,826
+          - listitem [ref=f9e3101]:
+            - generic [ref=f9e3102]:
+              - generic [ref=f9e3103]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=27436
+                  - img [ref=f9e3104] [cursor=pointer]
+              - generic [ref=f9e3105]:
+                - paragraph [ref=f9e3106]:
+                  - link "moneyincheck" [ref=f9e3107] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e3108]: 26.08.14
+              - generic [ref=f9e3109]:
+                - generic [ref=f9e3111]:
+                  - term [ref=f9e3112]:
+                    - link [ref=f9e3113] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e3115]:
+                    - link [ref=f9e3116] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e3118]: 3,088
+          - listitem [ref=f9e3119]:
+            - generic [ref=f9e3120]:
+              - generic [ref=f9e3121]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=27435
+                  - img [ref=f9e3122] [cursor=pointer]
+              - generic [ref=f9e3123]:
+                - paragraph [ref=f9e3124]:
+                  - link "schemeengine" [ref=f9e3125] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e3126]: 26.08.14
+              - generic [ref=f9e3127]:
+                - generic [ref=f9e3129]:
+                  - term [ref=f9e3130]:
+                    - link [ref=f9e3131] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e3133]:
+                    - link [ref=f9e3134] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e3136]: 1,791
+          - listitem [ref=f9e3137]:
+            - generic [ref=f9e3138]:
+              - generic [ref=f9e3139]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=27434
+                  - img [ref=f9e3140] [cursor=pointer]
+              - generic [ref=f9e3141]:
+                - paragraph [ref=f9e3142]:
+                  - link "stillmakingstuff" [ref=f9e3143] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e3144]: 26.08.14
+              - generic [ref=f9e3145]:
+                - generic [ref=f9e3147]:
+                  - term [ref=f9e3148]:
+                    - link [ref=f9e3149] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e3151]:
+                    - link [ref=f9e3152] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e3154]: 2,089
+          - listitem [ref=f9e3155]:
+            - generic [ref=f9e3156]:
+              - generic [ref=f9e3157]:
+                - link:
+                  - /url: /sub/view.asp?Txt_fgbn=6&str_no=27430
+                  - img [ref=f9e3158] [cursor=pointer]
+              - generic [ref=f9e3159]:
+                - paragraph [ref=f9e3160]:
+                  - link "pensatori-irrazional" [ref=f9e3161] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                - paragraph [ref=f9e3162]: 26.08.13
+              - generic [ref=f9e3163]:
+                - generic [ref=f9e3165]:
+                  - term [ref=f9e3166]:
+                    - link [ref=f9e3167] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                  - term [ref=f9e3169]:
+                    - link [ref=f9e3170] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                - paragraph [ref=f9e3172]: 2,114
+      - generic [ref=f9e3174]:
+        - generic [ref=f9e3175]:
+          - generic [ref=f9e3176]:
+            - generic [ref=f9e3177]: 공지사항
+            - list [ref=f9e3178]:
+              - listitem [ref=f9e3183]:
+                - link [ref=f9e3185] [cursor=pointer]:
+                  - /url: /boad/bd_news/1/egoread.asp?bd=1&seq=1743
+                  - paragraph [ref=f9e3186]: BEST 선정작 점수 변경 공지합니다.
+                - generic [ref=f9e3187]: 2026.04.10
+          - list [ref=f9e3189]:
+            - listitem [ref=f9e3190]:
+              - link "배너문의" [ref=f9e3191] [cursor=pointer]:
+                - /url: /sub/inquery.asp?int_gubun=2
+            - listitem [ref=f9e3192]:
+              - link "제휴문의" [ref=f9e3193] [cursor=pointer]:
+                - /url: /sub/inquery.asp?int_gubun=3
+        - generic [ref=f9e3194]:
+          - generic [ref=f9e3195]:
+            - list [ref=f9e3196]:
+              - listitem [ref=f9e3197]:
+                - link "제휴문의" [ref=f9e3198] [cursor=pointer]:
+                  - /url: /sub/inquery.asp?int_gubun=3
+              - listitem [ref=f9e3199]:
+                - link "이용약관" [ref=f9e3200] [cursor=pointer]:
+                  - /url: /sub/agreement.asp
+              - listitem [ref=f9e3201]:
+                - link "개인정보처리방침" [ref=f9e3202] [cursor=pointer]:
+                  - /url: /sub/privacy.asp
+              - listitem [ref=f9e3203]:
+                - link "공지사항" [ref=f9e3204] [cursor=pointer]:
+                  - /url: /boad/bd_news/1/egolist.asp?bd=1
+            - generic [ref=f9e3205]:
+              - paragraph [ref=f9e3206]: 굿디자인웹(GDWEB) | contact@gdweb.co.kr | TEL.031-994-1250 | 등록번호 263-16-01300
+              - paragraph [ref=f9e3207]: GDWEB All rights reserved
+          - link [ref=f9e3209] [cursor=pointer]:
+            - /url: javascript:void(0);
+          - generic [ref=f9e3211]: FAMILY SITE

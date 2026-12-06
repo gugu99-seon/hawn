@@ -1,0 +1,15 @@
+[    8593ms] [ERROR] Executing inline event handler violates the following Content Security Policy directive 'script-src 'nonce-3tn1fyfTKlsRSRSgtFy_sQ' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:'. Note that 'unsafe-inline' is ignored if either a hash or nonce value is present in the source list. The action has been blocked. @ https://www.google.com/search?q=%EC%A7%80%EB%94%94%EC%9B%B9&rlz=1C1CHNY_koKR1165KR1166&oq=%EC%A7%80%EB%94%94%EC%9B%B9&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQABiABDIHCAIQABiABDIGCAMQABgeMgYIBBAAGB4yBwgFEAAY7wUyCAgGEAAYBRge0gEIMTg3MGowajKoAgCwAgE&sourceid=chrome&ie=UTF-8&sei=krMUa73KDcGj2roPmtffqQo:1
+[    9869ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/js/sb_common.js?var=2026120636003790672908:1
+[   10853ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothic.woff2:1
+[   10854ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothicBold.woff2:1
+[   12043ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothic.woff:1
+[   12043ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothicBold.woff:1
+[   12201ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothic.ttf:1
+[   12201ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothicBold.ttf:1
+[   15842ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/js/sb_common.js?var=2026120636009740977103:1
+[   15992ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothic.woff2:1
+[   15992ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothicBold.woff2:1
+[   16014ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothic.woff:1
+[   16014ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothicBold.woff:1
+[   16066ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothic.ttf:1
+[   16067ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothicBold.ttf:1

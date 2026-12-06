@@ -1,0 +1,9 @@
+[    1071ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js:2
+[    1072ms] [LOG] {readyState: 4, getResponseHeader: , getAllResponseHeaders: , setRequestHeader: , overrideMimeType: } @ https://www.mediabrain.co.kr/assets/js/common.js:13
+[    1117ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js:2
+[    1117ms] [LOG] {readyState: 4, getResponseHeader: , getAllResponseHeaders: , setRequestHeader: , overrideMimeType: } @ https://www.mediabrain.co.kr/assets/js/common.js:13
+[    1148ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js:2
+[    1148ms] [LOG] {readyState: 4, getResponseHeader: , getAllResponseHeaders: , setRequestHeader: , overrideMimeType: } @ https://www.mediabrain.co.kr/assets/js/common.js:13
+[    1174ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js:2
+[    1175ms] [LOG] {readyState: 4, getResponseHeader: , getAllResponseHeaders: , setRequestHeader: , overrideMimeType: } @ https://www.mediabrain.co.kr/assets/js/common.js:13
+[    1175ms] [LOG] 데이터 조회 중 오류.. @ https://www.mediabrain.co.kr/assets/js/common.js:21

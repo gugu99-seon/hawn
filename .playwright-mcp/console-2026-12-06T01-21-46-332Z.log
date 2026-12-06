@@ -1,0 +1,6 @@
+[    4354ms] [ERROR] Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME @ about:blank:1
+[    4367ms] [ERROR] Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME @ about:blank:1
+[    4421ms] [LOG] mobileZoom @ https://www.nps.or.kr/js/moba/ui_moba_common.js:224
+[    4423ms] [LOG] --------------------------headerDefault checkInAPI lowerCaseUrl.indexOf : -1 @ https://www.nps.or.kr/main.do:1717
+[    4423ms] [LOG] --------------------------headerDefault checkInAPI host : www.nps.or.kr @ https://www.nps.or.kr/main.do:1718
+[    4423ms] [LOG] wcCookie=222.118.100.173_T_34245_WC; EXPIRES=Mon, 06 Dec 2027 01:21:50 GMT; PATH=/; DOMAIN=nps.or.kr @ https://www.nps.or.kr/tracer/tracerapi_queue1.js:43
