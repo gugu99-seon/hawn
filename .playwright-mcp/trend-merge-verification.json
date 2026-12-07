@@ -1,0 +1,1972 @@
+{
+  "sources": [
+    {
+      "id": "S0",
+      "path": "2027트렌드조사.md",
+      "sha256": "25b28c553c12a48853c668c10c1022bb9a1145084884137d52aeb0cc9e0b0213"
+    },
+    {
+      "id": "S1",
+      "path": "2027트렌드조사_팀원\\2027 트렌드 조사.md",
+      "sha256": "c6642f3c39628d5056674cb8711d6f2f6a7b4f709023df0e0add222bb1272a93"
+    },
+    {
+      "id": "S2",
+      "path": "2027트렌드조사_팀원\\2027트렌드 조사 (4).md",
+      "sha256": "51020000685007e7695f8fa60e1de57bc5a3ff6747fd0b6cb65da1e1e6f26fb6"
+    },
+    {
+      "id": "S3",
+      "path": "2027트렌드조사_팀원\\2027트렌드 조사.md",
+      "sha256": "67031c81fb5da1e0e4fb6829f21a37ef028f68b248a1412429dfbe9c61f0758d"
+    },
+    {
+      "id": "S4",
+      "path": "2027트렌드조사_팀원\\2027트렌드조사 (1).md",
+      "sha256": "6f03a4b08a4a510063ddf3e0750abdbb04284902e0a3df18c0010fea6b473005"
+    },
+    {
+      "id": "S5",
+      "path": "2027트렌드조사_팀원\\2027트렌드조사 (2).md",
+      "sha256": "1d3a5406d131c81991239792e0d4d81e7428ef9b3125938ee88f52fb8404d60d"
+    },
+    {
+      "id": "S6",
+      "path": "2027트렌드조사_팀원\\2027트렌드조사 (3).md",
+      "sha256": "6e7deb8dc96db5af91dfb8252844eb61649189d4765e2bab1e854f7d8da6384f"
+    },
+    {
+      "id": "S7",
+      "path": "2027트렌드조사_팀원\\2027트렌드조사.md",
+      "sha256": "199f67f5db818fe23ee70ce65f4f423a5e91962be43779f369af10cdaa2ff564"
+    }
+  ],
+  "input_records": 234,
+  "output_records": 234,
+  "original_table_values": 425,
+  "external_urls": 129,
+  "groups": {
+    "조사 목적·원문 안내": 11,
+    "전문 기록의 기준·근거 등급": 8,
+    "기존 자료의 선정 범위": 1,
+    "Squarespace Circle · ilovecreatives": 7,
+    "HTML Inspiration": 2,
+    "Code Barcelona": 1,
+    "Lyssna": 1,
+    "Nielsen Norman Group": 1,
+    "Figma": 1,
+    "Webflow": 3,
+    "Baymard Institute": 5,
+    "ACM Digital Library · CHI": 1,
+    "Canva": 9,
+    "Envato · 그래픽·서체 자료": 8,
+    "SVGator": 2,
+    "Adobe": 3,
+    "Getty Images": 1,
+    "iF Design": 1,
+    "Shutterstock": 2,
+    "Blaze Type": 2,
+    "Monotype": 4,
+    "WGSN × Coloro": 9,
+    "Pantone · Monotype 협업": 6,
+    "Dulux · 인테리어 색채": 2,
+    "한국디자인진흥원 · CMF HOW’S": 9,
+    "한국디자인진흥원 · 디자인DB·산업통계": 2,
+    "Asia Design Prize": 2,
+    "한국디자인학회 · Archives of Design Research": 1,
+    "월간 디자인": 1,
+    "기타 국내 매체": 1,
+    "HTTP Archive": 6,
+    "WebAIM": 5,
+    "State of CSS · web.dev · W3C": 7,
+    "Apple HIG · Google Material Design": 2,
+    "Accenture Song": 2,
+    "Gartner": 1,
+    "트렌드 코리아": 2,
+    "Awwwards": 1,
+    "예측 블로그": 7,
+    "전문 기록 요약": 8,
+    "공통 신호와 기존 디자인 분석의 연결": 7,
+    "발간 현황": 8,
+    "발간 예상 캘린더": 9,
+    "Pinterest": 2,
+    "원문 주의사항·출처 목록": 7,
+    "상황별 질문·추천": 23,
+    "진행 순서·활용 범위": 13,
+    "기록 양식·예시": 17
+  },
+  "ledger": [
+    {
+      "record": "record-002",
+      "source": 0,
+      "heading": "1. 먼저 읽을 사이트",
+      "group": "조사 목적·원문 안내",
+      "output_anchor": "record-002",
+      "text_sha256": "aef03416538d202541086ea545f7d389c96e9e766ff71a6c9444204a0efd7930"
+    },
+    {
+      "record": "record-001",
+      "source": 0,
+      "heading": "2027년 웹디자인·시각디자인 트렌드 리서치 사이트",
+      "group": "조사 목적·원문 안내",
+      "output_anchor": "record-001",
+      "text_sha256": "298b9e16dbb50a89aa40a17912bc98f7f1ff853e020d3b8be7c72920f38d3a93"
+    },
+    {
+      "record": "record-019",
+      "source": 0,
+      "heading": "3. 추가 확인용 전문 사이트",
+      "group": "조사 목적·원문 안내",
+      "output_anchor": "record-019",
+      "text_sha256": "1ec980f86cc23ccfbb1f11363807c375dce81bcc92ef9cdd055c989e3dcb5b22"
+    },
+    {
+      "record": "record-100",
+      "source": 5,
+      "heading": "📑 목차",
+      "group": "조사 목적·원문 안내",
+      "output_anchor": "record-100",
+      "text_sha256": "a42095e9f6b6f324e6b90b5032970d6fd824698830ca9087497e7ea2af09f9cd"
+    },
+    {
+      "record": "record-200",
+      "source": 6,
+      "heading": "2027년 웹디자인·시각디자인 트렌드 조사",
+      "group": "조사 목적·원문 안내",
+      "output_anchor": "record-200",
+      "text_sha256": "30dee0cfedffdf060eb60384129f93d6202359289763b04b6aea41fe9c19938d"
+    },
+    {
+      "record": "record-099",
+      "source": 5,
+      "heading": "🔭 2027 웹디자인 · 시각디자인 트렌드 리서치 — 전문 기록 출처 조사",
+      "group": "조사 목적·원문 안내",
+      "output_anchor": "record-099",
+      "text_sha256": "3ddb764c5813bf5bb17c450daf193ceb47ddfb50fd617c233032dd511408dfb7"
+    },
+    {
+      "record": "record-217",
+      "source": 7,
+      "heading": "2027년 웹디자인·시각디자인 트렌드 리서치 자료",
+      "group": "조사 목적·원문 안내",
+      "output_anchor": "record-217",
+      "text_sha256": "c12c8447737ad3727f37696ce4602612dd5e69347a67a7d2909e3b72b87e6fee"
+    },
+    {
+      "record": "record-058",
+      "source": 2,
+      "heading": "2027년 웹디자인·시각디자인 트렌드 조사",
+      "group": "조사 목적·원문 안내",
+      "output_anchor": "record-058",
+      "text_sha256": "fd81686da8370db588710c0d594f1d8b71baa9f2621849012bcc690550748870"
+    },
+    {
+      "record": "record-082",
+      "source": 4,
+      "heading": "2027년 웹·시각디자인 트렌드 리서치 자료",
+      "group": "조사 목적·원문 안내",
+      "output_anchor": "record-082",
+      "text_sha256": "7e0d6a1ccdef198bf662df8865bc703b222a4fd489c8538d6ff0e598ca46786d"
+    },
+    {
+      "record": "record-034",
+      "source": 1,
+      "heading": "2027년 웹디자인·시각디자인 트렌드 조사",
+      "group": "조사 목적·원문 안내",
+      "output_anchor": "record-034",
+      "text_sha256": "138c7758f9dc7629dbbac018b0fdce41736e4ec3d11dd9e9dc809a48095d3228"
+    },
+    {
+      "record": "record-071",
+      "source": 3,
+      "heading": "2027년 웹디자인·시각디자인 트렌드 조사",
+      "group": "조사 목적·원문 안내",
+      "output_anchor": "record-071",
+      "text_sha256": "8025f163d4bd1be02fb7decd406820cd109c8903e3fb426554addf01828d894c"
+    },
+    {
+      "record": "record-103",
+      "source": 5,
+      "heading": "② 근거가 있음",
+      "group": "전문 기록의 기준·근거 등급",
+      "output_anchor": "record-103",
+      "text_sha256": "53c404ecc5052973f2494749364ba948b728ba8d711d2ee1066684d2d5ba33a1"
+    },
+    {
+      "record": "record-102",
+      "source": 5,
+      "heading": "① 발행 주체가 분명",
+      "group": "전문 기록의 기준·근거 등급",
+      "output_anchor": "record-102",
+      "text_sha256": "ed9be0c07c6cc0df7579e0e32fa0cc25b08f6054097efb72766250eafe5853f7"
+    },
+    {
+      "record": "record-104",
+      "source": 5,
+      "heading": "③ 정기 발간",
+      "group": "전문 기록의 기준·근거 등급",
+      "output_anchor": "record-104",
+      "text_sha256": "bda452484df03e91931a88424cfda6a024b3855f4453e6ae605bc7d7903550e2"
+    },
+    {
+      "record": "record-107",
+      "source": 5,
+      "heading": "🅱 기관 해설",
+      "group": "전문 기록의 기준·근거 등급",
+      "output_anchor": "record-107",
+      "text_sha256": "1708d223a7573533e969bc40e2fb376a807f7c05e1f1c6058584bdfce1113e98"
+    },
+    {
+      "record": "record-106",
+      "source": 5,
+      "heading": "🅰 1차 자료",
+      "group": "전문 기록의 기준·근거 등급",
+      "output_anchor": "record-106",
+      "text_sha256": "96a3ac7858c0a262944cc0f2b6742e3c50d1980580d7dbe379a6b3df1d3f44f9"
+    },
+    {
+      "record": "record-105",
+      "source": 5,
+      "heading": "④ 원문 확인 가능",
+      "group": "전문 기록의 기준·근거 등급",
+      "output_anchor": "record-105",
+      "text_sha256": "7afea0201f65db202e26a4ed5bfac42e52bb93a7b76ccf39cff96f68874ee0ab"
+    },
+    {
+      "record": "record-108",
+      "source": 5,
+      "heading": "🅲 예측 글",
+      "group": "전문 기록의 기준·근거 등급",
+      "output_anchor": "record-108",
+      "text_sha256": "b517ac10094506bd4f331387e9b88ddbfa65b1d2e978714808004e064a2ea36c"
+    },
+    {
+      "record": "record-101",
+      "source": 5,
+      "heading": "1-1. \"전문 기록\"의 기준",
+      "group": "전문 기록의 기준·근거 등급",
+      "output_anchor": "record-101",
+      "text_sha256": "99d6ff0fc4ab062ad85d8bdbb3f9e6c1b13210922eb050b3ab9aa375f283f2dc"
+    },
+    {
+      "record": "record-033",
+      "source": 0,
+      "heading": "6. 선정 범위와 확인 상태",
+      "group": "기존 자료의 선정 범위",
+      "output_anchor": "record-033",
+      "text_sha256": "0023e6c35f466c712d71f740745801f88e3e87b72ef866a4fda0847f64bfa4db"
+    },
+    {
+      "record": "record-011",
+      "source": 0,
+      "heading": "2.1 Squarespace Circle — 웹디자인부터 조사할 때",
+      "group": "Squarespace Circle · ilovecreatives",
+      "output_anchor": "record-011",
+      "text_sha256": "9dcb9875922e6d34cda34ca9d70b0c83b50eee7a4a923e4b471430298fe747a6"
+    },
+    {
+      "record": "record-003",
+      "source": 0,
+      "heading": "1.1 Squarespace Circle",
+      "group": "Squarespace Circle · ilovecreatives",
+      "output_anchor": "record-003",
+      "text_sha256": "7dd4388fb4296b579a93af7921b17d9c61ee9f4be9927121e9cf22218744e272"
+    },
+    {
+      "record": "record-059",
+      "source": 2,
+      "heading": "ilovecreatives × Squarespace · 2027 Website Design Trends",
+      "group": "Squarespace Circle · ilovecreatives",
+      "output_anchor": "record-059",
+      "text_sha256": "8a6d3533ef1039cbe1a3b0dceedb9b636965980eb574f2f484fe0f1d1cc12078"
+    },
+    {
+      "record": "record-218",
+      "source": 7,
+      "heading": "Squarespace Circle · 2027 디자인 트렌드",
+      "group": "Squarespace Circle · ilovecreatives",
+      "output_anchor": "record-218",
+      "text_sha256": "cb428ded219145fa66c3924108d9d9c40456324ad942b5a76701d11ee3867f3a"
+    },
+    {
+      "record": "record-201",
+      "source": 6,
+      "heading": "Squarespace Circle · The Top Design Trends in 2027",
+      "group": "Squarespace Circle · ilovecreatives",
+      "output_anchor": "record-201",
+      "text_sha256": "4dd07789f442825e76c6019a5689ed6d54028fa06a5f3c5436b6177adfb22876"
+    },
+    {
+      "record": "record-041",
+      "source": 1,
+      "heading": "Squarespace Circle · 웹디자인 전망",
+      "group": "Squarespace Circle · ilovecreatives",
+      "output_anchor": "record-041",
+      "text_sha256": "cb2856125654b9793555259de1832716c2214555a48a2b995e4abc6c850723bc"
+    },
+    {
+      "record": "record-072",
+      "source": 3,
+      "heading": "2027년 웹 레이아웃과 인터랙션",
+      "group": "Squarespace Circle · ilovecreatives",
+      "output_anchor": "record-072",
+      "text_sha256": "9138c1fb5c70b8e3e89a9cea7a80c54d8cd9075a87c4a59830b1255e24ff29b3"
+    },
+    {
+      "record": "record-202",
+      "source": 6,
+      "heading": "HTML Inspiration · Web Design Trends for 2027: What Is Here to Stay",
+      "group": "HTML Inspiration",
+      "output_anchor": "record-202",
+      "text_sha256": "c131539fe31db317ed4d5f71a1950d3d82dfba2df579370c05db2b1f79e4cbab"
+    },
+    {
+      "record": "record-219",
+      "source": 7,
+      "heading": "HTML Inspiration · Web Design Trends for 2027",
+      "group": "HTML Inspiration",
+      "output_anchor": "record-219",
+      "text_sha256": "75b76343e50636aaa432c3569aa28e10cba35bc4741de46e2bc9beb13ed4127e"
+    },
+    {
+      "record": "record-203",
+      "source": 6,
+      "heading": "Code Barcelona · Web Design Trends 2027",
+      "group": "Code Barcelona",
+      "output_anchor": "record-203",
+      "text_sha256": "c603b4328df65c5e63de7e648076e358d2a1332f43616d4b7693b27e34142bf0"
+    },
+    {
+      "record": "record-042",
+      "source": 1,
+      "heading": "Lyssna · UI/UX 실무자 설문",
+      "group": "Lyssna",
+      "output_anchor": "record-042",
+      "text_sha256": "82333423f316cae2fdd46f5d07d7dbf421832aaafe8a1aa63135ebc56b2146bd"
+    },
+    {
+      "record": "record-142",
+      "source": 5,
+      "heading": "🧭 Nielsen Norman Group (NN/g) — State of UX · 🅰",
+      "group": "Nielsen Norman Group",
+      "output_anchor": "record-142",
+      "text_sha256": "76fdfed99bf014bdb2d9ff2cf1a5e9f8075d634c5e6cc301a469d40962c85745"
+    },
+    {
+      "record": "record-143",
+      "source": 5,
+      "heading": "🧭 Figma — State of the Designer · AI Report · 🅰",
+      "group": "Figma",
+      "output_anchor": "record-143",
+      "text_sha256": "7582051987c2e7b68e62e435918da66887d943424a27776bf6212273540ab743"
+    },
+    {
+      "record": "record-144",
+      "source": 5,
+      "heading": "🌐 Webflow — State of the Website · 🅰",
+      "group": "Webflow",
+      "output_anchor": "record-144",
+      "text_sha256": "6b84f89ff91af145231182027bfcdb1ed8ae32d5a46b0447536fb4c182426ad7"
+    },
+    {
+      "record": "record-063",
+      "source": 2,
+      "heading": "Webflow · The 2026 State of the Website",
+      "group": "Webflow",
+      "output_anchor": "record-063",
+      "text_sha256": "0e106346bdfd52d622ff0db9f675c4055c63b69f16d5743d87fcbcde3d8f0a27"
+    },
+    {
+      "record": "record-053",
+      "source": 1,
+      "heading": "Webflow · 웹 운영 설문",
+      "group": "Webflow",
+      "output_anchor": "record-053",
+      "text_sha256": "a0d6665139bdb6003ead0231042287075e6e805994c56166fd622633cf6b8ad0"
+    },
+    {
+      "record": "record-094",
+      "source": 4,
+      "heading": "Baymard Institute · *Ecommerce Quantitative UX 2026* · *Checkout UX 2026*",
+      "group": "Baymard Institute",
+      "output_anchor": "record-094",
+      "text_sha256": "811c608ec9e9a830920d91542ac85e930511862d2b01eda1c503c95c2116a1e9"
+    },
+    {
+      "record": "record-061",
+      "source": 2,
+      "heading": "Baymard Institute · Homepage & Category Navigation UX Research",
+      "group": "Baymard Institute",
+      "output_anchor": "record-061",
+      "text_sha256": "0c8ea9eafe4856e10a0a85610d8f0cf4b609f886676cf3e13d7ae4909b86f9ae"
+    },
+    {
+      "record": "record-049",
+      "source": 1,
+      "heading": "Baymard Institute · 뷰티 커머스 UX 벤치마크",
+      "group": "Baymard Institute",
+      "output_anchor": "record-049",
+      "text_sha256": "0e80ad13ffcc9f8731192f7ff599e864fc91206a92a08f2d1ee0c3d250c33ce4"
+    },
+    {
+      "record": "record-079",
+      "source": 3,
+      "heading": "쇼핑몰 홈과 카테고리 탐색",
+      "group": "Baymard Institute",
+      "output_anchor": "record-079",
+      "text_sha256": "66f63fdde7c5485729af173bd598c3d929576063277487af1f2b1b1ff5944803"
+    },
+    {
+      "record": "record-213",
+      "source": 6,
+      "heading": "상품 상세와 결제에서 디자인이 구매 과정에 어떤 영향을 주는가",
+      "group": "Baymard Institute",
+      "output_anchor": "record-213",
+      "text_sha256": "8fff5480cf0f7d52cb575d687d4eb6c46fb35aca8a404d4f4f830ad69dfb14a4"
+    },
+    {
+      "record": "record-050",
+      "source": 1,
+      "heading": "ACM Digital Library · CHI 논문집",
+      "group": "ACM Digital Library · CHI",
+      "output_anchor": "record-050",
+      "text_sha256": "15e0d46aec7d042fae11e33ddc47312b90276019f09eeaf620f3e03f84ebd163"
+    },
+    {
+      "record": "record-012",
+      "source": 0,
+      "heading": "2.2 Canva — 시각디자인의 큰 방향과 이용 데이터",
+      "group": "Canva",
+      "output_anchor": "record-012",
+      "text_sha256": "f612065b894636e74c129029ca730b98f3a9e19e7affb346d4754f6c6a6c77ba"
+    },
+    {
+      "record": "record-004",
+      "source": 0,
+      "heading": "1.2 Canva Newsroom / Design Trends",
+      "group": "Canva",
+      "output_anchor": "record-004",
+      "text_sha256": "d12956ea7c969fa1edc5b19c683723f457745599e41b8521b0093014c7c241b6"
+    },
+    {
+      "record": "record-134",
+      "source": 5,
+      "heading": "✍️ Canva — Design Trends 2027 · 🅱",
+      "group": "Canva",
+      "output_anchor": "record-134",
+      "text_sha256": "8686c50b134ab0b4b1478d7dc38943aef75bffb7caf40f820a31857ee42c4c63"
+    },
+    {
+      "record": "record-064",
+      "source": 2,
+      "heading": "Canva · 2027 Design Trends",
+      "group": "Canva",
+      "output_anchor": "record-064",
+      "text_sha256": "10e5eda34e3d92489f2d74bda821b7ba5b22a7ea1f1cec2d18e364052f5937e6"
+    },
+    {
+      "record": "record-204",
+      "source": 6,
+      "heading": "Canva Newsroom · Canva’s 2027 Design Trends",
+      "group": "Canva",
+      "output_anchor": "record-204",
+      "text_sha256": "0e2cbd5148cc56ba8603892a8770d6e10c785e46deb4ae1abae7a0cc1f9e4a50"
+    },
+    {
+      "record": "record-087",
+      "source": 4,
+      "heading": "Canva Newsroom · *2027 Design Trends*",
+      "group": "Canva",
+      "output_anchor": "record-087",
+      "text_sha256": "0b76c3fd768142d13958814657c587483509661a215bb2393c9cef1e3b5b271f"
+    },
+    {
+      "record": "record-223",
+      "source": 7,
+      "heading": "Canva · 2027 Design Trends",
+      "group": "Canva",
+      "output_anchor": "record-223",
+      "text_sha256": "9a7ed8da74bef10be3b63fccd511628193bdcfcc70dc12916d5fe9cad495b7dc"
+    },
+    {
+      "record": "record-043",
+      "source": 1,
+      "heading": "Canva · 시각디자인 전망",
+      "group": "Canva",
+      "output_anchor": "record-043",
+      "text_sha256": "c081c7b24e2b339195415cdedb0b988aaa9c30287ec20cb4a6da03d8449a3ba6"
+    },
+    {
+      "record": "record-073",
+      "source": 3,
+      "heading": "2027년 시각디자인의 큰 흐름",
+      "group": "Canva",
+      "output_anchor": "record-073",
+      "text_sha256": "e8e61201d7ff3322971651a24c8a1197a6363f0abf5666cb65722c82d0469ec9"
+    },
+    {
+      "record": "record-013",
+      "source": 0,
+      "heading": "2.3 Envato Learn — 그래픽디자인 기사와 보고서를 함께 읽을 때",
+      "group": "Envato · 그래픽·서체 자료",
+      "output_anchor": "record-013",
+      "text_sha256": "f6e5dc3aaf64650a450f8134857db7cf24c46b77cebbf389005c54258b15c8f1"
+    },
+    {
+      "record": "record-005",
+      "source": 0,
+      "heading": "1.3 Envato Learn",
+      "group": "Envato · 그래픽·서체 자료",
+      "output_anchor": "record-005",
+      "text_sha256": "d716ebed0a17a8e7448ea6bae6809eb0cf8421eb6adb251cda453d8ffed23ff9"
+    },
+    {
+      "record": "record-205",
+      "source": 6,
+      "heading": "Envato · 2027 Graphic Design Trends",
+      "group": "Envato · 그래픽·서체 자료",
+      "output_anchor": "record-205",
+      "text_sha256": "f74aa359ca354a419261d51d6820d2df533a4b7aca0a4536a18a58a9ef7eee51"
+    },
+    {
+      "record": "record-224",
+      "source": 7,
+      "heading": "Envato · 2027 Graphic Design Trends",
+      "group": "Envato · 그래픽·서체 자료",
+      "output_anchor": "record-224",
+      "text_sha256": "ef2f18704898d4ff65e8563d8ecc26f427890b7b0738cb29b56884d058fcb144"
+    },
+    {
+      "record": "record-065",
+      "source": 2,
+      "heading": "Envato · Graphic Design Trends 2027",
+      "group": "Envato · 그래픽·서체 자료",
+      "output_anchor": "record-065",
+      "text_sha256": "6e311f6fdd6d6d02c574a9d4bb5d4cb88e59b8b68638e0a479a696520d9eefb4"
+    },
+    {
+      "record": "record-074",
+      "source": 3,
+      "heading": "브랜딩·그래픽·타이포그래피",
+      "group": "Envato · 그래픽·서체 자료",
+      "output_anchor": "record-074",
+      "text_sha256": "9123556787c46d934070e4d8d7431d91d3675196959d748327d15933c048f7e3"
+    },
+    {
+      "record": "record-044",
+      "source": 1,
+      "heading": "Envato · 그래픽디자인 전망 PDF",
+      "group": "Envato · 그래픽·서체 자료",
+      "output_anchor": "record-044",
+      "text_sha256": "6344cc6b19b9a6b791469a9bad580f178b9547d60d9817bc7e3563efd3c81a01"
+    },
+    {
+      "record": "record-225",
+      "source": 7,
+      "heading": "Envato · 2027 Font Trends",
+      "group": "Envato · 그래픽·서체 자료",
+      "output_anchor": "record-225",
+      "text_sha256": "e707e31023d381f5eaf32bf773f11724ee7e9aaa5b81a141e035c32592d07c40"
+    },
+    {
+      "record": "record-015",
+      "source": 0,
+      "heading": "2.5 SVGator — 모션과 웹 표현을 연결해서 읽을 때",
+      "group": "SVGator",
+      "output_anchor": "record-015",
+      "text_sha256": "eb3189b4ea035d8977f0c14ac2a1aeceafabbbe94b91b3dd2f00fb56e4173230"
+    },
+    {
+      "record": "record-007",
+      "source": 0,
+      "heading": "1.5 SVGator Blog",
+      "group": "SVGator",
+      "output_anchor": "record-007",
+      "text_sha256": "1f385e6628b927879f65247cccd0bed7be1063a22c3cb9dea8b5c2eee33bdc52"
+    },
+    {
+      "record": "record-020",
+      "source": 0,
+      "heading": "Adobe",
+      "group": "Adobe",
+      "output_anchor": "record-020",
+      "text_sha256": "c05d50d18b1b568931221abedaece7fc4f221c1aab4dd39388194de0ebb834a1"
+    },
+    {
+      "record": "record-135",
+      "source": 5,
+      "heading": "🖼️ Adobe — Creative Trends Forecast · 🅱",
+      "group": "Adobe",
+      "output_anchor": "record-135",
+      "text_sha256": "12186ecdc3bd617d2caeb7e2f70b30a1718ba454556d4f15527aff0e4cd4480f"
+    },
+    {
+      "record": "record-095",
+      "source": 4,
+      "heading": "Adobe",
+      "group": "Adobe",
+      "output_anchor": "record-095",
+      "text_sha256": "2e254fa7a8002eb15aa5b8bc8c1881e4eb34d159359a3eb8101df76a08ca3cb9"
+    },
+    {
+      "record": "record-136",
+      "source": 5,
+      "heading": "🖼️ Getty Images — VisualGPS · 🅰",
+      "group": "Getty Images",
+      "output_anchor": "record-136",
+      "text_sha256": "29e3cb34ff3447577a2f65cb4e7b622f05b5e56aa52e87e68288fc030f20ab7f"
+    },
+    {
+      "record": "record-137",
+      "source": 5,
+      "heading": "🏅 iF Design — Design Trend Report · 🅰",
+      "group": "iF Design",
+      "output_anchor": "record-137",
+      "text_sha256": "f8dedc97fb169dfa5f7790a469b8fef651560fdc8f3239721b828a828eae51fb"
+    },
+    {
+      "record": "record-138",
+      "source": 5,
+      "heading": "🖼️ Shutterstock · 🅱",
+      "group": "Shutterstock",
+      "output_anchor": "record-138",
+      "text_sha256": "28efb894cfa000233d2ee8bdebaf0ab875fafeced51cde6f8e49a19418c09239"
+    },
+    {
+      "record": "record-139",
+      "source": 5,
+      "heading": "🖼️ Shutterstock · 🅱",
+      "group": "Shutterstock",
+      "output_anchor": "record-139",
+      "text_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "record": "record-014",
+      "source": 0,
+      "heading": "2.4 Blaze Type — 서체와 타이포그래피의 전문 전망",
+      "group": "Blaze Type",
+      "output_anchor": "record-014",
+      "text_sha256": "dce36c73a0a8dc7a0a81be5763996430a0bcd63e8503f9d151c9745944d1484d"
+    },
+    {
+      "record": "record-006",
+      "source": 0,
+      "heading": "1.4 Blaze Type",
+      "group": "Blaze Type",
+      "output_anchor": "record-006",
+      "text_sha256": "55b62fda9c7fabcb22f51d2808d372ca3fd6e77edb0b74f2e1ed819ef4a66efa"
+    },
+    {
+      "record": "record-021",
+      "source": 0,
+      "heading": "Monotype",
+      "group": "Monotype",
+      "output_anchor": "record-021",
+      "text_sha256": "6db561d27a00338f1fd645edf13fe04b2fc55fda940594ecf116a5e4ea8273a5"
+    },
+    {
+      "record": "record-140",
+      "source": 5,
+      "heading": "🔤 Monotype — Type Trends · 🅰",
+      "group": "Monotype",
+      "output_anchor": "record-140",
+      "text_sha256": "65648982a5abdb7ad8a824801cf6b3d544a7e15edf9d86b4b6f3be0a85557570"
+    },
+    {
+      "record": "record-054",
+      "source": 1,
+      "heading": "Monotype · 서체 전문 보고서",
+      "group": "Monotype",
+      "output_anchor": "record-054",
+      "text_sha256": "52f611a4488ca7eb1e7161d73af0976d14314e4eaf21ec5d6e31bc053189423f"
+    },
+    {
+      "record": "record-141",
+      "source": 5,
+      "heading": "🔤 Monotype — Type Trends · 🅰",
+      "group": "Monotype",
+      "output_anchor": "record-141",
+      "text_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "record": "record-017",
+      "source": 0,
+      "heading": "2.7 WGSN × Coloro — 색채 전망의 원발표",
+      "group": "WGSN × Coloro",
+      "output_anchor": "record-017",
+      "text_sha256": "ed293e20cfe8a24a025237a5c4cb051bd15dcb826fe8955febac38c8522aa5c2"
+    },
+    {
+      "record": "record-009",
+      "source": 0,
+      "heading": "1.7 WGSN × Coloro",
+      "group": "WGSN × Coloro",
+      "output_anchor": "record-009",
+      "text_sha256": "e704e0b95f88fd456bb15f2d59a65740b18f8d7690bc92ea5cac9c3b041d7d2f"
+    },
+    {
+      "record": "record-131",
+      "source": 5,
+      "heading": "🎨 WGSN × Coloro — Colour of the Year 2027 · 🅰",
+      "group": "WGSN × Coloro",
+      "output_anchor": "record-131",
+      "text_sha256": "4025938d8b39eb0e70a35047e2169cca88f2eb7867989fb112fec351b253d591"
+    },
+    {
+      "record": "record-075",
+      "source": 3,
+      "heading": "2027년 시즌 컬러와 선정 배경",
+      "group": "WGSN × Coloro",
+      "output_anchor": "record-075",
+      "text_sha256": "6491c49f11d135c34960ef3d87eef61c46a7e93a7e2c3a8964bcd57b69861c36"
+    },
+    {
+      "record": "record-206",
+      "source": 6,
+      "heading": "WGSN × Coloro · 2027 Colour of the Year 및 S/S 27 Key Colours",
+      "group": "WGSN × Coloro",
+      "output_anchor": "record-206",
+      "text_sha256": "1894c6a31e4feaf0865d8033ddf9e86ea19023deff9b02e7192aa636e35f601e"
+    },
+    {
+      "record": "record-066",
+      "source": 2,
+      "heading": "WGSN × Coloro · 2027 Colour of the Year and S/S 27 Key Colours",
+      "group": "WGSN × Coloro",
+      "output_anchor": "record-066",
+      "text_sha256": "e224bb1dbcd23777d024d08ebd7ada35d56f1458c9d5d7309b2416b7f6e276b0"
+    },
+    {
+      "record": "record-045",
+      "source": 1,
+      "heading": "WGSN × Coloro · 색채 전망",
+      "group": "WGSN × Coloro",
+      "output_anchor": "record-045",
+      "text_sha256": "aeab686a1641ee928b3e08143932ed3550d443400b436578771ab31d4d3aa37f"
+    },
+    {
+      "record": "record-089",
+      "source": 4,
+      "heading": "WGSN × Coloro · *S/S 27 Key Colours*",
+      "group": "WGSN × Coloro",
+      "output_anchor": "record-089",
+      "text_sha256": "073a0bff24e5c0a8f21a641ab2488acee101935946b22b2642104cfbd0f838f0"
+    },
+    {
+      "record": "record-227",
+      "source": 7,
+      "heading": "WGSN × Coloro · Luminous Blue 및 S/S 27",
+      "group": "WGSN × Coloro",
+      "output_anchor": "record-227",
+      "text_sha256": "e0716eeeb9bb6a0c34fc1c6e4e873fb810a4be5aa582ab4e26af326761e48bb3"
+    },
+    {
+      "record": "record-207",
+      "source": 6,
+      "heading": "Pantone Color Institute × Monotype · Aqua Splash와 BioPlasm",
+      "group": "Pantone · Monotype 협업",
+      "output_anchor": "record-207",
+      "text_sha256": "a1859199d12b6b9ded2bc1ab69e810535395fde1f82b69819145d5a3c3ddc6cc"
+    },
+    {
+      "record": "record-090",
+      "source": 4,
+      "heading": "Pantone Color Institute · *Color of the Year 2027*",
+      "group": "Pantone · Monotype 협업",
+      "output_anchor": "record-090",
+      "text_sha256": "f7d2600105b600994a86de8dafcdf97535eb75eaf6b2c9e737ed9689c65783b9"
+    },
+    {
+      "record": "record-130",
+      "source": 5,
+      "heading": "🎨 Pantone — Color of the Year 2027 · 🅰",
+      "group": "Pantone · Monotype 협업",
+      "output_anchor": "record-130",
+      "text_sha256": "98e8141c62ac32f926f1d0bedb8969875ce419342bfc59f86c6c0dc1d01efe9d"
+    },
+    {
+      "record": "record-067",
+      "source": 2,
+      "heading": "Pantone Color Institute · Color of the Year 2027",
+      "group": "Pantone · Monotype 협업",
+      "output_anchor": "record-067",
+      "text_sha256": "a091132907c9361c287ee3485af3f91dfb4b4acc09e91a113d6e5e75ee3bac61"
+    },
+    {
+      "record": "record-226",
+      "source": 7,
+      "heading": "Pantone Color Institute · Aqua Splash",
+      "group": "Pantone · Monotype 협업",
+      "output_anchor": "record-226",
+      "text_sha256": "cc5c6d34742f6d3cfaff6a6d1d576caa96bc2c5a9804191c77ec8978e4fa5bb3"
+    },
+    {
+      "record": "record-046",
+      "source": 1,
+      "heading": "Pantone Color Institute · 색채 발표",
+      "group": "Pantone · Monotype 협업",
+      "output_anchor": "record-046",
+      "text_sha256": "a396ccb4478410faa08ab4ecf6785aa86aac493ca4528f0940c7de715bca07ef"
+    },
+    {
+      "record": "record-132",
+      "source": 5,
+      "heading": "🎨 Dulux 외 페인트 · 인테리어 브랜드 · 🅱",
+      "group": "Dulux · 인테리어 색채",
+      "output_anchor": "record-132",
+      "text_sha256": "ae69c43b0e53d80a2740cca4a41f882523a3cd76eb0e503fc4a62f94ab0dd994"
+    },
+    {
+      "record": "record-133",
+      "source": 5,
+      "heading": "🎨 Dulux 외 페인트 · 인테리어 브랜드 · 🅱",
+      "group": "Dulux · 인테리어 색채",
+      "output_anchor": "record-133",
+      "text_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "record": "record-016",
+      "source": 0,
+      "heading": "2.6 한국디자인진흥원 CMF HOW'S — 국문 전문 보고서",
+      "group": "한국디자인진흥원 · CMF HOW’S",
+      "output_anchor": "record-016",
+      "text_sha256": "a7de623fdd856b0aa12082336b0611a9eda0e29235543644f0bcc2e608aa064e"
+    },
+    {
+      "record": "record-008",
+      "source": 0,
+      "heading": "1.6 한국디자인진흥원 CMF HOW'S",
+      "group": "한국디자인진흥원 · CMF HOW’S",
+      "output_anchor": "record-008",
+      "text_sha256": "b41ac657af068f633e0d1076726af5becd814e3a5d0e77e3a35f55f6ceeca649"
+    },
+    {
+      "record": "record-154",
+      "source": 5,
+      "heading": "🏛️ 한국디자인진흥원(KIDP) · 디자인DB · 🅰",
+      "group": "한국디자인진흥원 · CMF HOW’S",
+      "output_anchor": "record-154",
+      "text_sha256": "055831cb6907d3b72f138a2a61df2382170b29e5cfc573295a9a800bb9d3b108"
+    },
+    {
+      "record": "record-068",
+      "source": 2,
+      "heading": "한국디자인진흥원 · CMF HOW’S",
+      "group": "한국디자인진흥원 · CMF HOW’S",
+      "output_anchor": "record-068",
+      "text_sha256": "5239c978f93f4dd035b5530726386aa36d2760fbea3157bfd8d4ea9d6a639174"
+    },
+    {
+      "record": "record-076",
+      "source": 3,
+      "heading": "국문 보고서와 색상·소재·마감",
+      "group": "한국디자인진흥원 · CMF HOW’S",
+      "output_anchor": "record-076",
+      "text_sha256": "9f70fc2c92b640309428a9ca0cd8d19492778e36318b234dd6a880ac50fd9a3f"
+    },
+    {
+      "record": "record-208",
+      "source": 6,
+      "heading": "한국디자인진흥원 디자인DB · CMF HOW’S · CMF 디자인 트렌드 보고서 2026–2027",
+      "group": "한국디자인진흥원 · CMF HOW’S",
+      "output_anchor": "record-208",
+      "text_sha256": "947f6154ea848af3831920600feb1d52cf50d574e2d7973cdc12e62e3e290beb"
+    },
+    {
+      "record": "record-088",
+      "source": 4,
+      "heading": "한국디자인진흥원(KIDP) · CMF HOW’S · *2026–2027 CMF 디자인 트렌드 보고서*",
+      "group": "한국디자인진흥원 · CMF HOW’S",
+      "output_anchor": "record-088",
+      "text_sha256": "532f8feffd03bf69687e605f8023fd7cdf31e7155cd940fff1b8388c2ee11d46"
+    },
+    {
+      "record": "record-047",
+      "source": 1,
+      "heading": "한국디자인진흥원 CMF HOW’S · 제품·패키지 전망",
+      "group": "한국디자인진흥원 · CMF HOW’S",
+      "output_anchor": "record-047",
+      "text_sha256": "2d2f0d99c53eefcb748ab192ce6ce3fe932b4f5209d39330e3c3032d92bbb2e6"
+    },
+    {
+      "record": "record-228",
+      "source": 7,
+      "heading": "한국디자인진흥원 · 2026–2027 CMF 디자인 트렌드 보고서",
+      "group": "한국디자인진흥원 · CMF HOW’S",
+      "output_anchor": "record-228",
+      "text_sha256": "9106a661df2b2b97c80350cf54259a12fb21d9e6ffcf6a369754a24342e81d74"
+    },
+    {
+      "record": "record-229",
+      "source": 7,
+      "heading": "한국디자인진흥원 · 디자인DB 디자인 연구",
+      "group": "한국디자인진흥원 · 디자인DB·산업통계",
+      "output_anchor": "record-229",
+      "text_sha256": "e5647f1e99fd7d8e77fa554c6ff01e37e44adf1c157f57f8d77b281bf51fa7c5"
+    },
+    {
+      "record": "record-055",
+      "source": 1,
+      "heading": "e-나라지표·한국디자인진흥원 · 국내 산업통계",
+      "group": "한국디자인진흥원 · 디자인DB·산업통계",
+      "output_anchor": "record-055",
+      "text_sha256": "d7175a692734d7bf5c9d3ce0f736e9829b056de003bbce1359a53ed67f414e4d"
+    },
+    {
+      "record": "record-209",
+      "source": 6,
+      "heading": "Asia Design Prize · 2026–2027 Asia Design Trend Report",
+      "group": "Asia Design Prize",
+      "output_anchor": "record-209",
+      "text_sha256": "543607aceb327d38412b27efc398e40819eec47a0d623764cf089e3bdb73b746"
+    },
+    {
+      "record": "record-230",
+      "source": 7,
+      "heading": "Asia Design Prize · 2026–2027 Asia Design Trend Report",
+      "group": "Asia Design Prize",
+      "output_anchor": "record-230",
+      "text_sha256": "8bea04f991fbb90ceebf9f588811b5acb88b3ce03ccc2d31843a99cb4dd71ac1"
+    },
+    {
+      "record": "record-069",
+      "source": 2,
+      "heading": "한국디자인학회 · Archives of Design Research",
+      "group": "한국디자인학회 · Archives of Design Research",
+      "output_anchor": "record-069",
+      "text_sha256": "f3faf02b106bdf2f114ff86400837444b13fe304233b37c1f32ae9c6e724bba5"
+    },
+    {
+      "record": "record-155",
+      "source": 5,
+      "heading": "📰 월간 디자인 (design.co.kr) · 🅱",
+      "group": "월간 디자인",
+      "output_anchor": "record-155",
+      "text_sha256": "c86f4830ca3a4176af96d2134b352358c9f7b3afc30fee6ca0e8a427a6da5796"
+    },
+    {
+      "record": "record-159",
+      "source": 5,
+      "heading": "📰 기타 국내 매체 · 🅱~🅲",
+      "group": "기타 국내 매체",
+      "output_anchor": "record-159",
+      "text_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "record": "record-148",
+      "source": 5,
+      "heading": "📊 HTTP Archive — Web Almanac · 🅰",
+      "group": "HTTP Archive",
+      "output_anchor": "record-148",
+      "text_sha256": "ad17c7c1b6ac7ce527c18bcb8d3c43ea56279d3f3eefd146bc3e1456c9ff64fa"
+    },
+    {
+      "record": "record-048",
+      "source": 1,
+      "heading": "HTTP Archive · 웹 실측 연감",
+      "group": "HTTP Archive",
+      "output_anchor": "record-048",
+      "text_sha256": "361c577a517004efcd59a3fa05beda8e1a414c3aa4a04306c727efb6f8d0e67a"
+    },
+    {
+      "record": "record-077",
+      "source": 3,
+      "heading": "실제 웹폰트 사용과 웹 성능",
+      "group": "HTTP Archive",
+      "output_anchor": "record-077",
+      "text_sha256": "0a7155456cf7b83e74dbbc3d0c5779a6b9ee5be52e871479d8b250f7b90e95e9"
+    },
+    {
+      "record": "record-220",
+      "source": 7,
+      "heading": "HTTP Archive · Web Almanac 2025",
+      "group": "HTTP Archive",
+      "output_anchor": "record-220",
+      "text_sha256": "1248a2dde0ea904ba8eda2f4517b3be31c011ef957493a5237d4368e39814073"
+    },
+    {
+      "record": "record-060",
+      "source": 2,
+      "heading": "HTTP Archive · The 2025 Web Almanac",
+      "group": "HTTP Archive",
+      "output_anchor": "record-060",
+      "text_sha256": "0abb5419de043abf02c58f0818933611caf57282db303cf58f308d1d0bc406a5"
+    },
+    {
+      "record": "record-091",
+      "source": 4,
+      "heading": "HTTP Archive · *2025 Web Almanac — Fonts*",
+      "group": "HTTP Archive",
+      "output_anchor": "record-091",
+      "text_sha256": "bb7c4c86ebbc1768c607b181cc9c50288358de3a601c85157c0c02092c009930"
+    },
+    {
+      "record": "record-062",
+      "source": 2,
+      "heading": "WebAIM · The WebAIM Million 2026",
+      "group": "WebAIM",
+      "output_anchor": "record-062",
+      "text_sha256": "1ef6878610321158442fffc26d4481be19687414825b548d9ff7ff4cd8bff7be"
+    },
+    {
+      "record": "record-221",
+      "source": 7,
+      "heading": "WebAIM · The WebAIM Million 2026",
+      "group": "WebAIM",
+      "output_anchor": "record-221",
+      "text_sha256": "20c15c60e771fb3595cadffc72531524f7197c9b1c8910b379f2ff7c90b6ce25"
+    },
+    {
+      "record": "record-211",
+      "source": 6,
+      "heading": "강조색과 큰 제목을 써도 본문·버튼을 읽을 수 있는가",
+      "group": "WebAIM",
+      "output_anchor": "record-211",
+      "text_sha256": "438bbbc2b7872b7cb69c11823e9dff04e77324dfbcd9b25c374f018c10a52f7d"
+    },
+    {
+      "record": "record-093",
+      "source": 4,
+      "heading": "WebAIM · *The WebAIM Million 2026*",
+      "group": "WebAIM",
+      "output_anchor": "record-093",
+      "text_sha256": "7e8c0ded0a71fd0b303b0da7b7483b89ac9875ee6ca240a1ba6b90f5ef8b8dc9"
+    },
+    {
+      "record": "record-078",
+      "source": 3,
+      "heading": "색 대비·대체 텍스트 등 접근성",
+      "group": "WebAIM",
+      "output_anchor": "record-078",
+      "text_sha256": "0958b89d4acd4065e580905f80830ae7b94e14f292b42edebaab153277496361"
+    },
+    {
+      "record": "record-149",
+      "source": 5,
+      "heading": "📊 State of CSS · web.dev · W3C · 🅰",
+      "group": "State of CSS · web.dev · W3C",
+      "output_anchor": "record-149",
+      "text_sha256": "ac602f1e086a1c6adb5dffbe7bd0671d243f57840b2d7f4671e27d11367ec9d8"
+    },
+    {
+      "record": "record-212",
+      "source": 6,
+      "heading": "새로운 레이아웃·전환 기능을 실무에서 검토할 수 있는가",
+      "group": "State of CSS · web.dev · W3C",
+      "output_anchor": "record-212",
+      "text_sha256": "365428b15e3723eca1621ed762277582ad5cc62899ef1067edebd4356b683147"
+    },
+    {
+      "record": "record-222",
+      "source": 7,
+      "heading": "W3C WCAG 2.2 · web.dev Baseline",
+      "group": "State of CSS · web.dev · W3C",
+      "output_anchor": "record-222",
+      "text_sha256": "2ea16a088f37dc876749aee9711c0bfadd9a73314be0c0e5de0ee48f47ce79a7"
+    },
+    {
+      "record": "record-092",
+      "source": 4,
+      "heading": "State of CSS · *2026 설문 결과*",
+      "group": "State of CSS · web.dev · W3C",
+      "output_anchor": "record-092",
+      "text_sha256": "e2a4456c3d236e1c302dddcc8e80fda351e6ac66843b30b7d959c41ad66c4553"
+    },
+    {
+      "record": "record-052",
+      "source": 1,
+      "heading": "web.dev · 브라우저 지원 기록",
+      "group": "State of CSS · web.dev · W3C",
+      "output_anchor": "record-052",
+      "text_sha256": "16eaa3d1e3866197f41e28d5414f77c6c2684eeb513d77a264432735260d0f7e"
+    },
+    {
+      "record": "record-051",
+      "source": 1,
+      "heading": "W3C · 접근성 표준",
+      "group": "State of CSS · web.dev · W3C",
+      "output_anchor": "record-051",
+      "text_sha256": "0753c3cdb94457f720f38899842412d02c89b744c5ebd31f07536aa56fe0a0d4"
+    },
+    {
+      "record": "record-150",
+      "source": 5,
+      "heading": "📊 State of CSS · web.dev · W3C · 🅰",
+      "group": "State of CSS · web.dev · W3C",
+      "output_anchor": "record-150",
+      "text_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "record": "record-146",
+      "source": 5,
+      "heading": "📱 Apple HIG · Google Material Design · 🅰",
+      "group": "Apple HIG · Google Material Design",
+      "output_anchor": "record-146",
+      "text_sha256": "f4577b871731fa90e09137a8dbb5b9bd937849865cc277b83eea41f6ef9b3d04"
+    },
+    {
+      "record": "record-147",
+      "source": 5,
+      "heading": "📱 Apple HIG · Google Material Design · 🅰",
+      "group": "Apple HIG · Google Material Design",
+      "output_anchor": "record-147",
+      "text_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "record": "record-018",
+      "source": 0,
+      "heading": "2.8 Accenture Song — 트렌드가 발생하는 사람·경험의 배경",
+      "group": "Accenture Song",
+      "output_anchor": "record-018",
+      "text_sha256": "b9c8e3942e0c803a97f02cb11f20f2afbd39ffd11340cba7ce16ab762bac9f48"
+    },
+    {
+      "record": "record-010",
+      "source": 0,
+      "heading": "1.8 Accenture Song",
+      "group": "Accenture Song",
+      "output_anchor": "record-010",
+      "text_sha256": "3ac3e6c55c5b61243dc15f3104b7d472b00a51c93c325a8c5adbecb3ddd2ecb6"
+    },
+    {
+      "record": "record-151",
+      "source": 5,
+      "heading": "🤖 Gartner — Top Strategic Technology Trends 2027 · 🅰",
+      "group": "Gartner",
+      "output_anchor": "record-151",
+      "text_sha256": "19d729bfbdb578f7b5363687ed6d35ae2146fbf25e0c62edde4ec9dfea9fc3b6"
+    },
+    {
+      "record": "record-152",
+      "source": 5,
+      "heading": "🇰🇷 트렌드 코리아 2027 · 🅰",
+      "group": "트렌드 코리아",
+      "output_anchor": "record-152",
+      "text_sha256": "d4e01e82778d8a26a3839a449436c46fea9cc1c4ce9f220aa9f619710b260aa4"
+    },
+    {
+      "record": "record-153",
+      "source": 5,
+      "heading": "🇰🇷 트렌드 코리아 2027 · 🅰",
+      "group": "트렌드 코리아",
+      "output_anchor": "record-153",
+      "text_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "record": "record-145",
+      "source": 5,
+      "heading": "🏆 Awwwards — Sites of the Year · 🅰",
+      "group": "Awwwards",
+      "output_anchor": "record-145",
+      "text_sha256": "6f872e56db968240db3a4d4a44973304a1e71c67a4a2f0fca8969931e9a3d308"
+    },
+    {
+      "record": "record-161",
+      "source": 5,
+      "heading": "Kittl",
+      "group": "예측 블로그",
+      "output_anchor": "record-161",
+      "text_sha256": "95833fe38652a3916cc1afb409633a0c42e42c39942256d6afbdac9afdbe1b13"
+    },
+    {
+      "record": "record-162",
+      "source": 5,
+      "heading": "Lovart",
+      "group": "예측 블로그",
+      "output_anchor": "record-162",
+      "text_sha256": "10f2389a03ea3ebf33469bd38b374b537057ffef6972860df1d337715007aaeb"
+    },
+    {
+      "record": "record-165",
+      "source": 5,
+      "heading": "Jukebox Print",
+      "group": "예측 블로그",
+      "output_anchor": "record-165",
+      "text_sha256": "13e380ed356e65d81ad9ab5ed2ce5447a7c0c4268e34ee501fb87c1f7161b104"
+    },
+    {
+      "record": "record-166",
+      "source": 5,
+      "heading": "3-8. 참고용 (예측 블로그) · 🅲",
+      "group": "예측 블로그",
+      "output_anchor": "record-166",
+      "text_sha256": "c11494121293d3e93c4404cd5d87ddbddd3304e31b343a7cfd534c59a65d4cef"
+    },
+    {
+      "record": "record-164",
+      "source": 5,
+      "heading": "Pixazo",
+      "group": "예측 블로그",
+      "output_anchor": "record-164",
+      "text_sha256": "85edba4a3c804155992a1796aaecf0e787efab08a949b46d0afcb971e15179f8"
+    },
+    {
+      "record": "record-163",
+      "source": 5,
+      "heading": "WebFX",
+      "group": "예측 블로그",
+      "output_anchor": "record-163",
+      "text_sha256": "be3c9d788950337c1bc92c71da15a3a5646d0e36e4d03b30dcd2e62067a96087"
+    },
+    {
+      "record": "record-160",
+      "source": 5,
+      "heading": "3-8. 참고용 (예측 블로그) · 🅲",
+      "group": "예측 블로그",
+      "output_anchor": "record-160",
+      "text_sha256": "0aaf388057f95d776e29144157cc23d582465b144e64e625c970d0665d7821ee"
+    },
+    {
+      "record": "record-168",
+      "source": 5,
+      "heading": "2",
+      "group": "전문 기록 요약",
+      "output_anchor": "record-168",
+      "text_sha256": "fcf1504a42d5e3e2ab88a0981c53f57001a87edd72cca50f85b1b70d629cc016"
+    },
+    {
+      "record": "record-167",
+      "source": 5,
+      "heading": "1",
+      "group": "전문 기록 요약",
+      "output_anchor": "record-167",
+      "text_sha256": "f9f3fb43093d05af0707d76d6a6784e0ccb1c2735abfdcd58071ea0d83a57b55"
+    },
+    {
+      "record": "record-169",
+      "source": 5,
+      "heading": "3",
+      "group": "전문 기록 요약",
+      "output_anchor": "record-169",
+      "text_sha256": "5a8e12ef08f11f614990c0a46ba861b920296105977154be2420c69520a93e09"
+    },
+    {
+      "record": "record-174",
+      "source": 5,
+      "heading": "8",
+      "group": "전문 기록 요약",
+      "output_anchor": "record-174",
+      "text_sha256": "e790f55f3f4ca25fe57bd49dd29a39ff7912f915f9cbc853c8009cf79be45ad0"
+    },
+    {
+      "record": "record-171",
+      "source": 5,
+      "heading": "5",
+      "group": "전문 기록 요약",
+      "output_anchor": "record-171",
+      "text_sha256": "335723448ab3f7a16e7bf9a88b5003ba1c6845c1a9d55a8e60dedf82829937a5"
+    },
+    {
+      "record": "record-172",
+      "source": 5,
+      "heading": "6",
+      "group": "전문 기록 요약",
+      "output_anchor": "record-172",
+      "text_sha256": "4e1f48cd322cd66cfa949a1f7464365850d7fd02eb9c20de89c4b426e67affe1"
+    },
+    {
+      "record": "record-173",
+      "source": 5,
+      "heading": "7",
+      "group": "전문 기록 요약",
+      "output_anchor": "record-173",
+      "text_sha256": "323808b27d8c73ad69ba530b0529a14bbba116c0a3d35e85e85935628efe286a"
+    },
+    {
+      "record": "record-170",
+      "source": 5,
+      "heading": "4",
+      "group": "전문 기록 요약",
+      "output_anchor": "record-170",
+      "text_sha256": "ec7b016f733a2417cacee22511f2d05e0a75d5e42ec6c34b42de7e07dad50060"
+    },
+    {
+      "record": "record-175",
+      "source": 5,
+      "heading": "① AI 평균화에 대한 반작용 — 사람 손맛 · 개성",
+      "group": "공통 신호와 기존 디자인 분석의 연결",
+      "output_anchor": "record-175",
+      "text_sha256": "c30964730dba0afabed2fb9cdf672db69ed6aaf171b5324c0a6590839b349ccf"
+    },
+    {
+      "record": "record-179",
+      "source": 5,
+      "heading": "⑤ 감각 · 깊이 · 몰입",
+      "group": "공통 신호와 기존 디자인 분석의 연결",
+      "output_anchor": "record-179",
+      "text_sha256": "9e2c52eba64b54bdb980745b903c1b7b87ed3079656021e2fd0137e8c43b9c3a"
+    },
+    {
+      "record": "record-176",
+      "source": 5,
+      "heading": "② 기억 · 노스탤지어 · 아카이브",
+      "group": "공통 신호와 기존 디자인 분석의 연결",
+      "output_anchor": "record-176",
+      "text_sha256": "9203382afcd9fbddef4431992783f42dc899f59317ad7d997d30344738a8069e"
+    },
+    {
+      "record": "record-178",
+      "source": 5,
+      "heading": "④ AI 피로 · 신뢰 · 절제",
+      "group": "공통 신호와 기존 디자인 분석의 연결",
+      "output_anchor": "record-178",
+      "text_sha256": "f95040b229292bf35eac809e2358aba7a18b67d165c12a4e71d23e6615e90b6e"
+    },
+    {
+      "record": "record-177",
+      "source": 5,
+      "heading": "③ 블루 계열 · 회복하는 컬러",
+      "group": "공통 신호와 기존 디자인 분석의 연결",
+      "output_anchor": "record-177",
+      "text_sha256": "8e1b7bad059e103f6ecb1a3acfa5b55eb61314411e90aaac8b28048166b9368c"
+    },
+    {
+      "record": "record-180",
+      "source": 5,
+      "heading": "⑥ 음성 · 에이전트 인터페이스",
+      "group": "공통 신호와 기존 디자인 분석의 연결",
+      "output_anchor": "record-180",
+      "text_sha256": "96c0e880e599b8cf7d0a304fe36e596eb45407b5a90a3ecae7cdc13e0673db34"
+    },
+    {
+      "record": "record-181",
+      "source": 5,
+      "heading": "🔍 기록들이 공통으로 가리키는 2027 방향",
+      "group": "공통 신호와 기존 디자인 분석의 연결",
+      "output_anchor": "record-181",
+      "text_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "record": "record-116",
+      "source": 5,
+      "heading": "1-3. 2027판 발간 현황 한눈에 보기 (2026.12.07 기준)",
+      "group": "발간 현황",
+      "output_anchor": "record-116",
+      "text_sha256": "22ac882ec72d367e35eeef15ca95fe721587a60d94d3f20ba89130fe5048250d"
+    },
+    {
+      "record": "record-110",
+      "source": 5,
+      "heading": "시각디자인",
+      "group": "발간 현황",
+      "output_anchor": "record-110",
+      "text_sha256": "51b3702214bb75b13a3c7e94589a628fa4ced9cc9430c91df38c9902cc74101e"
+    },
+    {
+      "record": "record-112",
+      "source": 5,
+      "heading": "웹 · UX",
+      "group": "발간 현황",
+      "output_anchor": "record-112",
+      "text_sha256": "25ca01e4a437095bfea1e8b99451cc5ca283804b15b31a409dbf1b8842f47491"
+    },
+    {
+      "record": "record-109",
+      "source": 5,
+      "heading": "컬러",
+      "group": "발간 현황",
+      "output_anchor": "record-109",
+      "text_sha256": "48bb1a5bcb09960a60fa9caa0b158af2ace0070c18265c7e0983a00dcc5b990a"
+    },
+    {
+      "record": "record-114",
+      "source": 5,
+      "heading": "기술 · 소비",
+      "group": "발간 현황",
+      "output_anchor": "record-114",
+      "text_sha256": "9cc51fd3e656e882238cfc53f2d3982eb479bc48e3c881d267963d6f8cad6c5b"
+    },
+    {
+      "record": "record-115",
+      "source": 5,
+      "heading": "국내 기관",
+      "group": "발간 현황",
+      "output_anchor": "record-115",
+      "text_sha256": "79102c8e678444c5c7fd1f5398ce43e58c9432ed8832acd084ece40b6f0d95a1"
+    },
+    {
+      "record": "record-113",
+      "source": 5,
+      "heading": "웹 기술",
+      "group": "발간 현황",
+      "output_anchor": "record-113",
+      "text_sha256": "a0156c5b3b61f0579e962a2975cc7b7e5bd6c76e398f4742d56816dac8028c47"
+    },
+    {
+      "record": "record-111",
+      "source": 5,
+      "heading": "타이포",
+      "group": "발간 현황",
+      "output_anchor": "record-111",
+      "text_sha256": "b9ae99d09e18e6a7dadcb04fb3c31a1976a34d84fcb13bb1724897469278d704"
+    },
+    {
+      "record": "record-183",
+      "source": 5,
+      "heading": "2026.12",
+      "group": "발간 예상 캘린더",
+      "output_anchor": "record-183",
+      "text_sha256": "8c1ad800ea68f5c660da61efe1eaaddf6b8840748cee4bcb94188bb9416a2863"
+    },
+    {
+      "record": "record-186",
+      "source": 5,
+      "heading": "2027 상반기",
+      "group": "발간 예상 캘린더",
+      "output_anchor": "record-186",
+      "text_sha256": "bb67e16585b210e6b630ca3803e6e8cb568671a1b20f23176870df44ade95d5d"
+    },
+    {
+      "record": "record-184",
+      "source": 5,
+      "heading": "2027.01",
+      "group": "발간 예상 캘린더",
+      "output_anchor": "record-184",
+      "text_sha256": "4421d9d6621bf1b9061c7c68cd3c699b563787dadbec75274a1a85d6ac7c0142"
+    },
+    {
+      "record": "record-189",
+      "source": 5,
+      "heading": "2027.09 ~ 12",
+      "group": "발간 예상 캘린더",
+      "output_anchor": "record-189",
+      "text_sha256": "12606dd00a0fd1004e8e7b001470b314d0ef3890ebfc524d1c54cd295d07ba95"
+    },
+    {
+      "record": "record-188",
+      "source": 5,
+      "heading": "2027 하반기",
+      "group": "발간 예상 캘린더",
+      "output_anchor": "record-188",
+      "text_sha256": "ecb3a25e863ec5f71746921c8aaf905368a625a08bc76d20e9ad95998002e813"
+    },
+    {
+      "record": "record-187",
+      "source": 5,
+      "heading": "2027.04",
+      "group": "발간 예상 캘린더",
+      "output_anchor": "record-187",
+      "text_sha256": "c1d592408580a222ad3fa127260314296e2806b2ce1e19ad720f981fe8cb0086"
+    },
+    {
+      "record": "record-185",
+      "source": 5,
+      "heading": "2027.02",
+      "group": "발간 예상 캘린더",
+      "output_anchor": "record-185",
+      "text_sha256": "ae60f7611ec0428f64c0dd01b5779a361562fac7aebc9db3c3490ff3d7a97b1e"
+    },
+    {
+      "record": "record-182",
+      "source": 5,
+      "heading": "5. 2027판 발간 예상 캘린더",
+      "group": "발간 예상 캘린더",
+      "output_anchor": "record-182",
+      "text_sha256": "8e2b7086c7c45e33f7f4307d243b696a2d576a77656136cc953f096918536edb"
+    },
+    {
+      "record": "record-190",
+      "source": 5,
+      "heading": "5. 2027판 발간 예상 캘린더",
+      "group": "발간 예상 캘린더",
+      "output_anchor": "record-190",
+      "text_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "record": "record-214",
+      "source": 6,
+      "heading": "5. 발표 확인",
+      "group": "Pinterest",
+      "output_anchor": "record-214",
+      "text_sha256": "d8ed2c1ff9de2eb4e502ad6eeee45230fb15bc9a01e626908761ee288ecd3417"
+    },
+    {
+      "record": "record-096",
+      "source": 4,
+      "heading": "Pinterest",
+      "group": "Pinterest",
+      "output_anchor": "record-096",
+      "text_sha256": "ee2246bfa2d10b3f9f066a94f3c0ff3df9c5ea2378ebb4820cb8492b466e5d5e"
+    },
+    {
+      "record": "record-199",
+      "source": 5,
+      "heading": "7. 주의사항",
+      "group": "원문 주의사항·출처 목록",
+      "output_anchor": "record-199",
+      "text_sha256": "da26406b33304e1617ce105c61135b690cb17a97d9d61e7043a45db9bd2f7412"
+    },
+    {
+      "record": "record-193",
+      "source": 5,
+      "heading": "⚠️ 발간 시점",
+      "group": "원문 주의사항·출처 목록",
+      "output_anchor": "record-193",
+      "text_sha256": "9e4ae35fb53866a5e8bf91e59e6c5191d2bb759515f50dd59dad05e7ded0a029"
+    },
+    {
+      "record": "record-194",
+      "source": 5,
+      "heading": "⚠️ 2차 인용",
+      "group": "원문 주의사항·출처 목록",
+      "output_anchor": "record-194",
+      "text_sha256": "941571aa79b47803f76ed2e2a7655bf55ccf3f7b014ea5603423dfb8f6703d22"
+    },
+    {
+      "record": "record-196",
+      "source": 5,
+      "heading": "⚠️ 유료 · 양식",
+      "group": "원문 주의사항·출처 목록",
+      "output_anchor": "record-196",
+      "text_sha256": "f85df7b72df28fc03c2a337a0d5e8c8a7d0d3d1b138d54dbf51495f51327d01d"
+    },
+    {
+      "record": "record-197",
+      "source": 5,
+      "heading": "⚠️ 날짜 차이",
+      "group": "원문 주의사항·출처 목록",
+      "output_anchor": "record-197",
+      "text_sha256": "527de0b808b010be3effd9460e37e19ff066ec2a23b7f3b9e5573cb6febd4ffa"
+    },
+    {
+      "record": "record-198",
+      "source": 5,
+      "heading": "⚠️ 해석 표시",
+      "group": "원문 주의사항·출처 목록",
+      "output_anchor": "record-198",
+      "text_sha256": "f5966dc394e06c236ae6853b49d1c5124f51d6b11d9a3fb329b690cf80d4f5cb"
+    },
+    {
+      "record": "record-195",
+      "source": 5,
+      "heading": "⚠️ 미검증",
+      "group": "원문 주의사항·출처 목록",
+      "output_anchor": "record-195",
+      "text_sha256": "8ad3499cd0e8743014075d5205160e65f4f5e5175a0080ba812c3fbda588d8ed"
+    },
+    {
+      "record": "record-129",
+      "source": 5,
+      "heading": "2. 상황별 사이트 추천",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-129",
+      "text_sha256": "bff5eb6864a1b7468915d7d91b2f8b6a764bebca851d16dc3fbe2f2fafa9c219"
+    },
+    {
+      "record": "record-119",
+      "source": 5,
+      "heading": "✍️ 그래픽 스타일 키워드가 필요할 때",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-119",
+      "text_sha256": "8a8c320af4653e08cfd2b9e3a7a1a38ff1c46b78d7cf9e8cf07667331011532b"
+    },
+    {
+      "record": "record-117",
+      "source": 5,
+      "heading": "🎨 2027 메인 컬러·포인트 컬러를 정할 때",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-117",
+      "text_sha256": "31b8e269a25cec5fc3e78424a914c1598cd58b6a93071be5d6b4de7821853931"
+    },
+    {
+      "record": "record-120",
+      "source": 5,
+      "heading": "🔤 서체 · 타이포 방향을 정할 때",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-120",
+      "text_sha256": "9a6bd65a2b881b71abd8f3d59765016f96e189f1f0aef9ab333d2109c2d31b4c"
+    },
+    {
+      "record": "record-124",
+      "source": 5,
+      "heading": "📱 앱 · UI 디자인 언어 변화를 볼 때",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-124",
+      "text_sha256": "552e956fcf4374b00dfff4ff734a21ac9bc821c4e268aafc089ab5681cf2fed4"
+    },
+    {
+      "record": "record-121",
+      "source": 5,
+      "heading": "🧭 UX 방향 · 사용성 근거가 필요할 때",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-121",
+      "text_sha256": "191354b21aec8ecd02493248e649529d404365794294766048be6e63722d95cc"
+    },
+    {
+      "record": "record-127",
+      "source": 5,
+      "heading": "🧴 제품 · 패키지 · 소재 (FAC 케이스)",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-127",
+      "text_sha256": "cb3c916321f2aaee42130fd488b53f364eebc2d9de67062da4131c96349f1e83"
+    },
+    {
+      "record": "record-118",
+      "source": 5,
+      "heading": "🖼️ 이미지 · 사진 · 비주얼 톤을 정할 때",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-118",
+      "text_sha256": "3b5c87085d625915ae799461471880be1d96f0fc2b78ce3e21736d8f31f83c5d"
+    },
+    {
+      "record": "record-122",
+      "source": 5,
+      "heading": "🌐 웹 구현 기술 트렌드를 확인할 때",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-122",
+      "text_sha256": "eb87607419f260744cecd232de31727149cf1c9b72abbadf077bcbd416e159d0"
+    },
+    {
+      "record": "record-125",
+      "source": 5,
+      "heading": "🤖 AI · 기술 변화가 디자인에 주는 영향",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-125",
+      "text_sha256": "a61b56ddc575aa73c2fcf664caa66ca6ee3fe22fa5087308e6cb75c30859c39e"
+    },
+    {
+      "record": "record-126",
+      "source": 5,
+      "heading": "🇰🇷 국내 소비자 · 시장 맥락이 필요할 때",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-126",
+      "text_sha256": "8f1b5fcd7818ac6dd6db29b6accf21f3ea5be9fafe5baac54b302db68a0af812"
+    },
+    {
+      "record": "record-128",
+      "source": 5,
+      "heading": "💡 아이디어만 빠르게 모을 때",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-128",
+      "text_sha256": "5301da3e27d7d453897bd8a9118099641771f7cf3be4aae234d9842dbaf96056"
+    },
+    {
+      "record": "record-123",
+      "source": 5,
+      "heading": "🏆 \"잘 만든 웹사이트\"의 기준을 볼 때",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-123",
+      "text_sha256": "47682dd4515c3ff762a75a93c1c71ba1cf7d6cd29f5c7f12d515e296b911d5a5"
+    },
+    {
+      "record": "record-039",
+      "source": 1,
+      "heading": "2027년 색채·패키지·소재를 어떤 근거로 조사할 수 있는가?",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-039",
+      "text_sha256": "5152b62ef2f2687c24bee679131baa67b405dde2c5a880eb4af39265eba6b5c6"
+    },
+    {
+      "record": "record-040",
+      "source": 1,
+      "heading": "뷰티 쇼핑몰 UX나 모션·접근성의 사용 근거를 어디서 찾는가?",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-040",
+      "text_sha256": "26337502813aaf4003c2ed515462eb53dc88720498fd02ca5710a35e3fa2a41e"
+    },
+    {
+      "record": "record-085",
+      "source": 4,
+      "heading": "웹에서 기술 채택과 사용성은 어떻게 확인하는가?",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-085",
+      "text_sha256": "52adca4307c9630a90118d7f2710a5e469dc2a0c74b0687b7bc49ea2fea97c32"
+    },
+    {
+      "record": "record-035",
+      "source": 1,
+      "heading": "2027년 웹의 시각적 방향과 인터랙션을 전문가들은 어떻게 전망하는가?",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-035",
+      "text_sha256": "3065e3454986fe7c180419c7234b16b9090a9f47eb533b4b6688648c99cf595f"
+    },
+    {
+      "record": "record-084",
+      "source": 4,
+      "heading": "2027년 컬러 방향을 어떻게 비교할 수 있는가?",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-084",
+      "text_sha256": "d493c51cef43755852d837b8f9728f020597f95584dac5806b6671c847a6affb"
+    },
+    {
+      "record": "record-083",
+      "source": 4,
+      "heading": "2027년 시각 표현에서 어떤 변화가 예상되는가?",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-083",
+      "text_sha256": "0a91925a245b1c5446c328a8116dda7842116f8ca2c07d5a4694ee89ccff19fa"
+    },
+    {
+      "record": "record-086",
+      "source": 4,
+      "heading": "쇼핑 웹의 사용성은 어떤 조사에서 확인하는가?",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-086",
+      "text_sha256": "1be9e97ef7ac0bb64c6d2fbd2b486cd4870ca39847d04290c5cafd03ecdfdaad"
+    },
+    {
+      "record": "record-037",
+      "source": 1,
+      "heading": "글꼴·접근성·성능의 실제 현황을 뒷받침할 수치는 어디에 있는가?",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-037",
+      "text_sha256": "c3e4260e4af4bfa5abdaa1b9b7beac78cac056d24f6ea14723ff11209f65f135"
+    },
+    {
+      "record": "record-038",
+      "source": 1,
+      "heading": "2027년 그래픽·브랜드 표현의 흐름은 무엇인가?",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-038",
+      "text_sha256": "84c71ba20241af5246bd3132aab353dd98ddbe2ad59965eb107e2fcc915b350e"
+    },
+    {
+      "record": "record-036",
+      "source": 1,
+      "heading": "UX 실무자가 2027년에 중요해질 것으로 예상한 변화는 무엇인가?",
+      "group": "상황별 질문·추천",
+      "output_anchor": "record-036",
+      "text_sha256": "d0fc59c1e1be751bb96f5f5a56292a2a2d5b45764cf864bfd175f68737f7a966"
+    },
+    {
+      "record": "record-022",
+      "source": 0,
+      "heading": "4. 실제 리서치 순서",
+      "group": "진행 순서·활용 범위",
+      "output_anchor": "record-022",
+      "text_sha256": "b8baf42cc138d0277f52093bb8460bc02b3be32dc30ed37a1d89dd352f3ae2b7"
+    },
+    {
+      "record": "record-070",
+      "source": 2,
+      "heading": "읽는 순서와 기록 방법",
+      "group": "진행 순서·활용 범위",
+      "output_anchor": "record-070",
+      "text_sha256": "e29c5241a12eeb249d2ffa2a6fad875b768d60f5745179f7cdc5e98506a16148"
+    },
+    {
+      "record": "record-234",
+      "source": 7,
+      "heading": "색채 방향과 가독성",
+      "group": "진행 순서·활용 범위",
+      "output_anchor": "record-234",
+      "text_sha256": "60f471228e1b278a13ff32d3640af01ad6cf2c435512feda7d40aee75e9bee94"
+    },
+    {
+      "record": "record-215",
+      "source": 6,
+      "heading": "6. 전문 기록을 남기는 방식",
+      "group": "진행 순서·활용 범위",
+      "output_anchor": "record-215",
+      "text_sha256": "e21abce9d6bdaf630f8b83c3d2400d7698bdae71d75c0526c4ecac735f081904"
+    },
+    {
+      "record": "record-056",
+      "source": 1,
+      "heading": "4. 자료를 읽고 기록하는 순서",
+      "group": "진행 순서·활용 범위",
+      "output_anchor": "record-056",
+      "text_sha256": "8de4ac46f4d7589702493edff978e2347f96965a51b2998e771a84d7c3e75f77"
+    },
+    {
+      "record": "record-080",
+      "source": 3,
+      "heading": "먼저 읽을 자료",
+      "group": "진행 순서·활용 범위",
+      "output_anchor": "record-080",
+      "text_sha256": "99fd960226489dbe247484f21e38c6f2b23fc7a35a1afe71ceac150fa0626372"
+    },
+    {
+      "record": "record-157",
+      "source": 5,
+      "heading": "레이디러너",
+      "group": "진행 순서·활용 범위",
+      "output_anchor": "record-157",
+      "text_sha256": "cd0badaf617184ddb39512958f04d76d5fe5becaaf8218bca391773d0b6f5731"
+    },
+    {
+      "record": "record-158",
+      "source": 5,
+      "heading": "지디웹",
+      "group": "진행 순서·활용 범위",
+      "output_anchor": "record-158",
+      "text_sha256": "c470eb637037715f0023c72db795aae48c5f7797e05338d55b63a0f29528b5b6"
+    },
+    {
+      "record": "record-231",
+      "source": 7,
+      "heading": "웹의 첫 화면, 정보 배치, 스크롤 연출",
+      "group": "진행 순서·활용 범위",
+      "output_anchor": "record-231",
+      "text_sha256": "0fd54432a6f0fdf6a392a4927c57be8effee3a53fd3262241782caf20764e58d"
+    },
+    {
+      "record": "record-156",
+      "source": 5,
+      "heading": "헤이팝 (HEYPOP)",
+      "group": "진행 순서·활용 범위",
+      "output_anchor": "record-156",
+      "text_sha256": "9f674821f5a8f8cdfa53e5eb5d0fb603d2a29b863866483322af981dd95bfab2"
+    },
+    {
+      "record": "record-210",
+      "source": 6,
+      "heading": "4. 웹 실측·사용성 자료",
+      "group": "진행 순서·활용 범위",
+      "output_anchor": "record-210",
+      "text_sha256": "98e40084a431985a80f0abeb33792ddb5ce0abe65de443bef9ac9c4996247ce1"
+    },
+    {
+      "record": "record-233",
+      "source": 7,
+      "heading": "타이포그래피",
+      "group": "진행 순서·활용 범위",
+      "output_anchor": "record-233",
+      "text_sha256": "03712fdee0f68f5ea0be15c2e7538fb7cec8f14742cf22445a86f22af249d29b"
+    },
+    {
+      "record": "record-232",
+      "source": 7,
+      "heading": "브랜드 그래픽, 사진, 질감",
+      "group": "진행 순서·활용 범위",
+      "output_anchor": "record-232",
+      "text_sha256": "48a2cde5a4285b970101f79848ec2c22e942655c80fd06dd02c7f4e9ce267eaf"
+    },
+    {
+      "record": "record-032",
+      "source": 0,
+      "heading": "조사자 해석",
+      "group": "기록 양식·예시",
+      "output_anchor": "record-032",
+      "text_sha256": "4ac4649e3435624492a41c43f99f6cc473fabb6fb5ad2c09aecf8c9b7b183d88"
+    },
+    {
+      "record": "record-030",
+      "source": 0,
+      "heading": "접근 범위",
+      "group": "기록 양식·예시",
+      "output_anchor": "record-030",
+      "text_sha256": "2e42e5cbac8012b93a6d529fa32db212c8853d2821b8bd749d44276db60ab196"
+    },
+    {
+      "record": "record-026",
+      "source": 0,
+      "heading": "자료 유형",
+      "group": "기록 양식·예시",
+      "output_anchor": "record-026",
+      "text_sha256": "e5b3318ae6194d6e08c29697f30e22908973fafb232f9524641b44cec69121f1"
+    },
+    {
+      "record": "record-029",
+      "source": 0,
+      "heading": "관련 분야",
+      "group": "기록 양식·예시",
+      "output_anchor": "record-029",
+      "text_sha256": "e42de7334c19c6ea8dc58d42de982ca62f3a9c5924c9cded48656cdba4f3356e"
+    },
+    {
+      "record": "record-027",
+      "source": 0,
+      "heading": "조사 근거",
+      "group": "기록 양식·예시",
+      "output_anchor": "record-027",
+      "text_sha256": "0d15e0351d09c87bb00960e5f6c9dfdd96d0772c9dbf084ec45f6651804d747c"
+    },
+    {
+      "record": "record-031",
+      "source": 0,
+      "heading": "교차 확인",
+      "group": "기록 양식·예시",
+      "output_anchor": "record-031",
+      "text_sha256": "5f18b03de32ce1c80ef539a3eabc6acb8a7e29dd94a05f555180f59dd5d91bfc"
+    },
+    {
+      "record": "record-023",
+      "source": 0,
+      "heading": "자료 제목·원문 링크",
+      "group": "기록 양식·예시",
+      "output_anchor": "record-023",
+      "text_sha256": "3c350fa79fe390ab2d778532fdd5cbba3049beae3aed2e33796025dfd78db109"
+    },
+    {
+      "record": "record-028",
+      "source": 0,
+      "heading": "원문 핵심 주장",
+      "group": "기록 양식·예시",
+      "output_anchor": "record-028",
+      "text_sha256": "164cbd1982cb2fb3a031dfc73e82389fba6eec4dba6dd8ef438f6a79bca54d6a"
+    },
+    {
+      "record": "record-025",
+      "source": 0,
+      "heading": "발행일·수정일·대상 연도",
+      "group": "기록 양식·예시",
+      "output_anchor": "record-025",
+      "text_sha256": "0a47874f812e00b3adeeb2e087bcc025e98bfc2c72d759e4ee6d8c3142561356"
+    },
+    {
+      "record": "record-024",
+      "source": 0,
+      "heading": "발행 주체·필자",
+      "group": "기록 양식·예시",
+      "output_anchor": "record-024",
+      "text_sha256": "af832b4c7e940daec857701a542eb76ccf5c627b5ef5ec03f396374db66145b4"
+    },
+    {
+      "record": "record-057",
+      "source": 1,
+      "heading": "자료 기록 양식",
+      "group": "기록 양식·예시",
+      "output_anchor": "record-057",
+      "text_sha256": "80c4360c8411bb576b33d7e49eacfeb410792d897a917f865d7296e560905758"
+    },
+    {
+      "record": "record-097",
+      "source": 4,
+      "heading": "4. 후속 조사 기록 양식",
+      "group": "기록 양식·예시",
+      "output_anchor": "record-097",
+      "text_sha256": "3ec797babd06ee81336db9169351ad843bf26d94fc50fd03c89b29168cc27b14"
+    },
+    {
+      "record": "record-098",
+      "source": 4,
+      "heading": "기록 예시",
+      "group": "기록 양식·예시",
+      "output_anchor": "record-098",
+      "text_sha256": "0f8255974304000642e21dd23414bb2b4c42c756c7424af1235c4a633dcf4b6f"
+    },
+    {
+      "record": "record-191",
+      "source": 5,
+      "heading": "6-1. 진행 순서",
+      "group": "기록 양식·예시",
+      "output_anchor": "record-191",
+      "text_sha256": "a819adee7a7dbe6324c782001ca4cdb371c93d761ddad693589d40c2a30fc693"
+    },
+    {
+      "record": "record-081",
+      "source": 3,
+      "heading": "후속 조사 기록 양식",
+      "group": "기록 양식·예시",
+      "output_anchor": "record-081",
+      "text_sha256": "01c54bb7a2ea58848b93bc33c71ded14649fe75b3fa3360ca0d9bec43b0cc964"
+    },
+    {
+      "record": "record-216",
+      "source": 6,
+      "heading": "기록 양식",
+      "group": "기록 양식·예시",
+      "output_anchor": "record-216",
+      "text_sha256": "66a50524295af54f9a87789a981a0e3d57af56448163b08e76c44000a0bbebb8"
+    },
+    {
+      "record": "record-192",
+      "source": 5,
+      "heading": "6-2. 기록 카드 양식",
+      "group": "기록 양식·예시",
+      "output_anchor": "record-192",
+      "text_sha256": "11c0b357548af13e55f6631f4fa68261efb5ce06344523e244002e5f978fade2"
+    }
+  ]
+}
