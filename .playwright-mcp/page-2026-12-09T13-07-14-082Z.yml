@@ -1,0 +1,109 @@
+- generic [active] [ref=f11e1]:
+  - banner:
+    - generic:
+      - navigation:
+        - link [ref=f11e2] [cursor=pointer]:
+          - /url: https://studiodumbar.com
+        - list:
+          - listitem:
+            - link "Work" [ref=f11e11] [cursor=pointer]:
+              - /url: https://studiodumbar.com/work
+          - listitem:
+            - link "Services" [ref=f11e12] [cursor=pointer]:
+              - /url: https://studiodumbar.com/services
+          - listitem:
+            - link "About" [ref=f11e13] [cursor=pointer]:
+              - /url: https://studiodumbar.com/about
+          - listitem:
+            - link "Jobs" [ref=f11e14] [cursor=pointer]:
+              - /url: https://studiodumbar.com/jobs
+          - listitem:
+            - link "Contact" [ref=f11e15] [cursor=pointer]:
+              - /url: https://studiodumbar.com/contact
+  - generic [ref=f11e16]:
+    - figure [ref=f11e18]
+    - generic [ref=f11e20]:
+      - generic [ref=f11e22]:
+        - generic [ref=f11e24]:
+          - generic [ref=f11e26]:
+            - heading "INBO - Showing more clarity and pride for the leading architecture firm" [level=1]
+          - generic [ref=f11e27]:
+            - generic [ref=f11e28]: Our services
+            - generic [ref=f11e29]:
+              - generic: Positioning
+              - generic: Visual identity
+              - generic: Motion design
+          - generic [ref=f11e30]:
+            - generic [ref=f11e31]:
+              - generic [ref=f11e32]:
+                - generic:
+                  - figure
+                - generic:
+                  - paragraph
+                  - paragraph: INBO is one of The Netherlands’ leading architecture firms, but hasn’t always been recognised as such. While insiders have long been aware of INBO’s professional qualities – their people-focussed mentality; their aim to create a positive impact on the locale of a project, and the people who live and work there – their external presentation has traditionally been modest. Keen to implement change, they asked Studio Dumbar/DEPT® to help express their personality and expertise with more clarity and pride.
+                  - paragraph
+              - generic [ref=f11e33]:
+                - generic [ref=f11e34]:
+                  - generic [ref=f11e35]:
+                    - heading "Strategy" [level=3]
+                  - generic:
+                    - paragraph: "Our approach was determined by two objectives. One: create a contemporary identity expressing the quality of INBO’s work, its character, and values. Two, and key to achieving our first objective: strengthen the shift in culture – in particular, INBO’s approach to external communications. The desire to give every project equal billing risked diluting the impact and prominence of their portfolio. We encouraged them to employ a more confident, curated approach: showcase only a selection of projects; focus on the most relevant stories, and tell them well; ensure content is always concise and compelling. This shift to a bolder, more assured attitude became the guiding principle for the visual identity."
+                    - paragraph
+                - generic [ref=f11e36]:
+                  - generic [ref=f11e37]:
+                    - heading "Design" [level=3]
+                  - generic:
+                    - paragraph: The new style is an authentic expression of INBO’s achievements and reputation, while looking boldly to its future. The logotype is architectural (with its hardy, brick-like character), empowered (the bold typeface) and friendly (the orange/red hue; the rounded corners and light-weight connection in the letterforms). Consistently strong, the new identity is a harmonious blend of openness, warmth and confidence. Typography is friendly, yet resolute. Colours are contemporary, albeit with an earthy quality that sets INBO apart from its competitors. Project photography focusses on people, engaging with INBO’s buildings and their surrounding environment, avoiding the ‘architecture-as-iconic-statement’ approach employed elsewhere in the industry. The dynamic building blocks of the new website shift, expand and shrink, while an all-encompassing editorial tone speaks with personality.
+                    - paragraph
+                - generic [ref=f11e38]:
+                  - generic [ref=f11e39]:
+                    - heading "Results" [level=3]
+                  - generic:
+                    - paragraph: Applied with consistency and clarity, INBO's bold new attitude and editorial focus allows potential clients and new talent to recognise the true spirit of INBO, instantly – in each and every touch-point.
+            - generic [ref=f11e41]:
+              - generic:
+                - figure
+              - generic:
+                - figure
+              - generic:
+                - figure
+              - generic:
+                - figure
+              - generic:
+                - figure
+              - generic:
+                - figure
+              - generic:
+                - figure
+              - generic:
+                - figure
+              - generic:
+                - figure
+        - generic [ref=f11e43]:
+          - generic [ref=f11e44]:
+            - heading "More projects" [level=3]
+          - generic [ref=f11e45]:
+            - generic:
+              - link "Branding the Netherlands — Visual identity":
+                - /url: https://studiodumbar.com/work/nl-branding
+                - figure "Branding the Netherlands — Visual identity"
+            - generic:
+              - link "PostNL — Identity refresh":
+                - /url: https://studiodumbar.com/work/postnl
+                - figure "PostNL — Identity refresh"
+            - generic:
+              - link "Alzheimer Nederland foundation":
+                - /url: https://studiodumbar.com/work/28-alzheimer-nederland
+                - figure "Alzheimer Nederland foundation"
+      - contentinfo [ref=f11e46]:
+        - paragraph [ref=f11e50]:
+          - text: We are always happy to meet new people. Give us a call
+          - link "+31 10 448 22 22" [ref=f11e51] [cursor=pointer]:
+            - /url: tel:0031104482222
+          - text: ", email"
+          - link "hello@studiodumbar.com" [ref=f11e52] [cursor=pointer]:
+            - /url: mailto:hello@studiodumbar.com
+          - text: or
+          - link "visit us" [ref=f11e53] [cursor=pointer]:
+            - /url: https://studiodumbar.com/contact
+          - text: .

@@ -1,0 +1,506 @@
+- generic [active] [ref=f1e1]:
+  - generic:
+    - navigation [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - link "Work" [ref=f1e5] [cursor=pointer]:
+          - /url: /work
+        - button "Services" [ref=f1e7] [cursor=pointer]
+        - link "Careers" [ref=f1e11] [cursor=pointer]:
+          - /url: /careers
+        - link "Start a project" [ref=f1e13] [cursor=pointer]:
+          - /url: /contact
+    - link "Thought leadership 07.12.26 Nobody invented the apple." [ref=f1e17] [cursor=pointer]:
+      - /url: /news/nobody-invented-the-apple
+      - generic [ref=f1e18]:
+        - generic [ref=f1e21]:
+          - generic [ref=f1e22]: Thought leadership
+          - generic [ref=f1e24]: 07.12.26
+        - paragraph [ref=f1e27]: Nobody invented the apple.
+    - link [ref=f1e29] [cursor=pointer]:
+      - /url: /
+      - img "HOW+HOW logo" [ref=f1e30]
+  - main [ref=f1e35]:
+    - generic [ref=f1e37]:
+      - heading "Pets" [level=1] [ref=f1e38]
+      - paragraph [ref=f1e39]: Pets’ best friend. How we helped the UK’s biggest pet retailer develop their ecosystem of sub-brands.
+      - region "video player" [ref=f1e44]
+      - generic [ref=f1e48]:
+        - heading "What’s the truth?" [level=2] [ref=f1e49]
+        - paragraph [ref=f1e50]: From philanthropy and kids to insurance, Pets are on a mission to create a better world for pets and the people who love them. But these new brands, Pets Insurance, Pet Pals and Pets Foundation, are all very different animals. Creativity wasn’t enough, they needed consistency.
+        - paragraph
+        - heading "How’d we turn it up?" [level=2] [ref=f1e51]
+        - paragraph [ref=f1e52]: We expanded the Pets brand world, creating Pet Pals, Pets Insurance and Pets Foundation as distinctive brands in their own right, but unmistakably Pets. Clear positioning, engaging creative and connected brand systems bring consistency to the ecosystem without sacrificing individuality. It's Pets, well and truly off the leash.
+      - generic [ref=f1e53]:
+        - heading "We went all in on" [level=2] [ref=f1e54]
+        - generic [ref=f1e55]:
+          - link "Brand Strategy" [ref=f1e56] [cursor=pointer]:
+            - /url: /strategy
+          - link "Naming" [ref=f1e60] [cursor=pointer]:
+            - /url: /branding-handbook/verbal-identity/brand-naming
+          - link "Visual Identity" [ref=f1e64] [cursor=pointer]:
+            - /url: /branding-handbook/visual-identity
+          - link "Verbal Identity" [ref=f1e68] [cursor=pointer]:
+            - /url: /branding-handbook/verbal-identity
+          - link "Website Design" [ref=f1e72] [cursor=pointer]:
+            - /url: /digital
+          - link "Illustration" [ref=f1e76] [cursor=pointer]:
+            - /url: /branding-handbook/visual-identity/illustration
+          - link "3D Animation" [ref=f1e80] [cursor=pointer]:
+            - /url: /branding-handbook/visual-identity/3d-in-brand-identity
+          - link "Campaign & OOH" [ref=f1e84] [cursor=pointer]:
+            - /url: /branding-handbook/brand-experience/brand-campaign
+        - generic [ref=f1e88]:
+          - link "petsathome.com" [ref=f1e89] [cursor=pointer]:
+            - /url: https://www.petsathome.com/
+          - link "Press Pack" [ref=f1e95] [cursor=pointer]:
+            - /url: mailto:hello@how.studio
+        - generic [ref=f1e100]:
+          - generic [ref=f1e101]: 1M kids attending a Pet Pals workshop
+          - generic [ref=f1e102]: £162K raised in one night for Pets Foundation
+          - generic [ref=f1e103]: 85% increase in Pet Pals workshop attendance
+    - region "video player" [ref=f1e110]
+    - region "video player" [ref=f1e120]
+    - generic [ref=f1e125]:
+      - region "video player" [ref=f1e130]
+      - region "video player" [ref=f1e138]
+    - region "video player" [ref=f1e148]
+    - region "video player" [ref=f1e158]
+    - generic [ref=f1e163]:
+      - region "video player" [ref=f1e168]
+      - generic [ref=f1e172]:
+        - button [ref=f1e173] [cursor=pointer]:
+          - heading "Pets Insurance" [level=2] [ref=f1e176]
+        - generic [ref=f1e180]:
+          - paragraph [ref=f1e182]: "A petcare insurance brand that you can actually believe in, built on a simple truth that pet owners know all too well: your pet will surprise you, your pet insurance shouldn’t."
+          - img "Pets Insurance logo on lime green" [ref=f1e185]
+    - generic [ref=f1e187]:
+      - region "video player" [ref=f1e192]
+      - region "video player" [ref=f1e200]
+    - region "video player" [ref=f1e210]
+    - region "video player" [ref=f1e220]
+    - generic [ref=f1e225]:
+      - region "video player" [ref=f1e230]
+      - generic [ref=f1e234]:
+        - button [ref=f1e235] [cursor=pointer]:
+          - heading "Pet Pals" [level=2] [ref=f1e238]
+        - generic [ref=f1e242]:
+          - paragraph [ref=f1e244]: A kids club turned illustrated pet universe, complete with the kind of lore you’d sooner expect from a cartoon series. Which means plenty of opportunities for merchandising.
+          - img "Pet Pals illustration logo by HOW+HOW" [ref=f1e247]
+    - generic [ref=f1e249]:
+      - region "video player" [ref=f1e254]
+      - region "video player" [ref=f1e262]
+    - generic [ref=f1e267]:
+      - region "video player" [ref=f1e272]
+      - region "video player" [ref=f1e280]
+    - region "video player" [ref=f1e290]
+    - generic [ref=f1e295]:
+      - region "video player" [ref=f1e300]
+      - generic [ref=f1e304]:
+        - button [ref=f1e305] [cursor=pointer]:
+          - heading "Pets Foundation" [level=2] [ref=f1e308]
+        - generic [ref=f1e312]:
+          - paragraph [ref=f1e314]: Everything this foundation does is for our two and four-legged heroes. So that’s exactly the perspective we used to frame this sub-brand. It talks action, but it’s got heart too.
+          - img "Pets Foundation logo on orange by HOW+HOW" [ref=f1e317]
+    - generic [ref=f1e319]:
+      - img "Pets Foundation outdoor advertising by HOW+HOW" [ref=f1e321]
+      - region "video player" [ref=f1e326]
+    - region "video player" [ref=f1e336]
+    - generic [ref=f1e342]:
+      - blockquote [ref=f1e343]:
+        - paragraph [ref=f1e344]: "\"The UK pet insurance sector is crowded with repetitive messaging and sterile aesthetics. As a brand-new entrant backed by the country's leading pet care ecosystem, we refused to build just another companion product. We wanted an independent brand powerhouse, and HOW+HOW delivered: a distinctive voice paired with a striking visual identity, a recognisable logo and bold, vibrant colourways."
+        - paragraph [ref=f1e345]: "\"As part of Pets Group, this identity leans on our eco-system, including Pets at Home and Vets for Pets. HOW+HOW didn't just give us an identity. They helped us build a fearless, self-sustaining brand that lets us redefine insurance for UK pet owners.”"
+      - generic [ref=f1e346]: Helen Dean, Head of Brand, Creative and Studio, Pets
+    - region "video player" [ref=f1e354]
+    - generic [ref=f1e360]:
+      - generic [ref=f1e361]:
+        - link "Press Feature 03.12.26 Transform | Pets Transform magazine logo in black" [ref=f1e362] [cursor=pointer]:
+          - /url: https://www.transformmagazine.net/articles/2026/uk-retailer-pets-builds-connected-sub-brand-identities-with-howplushow/
+          - generic [ref=f1e363]:
+            - generic [ref=f1e366]:
+              - generic [ref=f1e367]: Press Feature
+              - generic [ref=f1e369]: 03.12.26
+            - paragraph [ref=f1e372]: Transform | Pets
+          - img "Transform magazine logo in black" [ref=f1e379]
+        - link "Press Feature 24.11.26 Creative Review | Pets Creative Review logo in black" [ref=f1e380] [cursor=pointer]:
+          - /url: https://www.creativereview.co.uk/the-monthly-interview-cat-how-how-and-how-studio/
+          - generic [ref=f1e381]:
+            - generic [ref=f1e384]:
+              - generic [ref=f1e385]: Press Feature
+              - generic [ref=f1e387]: 24.11.26
+            - paragraph [ref=f1e390]: Creative Review | Pets
+          - img "Creative Review logo in black" [ref=f1e397]
+        - link "Press Feature 23.11.26 Creative Bloq | Pets Creative Bloq logo in black" [ref=f1e398] [cursor=pointer]:
+          - /url: https://www.creativebloq.com/news/how-pets-at-homes-vibrant-new-family-solves-the-biggest-challenge-of-designing-sub-brands
+          - generic [ref=f1e399]:
+            - generic [ref=f1e402]:
+              - generic [ref=f1e403]: Press Feature
+              - generic [ref=f1e405]: 23.11.26
+            - paragraph [ref=f1e408]: Creative Bloq | Pets
+          - img "Creative Bloq logo in black" [ref=f1e415]
+        - link "Press Feature 13.11.26 MADTimes | Pets MADTimes logo" [ref=f1e416] [cursor=pointer]:
+          - /url: https://www.madtimes.co.kr/news/articleView.html?idxno=29655
+          - generic [ref=f1e417]:
+            - generic [ref=f1e420]:
+              - generic [ref=f1e421]: Press Feature
+              - generic [ref=f1e423]: 13.11.26
+            - paragraph [ref=f1e426]: MADTimes | Pets
+          - img "MADTimes logo" [ref=f1e433]
+        - link "Press Feature 12.11.26 WE AND THE COLOR | Pets WE AND THE COLOR logo" [ref=f1e434] [cursor=pointer]:
+          - /url: https://weandthecolor.com/brand-architecture-works-when-sub-brands-share-a-spine-how-howhow-rebuilt-pets/213245
+          - generic [ref=f1e435]:
+            - generic [ref=f1e438]:
+              - generic [ref=f1e439]: Press Feature
+              - generic [ref=f1e441]: 12.11.26
+            - paragraph [ref=f1e444]: WE AND THE COLOR | Pets
+          - img "WE AND THE COLOR logo" [ref=f1e451]
+        - link "Press Feature 11.11.26 Design Week | Pets Design Week logo" [ref=f1e452] [cursor=pointer]:
+          - /url: https://www.designweek.co.uk/howhow-creates-unified-sub-brand-system-for-pet-retailer-pets/
+          - generic [ref=f1e453]:
+            - generic [ref=f1e456]:
+              - generic [ref=f1e457]: Press Feature
+              - generic [ref=f1e459]: 11.11.26
+            - paragraph [ref=f1e462]: Design Week | Pets
+          - img "Design Week logo" [ref=f1e469]
+        - link "Press Feature 10.11.26 Abduzeedo | Pets Abduzeedo logo" [ref=f1e470] [cursor=pointer]:
+          - /url: https://abduzeedo.com/brand-identity-connected-pets-sub-brands-howhow
+          - generic [ref=f1e471]:
+            - generic [ref=f1e474]:
+              - generic [ref=f1e475]: Press Feature
+              - generic [ref=f1e477]: 10.11.26
+            - paragraph [ref=f1e480]: Abduzeedo | Pets
+          - img "Abduzeedo logo" [ref=f1e487]
+      - generic [ref=f1e488]:
+        - link "Press Feature 03.12.26 Transform | Pets Transform magazine logo in black" [ref=f1e489] [cursor=pointer]:
+          - /url: https://www.transformmagazine.net/articles/2026/uk-retailer-pets-builds-connected-sub-brand-identities-with-howplushow/
+          - generic [ref=f1e490]:
+            - generic [ref=f1e493]:
+              - generic [ref=f1e494]: Press Feature
+              - generic [ref=f1e496]: 03.12.26
+            - paragraph [ref=f1e499]: Transform | Pets
+          - img "Transform magazine logo in black" [ref=f1e506]
+        - link "Press Feature 24.11.26 Creative Review | Pets Creative Review logo in black" [ref=f1e507] [cursor=pointer]:
+          - /url: https://www.creativereview.co.uk/the-monthly-interview-cat-how-how-and-how-studio/
+          - generic [ref=f1e508]:
+            - generic [ref=f1e511]:
+              - generic [ref=f1e512]: Press Feature
+              - generic [ref=f1e514]: 24.11.26
+            - paragraph [ref=f1e517]: Creative Review | Pets
+          - img "Creative Review logo in black" [ref=f1e524]
+        - link "Press Feature 23.11.26 Creative Bloq | Pets Creative Bloq logo in black" [ref=f1e525] [cursor=pointer]:
+          - /url: https://www.creativebloq.com/news/how-pets-at-homes-vibrant-new-family-solves-the-biggest-challenge-of-designing-sub-brands
+          - generic [ref=f1e526]:
+            - generic [ref=f1e529]:
+              - generic [ref=f1e530]: Press Feature
+              - generic [ref=f1e532]: 23.11.26
+            - paragraph [ref=f1e535]: Creative Bloq | Pets
+          - img "Creative Bloq logo in black" [ref=f1e542]
+        - link "Press Feature 13.11.26 MADTimes | Pets MADTimes logo" [ref=f1e543] [cursor=pointer]:
+          - /url: https://www.madtimes.co.kr/news/articleView.html?idxno=29655
+          - generic [ref=f1e544]:
+            - generic [ref=f1e547]:
+              - generic [ref=f1e548]: Press Feature
+              - generic [ref=f1e550]: 13.11.26
+            - paragraph [ref=f1e553]: MADTimes | Pets
+          - img "MADTimes logo" [ref=f1e560]
+        - link "Press Feature 12.11.26 WE AND THE COLOR | Pets WE AND THE COLOR logo" [ref=f1e561] [cursor=pointer]:
+          - /url: https://weandthecolor.com/brand-architecture-works-when-sub-brands-share-a-spine-how-howhow-rebuilt-pets/213245
+          - generic [ref=f1e562]:
+            - generic [ref=f1e565]:
+              - generic [ref=f1e566]: Press Feature
+              - generic [ref=f1e568]: 12.11.26
+            - paragraph [ref=f1e571]: WE AND THE COLOR | Pets
+          - img "WE AND THE COLOR logo" [ref=f1e578]
+        - link "Press Feature 11.11.26 Design Week | Pets Design Week logo" [ref=f1e579] [cursor=pointer]:
+          - /url: https://www.designweek.co.uk/howhow-creates-unified-sub-brand-system-for-pet-retailer-pets/
+          - generic [ref=f1e580]:
+            - generic [ref=f1e583]:
+              - generic [ref=f1e584]: Press Feature
+              - generic [ref=f1e586]: 11.11.26
+            - paragraph [ref=f1e589]: Design Week | Pets
+          - img "Design Week logo" [ref=f1e596]
+        - link "Press Feature 10.11.26 Abduzeedo | Pets Abduzeedo logo" [ref=f1e597] [cursor=pointer]:
+          - /url: https://abduzeedo.com/brand-identity-connected-pets-sub-brands-howhow
+          - generic [ref=f1e598]:
+            - generic [ref=f1e601]:
+              - generic [ref=f1e602]: Press Feature
+              - generic [ref=f1e604]: 10.11.26
+            - paragraph [ref=f1e607]: Abduzeedo | Pets
+          - img "Abduzeedo logo" [ref=f1e614]
+      - generic [ref=f1e615]:
+        - link "Press Feature 03.12.26 Transform | Pets Transform magazine logo in black" [ref=f1e616] [cursor=pointer]:
+          - /url: https://www.transformmagazine.net/articles/2026/uk-retailer-pets-builds-connected-sub-brand-identities-with-howplushow/
+          - generic [ref=f1e617]:
+            - generic [ref=f1e620]:
+              - generic [ref=f1e621]: Press Feature
+              - generic [ref=f1e623]: 03.12.26
+            - paragraph [ref=f1e626]: Transform | Pets
+          - img "Transform magazine logo in black" [ref=f1e633]
+        - link "Press Feature 24.11.26 Creative Review | Pets Creative Review logo in black" [ref=f1e634] [cursor=pointer]:
+          - /url: https://www.creativereview.co.uk/the-monthly-interview-cat-how-how-and-how-studio/
+          - generic [ref=f1e635]:
+            - generic [ref=f1e638]:
+              - generic [ref=f1e639]: Press Feature
+              - generic [ref=f1e641]: 24.11.26
+            - paragraph [ref=f1e644]: Creative Review | Pets
+          - img "Creative Review logo in black" [ref=f1e651]
+        - link "Press Feature 23.11.26 Creative Bloq | Pets Creative Bloq logo in black" [ref=f1e652] [cursor=pointer]:
+          - /url: https://www.creativebloq.com/news/how-pets-at-homes-vibrant-new-family-solves-the-biggest-challenge-of-designing-sub-brands
+          - generic [ref=f1e653]:
+            - generic [ref=f1e656]:
+              - generic [ref=f1e657]: Press Feature
+              - generic [ref=f1e659]: 23.11.26
+            - paragraph [ref=f1e662]: Creative Bloq | Pets
+          - img "Creative Bloq logo in black" [ref=f1e669]
+        - link "Press Feature 13.11.26 MADTimes | Pets MADTimes logo" [ref=f1e670] [cursor=pointer]:
+          - /url: https://www.madtimes.co.kr/news/articleView.html?idxno=29655
+          - generic [ref=f1e671]:
+            - generic [ref=f1e674]:
+              - generic [ref=f1e675]: Press Feature
+              - generic [ref=f1e677]: 13.11.26
+            - paragraph [ref=f1e680]: MADTimes | Pets
+          - img "MADTimes logo" [ref=f1e687]
+        - link "Press Feature 12.11.26 WE AND THE COLOR | Pets WE AND THE COLOR logo" [ref=f1e688] [cursor=pointer]:
+          - /url: https://weandthecolor.com/brand-architecture-works-when-sub-brands-share-a-spine-how-howhow-rebuilt-pets/213245
+          - generic [ref=f1e689]:
+            - generic [ref=f1e692]:
+              - generic [ref=f1e693]: Press Feature
+              - generic [ref=f1e695]: 12.11.26
+            - paragraph [ref=f1e698]: WE AND THE COLOR | Pets
+          - img "WE AND THE COLOR logo" [ref=f1e705]
+        - link "Press Feature 11.11.26 Design Week | Pets Design Week logo" [ref=f1e706] [cursor=pointer]:
+          - /url: https://www.designweek.co.uk/howhow-creates-unified-sub-brand-system-for-pet-retailer-pets/
+          - generic [ref=f1e707]:
+            - generic [ref=f1e710]:
+              - generic [ref=f1e711]: Press Feature
+              - generic [ref=f1e713]: 11.11.26
+            - paragraph [ref=f1e716]: Design Week | Pets
+          - img "Design Week logo" [ref=f1e723]
+        - link "Press Feature 10.11.26 Abduzeedo | Pets Abduzeedo logo" [ref=f1e724] [cursor=pointer]:
+          - /url: https://abduzeedo.com/brand-identity-connected-pets-sub-brands-howhow
+          - generic [ref=f1e725]:
+            - generic [ref=f1e728]:
+              - generic [ref=f1e729]: Press Feature
+              - generic [ref=f1e731]: 10.11.26
+            - paragraph [ref=f1e734]: Abduzeedo | Pets
+          - img "Abduzeedo logo" [ref=f1e741]
+      - generic [ref=f1e742]:
+        - link "Press Feature 03.12.26 Transform | Pets Transform magazine logo in black" [ref=f1e743] [cursor=pointer]:
+          - /url: https://www.transformmagazine.net/articles/2026/uk-retailer-pets-builds-connected-sub-brand-identities-with-howplushow/
+          - generic [ref=f1e744]:
+            - generic [ref=f1e747]:
+              - generic [ref=f1e748]: Press Feature
+              - generic [ref=f1e750]: 03.12.26
+            - paragraph [ref=f1e753]: Transform | Pets
+          - img "Transform magazine logo in black" [ref=f1e760]
+        - link "Press Feature 24.11.26 Creative Review | Pets Creative Review logo in black" [ref=f1e761] [cursor=pointer]:
+          - /url: https://www.creativereview.co.uk/the-monthly-interview-cat-how-how-and-how-studio/
+          - generic [ref=f1e762]:
+            - generic [ref=f1e765]:
+              - generic [ref=f1e766]: Press Feature
+              - generic [ref=f1e768]: 24.11.26
+            - paragraph [ref=f1e771]: Creative Review | Pets
+          - img "Creative Review logo in black" [ref=f1e778]
+        - link "Press Feature 23.11.26 Creative Bloq | Pets Creative Bloq logo in black" [ref=f1e779] [cursor=pointer]:
+          - /url: https://www.creativebloq.com/news/how-pets-at-homes-vibrant-new-family-solves-the-biggest-challenge-of-designing-sub-brands
+          - generic [ref=f1e780]:
+            - generic [ref=f1e783]:
+              - generic [ref=f1e784]: Press Feature
+              - generic [ref=f1e786]: 23.11.26
+            - paragraph [ref=f1e789]: Creative Bloq | Pets
+          - img "Creative Bloq logo in black" [ref=f1e796]
+        - link "Press Feature 13.11.26 MADTimes | Pets MADTimes logo" [ref=f1e797] [cursor=pointer]:
+          - /url: https://www.madtimes.co.kr/news/articleView.html?idxno=29655
+          - generic [ref=f1e798]:
+            - generic [ref=f1e801]:
+              - generic [ref=f1e802]: Press Feature
+              - generic [ref=f1e804]: 13.11.26
+            - paragraph [ref=f1e807]: MADTimes | Pets
+          - img "MADTimes logo" [ref=f1e814]
+        - link "Press Feature 12.11.26 WE AND THE COLOR | Pets WE AND THE COLOR logo" [ref=f1e815] [cursor=pointer]:
+          - /url: https://weandthecolor.com/brand-architecture-works-when-sub-brands-share-a-spine-how-howhow-rebuilt-pets/213245
+          - generic [ref=f1e816]:
+            - generic [ref=f1e819]:
+              - generic [ref=f1e820]: Press Feature
+              - generic [ref=f1e822]: 12.11.26
+            - paragraph [ref=f1e825]: WE AND THE COLOR | Pets
+          - img "WE AND THE COLOR logo" [ref=f1e832]
+        - link "Press Feature 11.11.26 Design Week | Pets Design Week logo" [ref=f1e833] [cursor=pointer]:
+          - /url: https://www.designweek.co.uk/howhow-creates-unified-sub-brand-system-for-pet-retailer-pets/
+          - generic [ref=f1e834]:
+            - generic [ref=f1e837]:
+              - generic [ref=f1e838]: Press Feature
+              - generic [ref=f1e840]: 11.11.26
+            - paragraph [ref=f1e843]: Design Week | Pets
+          - img "Design Week logo" [ref=f1e850]
+        - link "Press Feature 10.11.26 Abduzeedo | Pets Abduzeedo logo" [ref=f1e851] [cursor=pointer]:
+          - /url: https://abduzeedo.com/brand-identity-connected-pets-sub-brands-howhow
+          - generic [ref=f1e852]:
+            - generic [ref=f1e855]:
+              - generic [ref=f1e856]: Press Feature
+              - generic [ref=f1e858]: 10.11.26
+            - paragraph [ref=f1e861]: Abduzeedo | Pets
+          - img "Abduzeedo logo" [ref=f1e868]
+      - generic [ref=f1e869]:
+        - link "Press Feature 03.12.26 Transform | Pets Transform magazine logo in black" [ref=f1e870] [cursor=pointer]:
+          - /url: https://www.transformmagazine.net/articles/2026/uk-retailer-pets-builds-connected-sub-brand-identities-with-howplushow/
+          - generic [ref=f1e871]:
+            - generic [ref=f1e874]:
+              - generic [ref=f1e875]: Press Feature
+              - generic [ref=f1e877]: 03.12.26
+            - paragraph [ref=f1e880]: Transform | Pets
+          - img "Transform magazine logo in black" [ref=f1e887]
+        - link "Press Feature 24.11.26 Creative Review | Pets Creative Review logo in black" [ref=f1e888] [cursor=pointer]:
+          - /url: https://www.creativereview.co.uk/the-monthly-interview-cat-how-how-and-how-studio/
+          - generic [ref=f1e889]:
+            - generic [ref=f1e892]:
+              - generic [ref=f1e893]: Press Feature
+              - generic [ref=f1e895]: 24.11.26
+            - paragraph [ref=f1e898]: Creative Review | Pets
+          - img "Creative Review logo in black" [ref=f1e905]
+        - link "Press Feature 23.11.26 Creative Bloq | Pets Creative Bloq logo in black" [ref=f1e906] [cursor=pointer]:
+          - /url: https://www.creativebloq.com/news/how-pets-at-homes-vibrant-new-family-solves-the-biggest-challenge-of-designing-sub-brands
+          - generic [ref=f1e907]:
+            - generic [ref=f1e910]:
+              - generic [ref=f1e911]: Press Feature
+              - generic [ref=f1e913]: 23.11.26
+            - paragraph [ref=f1e916]: Creative Bloq | Pets
+          - img "Creative Bloq logo in black" [ref=f1e923]
+        - link "Press Feature 13.11.26 MADTimes | Pets MADTimes logo" [ref=f1e924] [cursor=pointer]:
+          - /url: https://www.madtimes.co.kr/news/articleView.html?idxno=29655
+          - generic [ref=f1e925]:
+            - generic [ref=f1e928]:
+              - generic [ref=f1e929]: Press Feature
+              - generic [ref=f1e931]: 13.11.26
+            - paragraph [ref=f1e934]: MADTimes | Pets
+          - img "MADTimes logo" [ref=f1e941]
+        - link "Press Feature 12.11.26 WE AND THE COLOR | Pets WE AND THE COLOR logo" [ref=f1e942] [cursor=pointer]:
+          - /url: https://weandthecolor.com/brand-architecture-works-when-sub-brands-share-a-spine-how-howhow-rebuilt-pets/213245
+          - generic [ref=f1e943]:
+            - generic [ref=f1e946]:
+              - generic [ref=f1e947]: Press Feature
+              - generic [ref=f1e949]: 12.11.26
+            - paragraph [ref=f1e952]: WE AND THE COLOR | Pets
+          - img "WE AND THE COLOR logo" [ref=f1e959]
+        - link "Press Feature 11.11.26 Design Week | Pets Design Week logo" [ref=f1e960] [cursor=pointer]:
+          - /url: https://www.designweek.co.uk/howhow-creates-unified-sub-brand-system-for-pet-retailer-pets/
+          - generic [ref=f1e961]:
+            - generic [ref=f1e964]:
+              - generic [ref=f1e965]: Press Feature
+              - generic [ref=f1e967]: 11.11.26
+            - paragraph [ref=f1e970]: Design Week | Pets
+          - img "Design Week logo" [ref=f1e977]
+        - link "Press Feature 10.11.26 Abduzeedo | Pets Abduzeedo logo" [ref=f1e978] [cursor=pointer]:
+          - /url: https://abduzeedo.com/brand-identity-connected-pets-sub-brands-howhow
+          - generic [ref=f1e979]:
+            - generic [ref=f1e982]:
+              - generic [ref=f1e983]: Press Feature
+              - generic [ref=f1e985]: 10.11.26
+            - paragraph [ref=f1e988]: Abduzeedo | Pets
+          - img "Abduzeedo logo" [ref=f1e995]
+      - generic [ref=f1e996]:
+        - link "Press Feature 03.12.26 Transform | Pets Transform magazine logo in black" [ref=f1e997] [cursor=pointer]:
+          - /url: https://www.transformmagazine.net/articles/2026/uk-retailer-pets-builds-connected-sub-brand-identities-with-howplushow/
+          - generic [ref=f1e998]:
+            - generic [ref=f1e1001]:
+              - generic [ref=f1e1002]: Press Feature
+              - generic [ref=f1e1004]: 03.12.26
+            - paragraph [ref=f1e1007]: Transform | Pets
+          - img "Transform magazine logo in black" [ref=f1e1014]
+        - link "Press Feature 24.11.26 Creative Review | Pets Creative Review logo in black" [ref=f1e1015] [cursor=pointer]:
+          - /url: https://www.creativereview.co.uk/the-monthly-interview-cat-how-how-and-how-studio/
+          - generic [ref=f1e1016]:
+            - generic [ref=f1e1019]:
+              - generic [ref=f1e1020]: Press Feature
+              - generic [ref=f1e1022]: 24.11.26
+            - paragraph [ref=f1e1025]: Creative Review | Pets
+          - img "Creative Review logo in black" [ref=f1e1032]
+        - link "Press Feature 23.11.26 Creative Bloq | Pets Creative Bloq logo in black" [ref=f1e1033] [cursor=pointer]:
+          - /url: https://www.creativebloq.com/news/how-pets-at-homes-vibrant-new-family-solves-the-biggest-challenge-of-designing-sub-brands
+          - generic [ref=f1e1034]:
+            - generic [ref=f1e1037]:
+              - generic [ref=f1e1038]: Press Feature
+              - generic [ref=f1e1040]: 23.11.26
+            - paragraph [ref=f1e1043]: Creative Bloq | Pets
+          - img "Creative Bloq logo in black" [ref=f1e1050]
+        - link "Press Feature 13.11.26 MADTimes | Pets MADTimes logo" [ref=f1e1051] [cursor=pointer]:
+          - /url: https://www.madtimes.co.kr/news/articleView.html?idxno=29655
+          - generic [ref=f1e1052]:
+            - generic [ref=f1e1055]:
+              - generic [ref=f1e1056]: Press Feature
+              - generic [ref=f1e1058]: 13.11.26
+            - paragraph [ref=f1e1061]: MADTimes | Pets
+          - img "MADTimes logo" [ref=f1e1068]
+        - link "Press Feature 12.11.26 WE AND THE COLOR | Pets WE AND THE COLOR logo" [ref=f1e1069] [cursor=pointer]:
+          - /url: https://weandthecolor.com/brand-architecture-works-when-sub-brands-share-a-spine-how-howhow-rebuilt-pets/213245
+          - generic [ref=f1e1070]:
+            - generic [ref=f1e1073]:
+              - generic [ref=f1e1074]: Press Feature
+              - generic [ref=f1e1076]: 12.11.26
+            - paragraph [ref=f1e1079]: WE AND THE COLOR | Pets
+          - img "WE AND THE COLOR logo" [ref=f1e1086]
+        - link "Press Feature 11.11.26 Design Week | Pets Design Week logo" [ref=f1e1087] [cursor=pointer]:
+          - /url: https://www.designweek.co.uk/howhow-creates-unified-sub-brand-system-for-pet-retailer-pets/
+          - generic [ref=f1e1088]:
+            - generic [ref=f1e1091]:
+              - generic [ref=f1e1092]: Press Feature
+              - generic [ref=f1e1094]: 11.11.26
+            - paragraph [ref=f1e1097]: Design Week | Pets
+          - img "Design Week logo" [ref=f1e1104]
+        - link "Press Feature 10.11.26 Abduzeedo | Pets Abduzeedo logo" [ref=f1e1105] [cursor=pointer]:
+          - /url: https://abduzeedo.com/brand-identity-connected-pets-sub-brands-howhow
+          - generic [ref=f1e1106]:
+            - generic [ref=f1e1109]:
+              - generic [ref=f1e1110]: Press Feature
+              - generic [ref=f1e1112]: 10.11.26
+            - paragraph [ref=f1e1115]: Abduzeedo | Pets
+          - img "Abduzeedo logo" [ref=f1e1122]
+    - generic [ref=f1e1124]:
+      - heading "Proof of the truth" [level=2] [ref=f1e1125]
+      - generic [ref=f1e1126]:
+        - generic [ref=f1e1129]:
+          - generic [ref=f1e1130]: Pet Pals
+          - generic [ref=f1e1131]: 1M
+          - generic [ref=f1e1132]: kids attending a Pet Pals workshop
+        - generic [ref=f1e1135]:
+          - generic [ref=f1e1136]: Pet Pals
+          - generic [ref=f1e1137]: 85%
+          - generic [ref=f1e1138]: increase in Pet Pals workshop attendance
+        - link "Pets Foundation £162K raised in one night at Charity Ball" [ref=f1e1141] [cursor=pointer]:
+          - /url: https://www.petsfoundation.co.uk/news/pets-foundation-ball-2026/
+          - generic [ref=f1e1142]: Pets Foundation
+          - generic [ref=f1e1143]: £162K
+          - generic [ref=f1e1144]: raised in one night at Charity Ball
+        - link "Pets Foundation £341K raised in three weeks at Summer Appeal" [ref=f1e1147] [cursor=pointer]:
+          - /url: https://www.petsfoundation.co.uk/news/blue-cross-summer-appeal-2026/
+          - generic [ref=f1e1148]: Pets Foundation
+          - generic [ref=f1e1149]: £341K
+          - generic [ref=f1e1150]: raised in three weeks at Summer Appeal
+    - generic [ref=f1e1152]:
+      - heading "Credits" [level=2] [ref=f1e1153]
+      - generic [ref=f1e1154]:
+        - generic [ref=f1e1155]:
+          - generic [ref=f1e1156]: Junior Designer
+          - generic [ref=f1e1157]: Danhua Zhu
+        - generic [ref=f1e1158]:
+          - generic [ref=f1e1159]: Designers
+          - generic [ref=f1e1160]: Robbie Isaacs + Stefano Barbieri
+        - generic [ref=f1e1161]:
+          - generic [ref=f1e1162]: Senior Designers
+          - generic [ref=f1e1163]: Georgia Bruin, Pip Tully + James Hansell
+        - generic [ref=f1e1164]:
+          - generic [ref=f1e1165]: Senior Creative + Illustrator
+          - generic [ref=f1e1166]: Eilidh Reid
+        - generic [ref=f1e1167]:
+          - generic [ref=f1e1168]: Senior Copywriter
+          - generic [ref=f1e1169]: Hayden East
+        - generic [ref=f1e1170]:
+          - generic [ref=f1e1171]: Senior Account Managers
+          - generic [ref=f1e1172]: Cara Scott + Fraser Campbell
+        - generic [ref=f1e1173]:
+          - generic [ref=f1e1174]: Director of Narrative
+          - generic [ref=f1e1175]: Will Nicklin
+        - generic [ref=f1e1176]:
+          - generic [ref=f1e1177]: Creative Directors
+          - generic [ref=f1e1178]: Priyjah Paramasivam + Chris Clayton
+    - 'link "Next project: Meteoric" [ref=f1e1180] [cursor=pointer]':
+      - /url: /work/meteoric

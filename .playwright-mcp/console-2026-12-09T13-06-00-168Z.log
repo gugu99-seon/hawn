@@ -1,0 +1,63 @@
+[    1197ms] [LOG] onEnter 1179.1000000014901 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[    1197ms] [LOG] updateColors {bg: #E5DA17, text: #181F1F, bgClass: custom, textClass: text-ink} 1192.3999999985099 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[    1197ms] [LOG] document body  {bg: #E5DA17, text: #181F1F, bgClass: custom, textClass: text-ink} @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[    1205ms] [INFO] [@barba/core]  2.10.3 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:2
+[    1241ms] [LOG] no poster image @ https://raggededge.com/vite/assets/app-CbmybCzs.js:47
+[   19678ms] [LOG] onEnter 19673 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19678ms] [LOG] updateColors {bg: #E5DA17, text: #181F1F, bgClass: custom, textClass: text-ink} 19673.300000000745 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19678ms] [LOG] document body  {bg: #E5DA17, text: #181F1F, bgClass: custom, textClass: text-ink} @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19678ms] [LOG] onEnter 19673.699999999255 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19678ms] [LOG] updateColors {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} 19673.699999999255 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19678ms] [LOG] document body  {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19678ms] [LOG] onEnter 19674 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19678ms] [LOG] updateColors {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} 19674 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19679ms] [LOG] document body  {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19679ms] [LOG] onEnter 19674.5 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19679ms] [LOG] updateColors {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} 19674.60000000149 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19679ms] [LOG] document body  {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19679ms] [LOG] onEnter 19675.10000000149 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19680ms] [LOG] updateColors {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} 19675.10000000149 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19680ms] [LOG] document body  {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19680ms] [LOG] onEnter 19675.5 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19680ms] [LOG] updateColors {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} 19675.5 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19680ms] [LOG] document body  {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19680ms] [LOG] onEnter 19675.800000000745 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19680ms] [LOG] updateColors {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} 19675.800000000745 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19680ms] [LOG] document body  {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19680ms] [LOG] onEnter 19676 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19680ms] [LOG] updateColors {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} 19676 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19680ms] [LOG] document body  {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19681ms] [LOG] onEnter 19676.10000000149 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19681ms] [LOG] updateColors {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} 19676.199999999255 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19681ms] [LOG] document body  {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19681ms] [LOG] onEnter 19676.300000000745 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19681ms] [LOG] updateColors {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} 19676.39999999851 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19681ms] [LOG] document body  {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19681ms] [LOG] onEnter 19676.5 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19681ms] [LOG] updateColors {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} 19676.60000000149 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19681ms] [LOG] document body  {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19681ms] [LOG] onEnter 19676.699999999255 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19681ms] [LOG] updateColors {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} 19676.800000000745 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19681ms] [LOG] document body  {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19681ms] [LOG] onEnter 19676.89999999851 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19681ms] [LOG] updateColors {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} 19677 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19682ms] [LOG] document body  {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19682ms] [LOG] onEnter 19677.10000000149 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19682ms] [LOG] updateColors {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} 19677.199999999255 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19682ms] [LOG] document body  {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19682ms] [LOG] onEnter 19677.300000000745 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19682ms] [LOG] updateColors {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} 19677.39999999851 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19682ms] [LOG] document body  {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19682ms] [LOG] onEnter 19677.5 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19682ms] [LOG] updateColors {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} 19677.5 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19682ms] [LOG] document body  {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19682ms] [LOG] onEnter 19677.60000000149 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19682ms] [LOG] updateColors {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} 19677.60000000149 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19682ms] [LOG] document body  {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19682ms] [LOG] onEnter 19677.699999999255 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19682ms] [LOG] updateColors {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} 19677.699999999255 @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19682ms] [LOG] document body  {bg: #ffffff, text: #181F1F, bgClass: bg-white, textClass: text-ink} @ https://raggededge.com/vite/assets/app-CbmybCzs.js:34
+[   19687ms] [LOG] no poster image @ https://raggededge.com/vite/assets/app-CbmybCzs.js:47
+[   19687ms] [LOG] no poster image @ https://raggededge.com/vite/assets/app-CbmybCzs.js:47
+[   19687ms] [LOG] no poster image @ https://raggededge.com/vite/assets/app-CbmybCzs.js:47
+[   19687ms] [LOG] no poster image @ https://raggededge.com/vite/assets/app-CbmybCzs.js:47

@@ -1,0 +1,163 @@
+- generic [active] [ref=f8e1]:
+  - region "We value your privacy" [ref=f8e2]:
+    - generic [ref=f8e5]:
+      - heading "We value your privacy" [level=2] [ref=f8e6]
+      - generic [ref=f8e7]:
+        - paragraph [ref=f8e9]: We use cookies to enhance your browsing experience, serve personalised ads or content, and analyse our traffic. By clicking "Accept All", you consent to our use of cookies.
+        - group [ref=f8e10]:
+          - button "Customise" [ref=f8e11] [cursor=pointer]
+          - button "Reject All" [ref=f8e12] [cursor=pointer]
+          - button "Accept All" [ref=f8e13] [cursor=pointer]
+  - banner [ref=f8e15]:
+    - generic [ref=f8e16]:
+      - heading [level=1] [ref=f8e17]:
+        - link "Pentagram" [ref=f8e18] [cursor=pointer]:
+          - /url: https://www.pentagram.com
+      - navigation [ref=f8e20]:
+        - heading "Site navigation" [level=2] [ref=f8e21]
+        - list "Site navigation" [ref=f8e22]:
+          - listitem [ref=f8e23]:
+            - link "Work" [ref=f8e24] [cursor=pointer]:
+              - /url: https://www.pentagram.com/work
+          - listitem [ref=f8e25]:
+            - link "About" [ref=f8e26] [cursor=pointer]:
+              - /url: https://www.pentagram.com/about
+          - listitem [ref=f8e27]:
+            - link "News" [ref=f8e28] [cursor=pointer]:
+              - /url: https://www.pentagram.com/news
+          - listitem [ref=f8e29]:
+            - link "Contact" [ref=f8e30] [cursor=pointer]:
+              - /url: https://www.pentagram.com/contact
+          - listitem [ref=f8e31]:
+            - button "Toggle search panel" [ref=f8e32] [cursor=pointer]
+          - listitem [ref=f8e35]:
+            - link "Archive" [ref=f8e36] [cursor=pointer]:
+              - /url: /archive
+  - main [ref=f8e38]:
+    - generic [ref=f8e40]:
+      - generic [ref=f8e41]:
+        - generic [ref=f8e42]:
+          - heading "Woodgreen" [level=1] [ref=f8e43]
+          - generic [ref=f8e44]:
+            - generic [ref=f8e45]:
+              - paragraph [ref=f8e46]: A new identity for the pet charity that focuses on helping both pets and their owners.
+              - generic [ref=f8e47]:
+                - link "Brand Identity" [ref=f8e48] [cursor=pointer]:
+                  - /url: https://www.pentagram.com/brand-identity
+                - link "Non-profits" [ref=f8e50] [cursor=pointer]:
+                  - /url: https://www.pentagram.com/non-profits
+            - button "Toggle project description panel" [ref=f8e54] [cursor=pointer]:
+              - generic: About the project
+        - article [ref=f8e57]:
+          - generic [ref=f8e59]:
+            - generic [ref=f8e63]:
+              - iframe [ref=f8e64]
+              - button "Please accept functional, analytics and performance cookies to access this content" [ref=f8e65] [cursor=pointer]
+            - blockquote [ref=f8e71]:
+              - paragraph [ref=f8e72]: Established in North London in 1924, Woodgreen provides a safe haven for vulnerable pets in need of urgent care or a loving new home.
+            - figure [ref=f8e74]
+            - generic [ref=f8e77]:
+              - figure [ref=f8e78]
+              - figure [ref=f8e81]
+            - blockquote [ref=f8e85]:
+              - paragraph [ref=f8e86]: The brand strategy needed to reflect Woodgreen’s unique position and focus on the bond between pets and people.
+            - figure [ref=f8e88]:
+              - button "Please accept functional, analytics and performance cookies to access this content" [ref=f8e91] [cursor=pointer]
+            - blockquote [ref=f8e97]:
+              - paragraph [ref=f8e98]: At the centre of the brand identity, the team created a heartwarming symbol that captures the unbreakable bond between animals and humans.
+            - figure [ref=f8e100]:
+              - button "Please accept functional, analytics and performance cookies to access this content" [ref=f8e103] [cursor=pointer]
+            - figure [ref=f8e109]
+            - blockquote [ref=f8e113]:
+              - paragraph [ref=f8e114]: Pentagram was asked to create a brand that would represent Woodgreen in a clear and compelling way, and one that would inspire volunteers and staff to help effectively communicate the full range of Woodgreen’s services.
+            - generic [ref=f8e115]:
+              - figure [ref=f8e116]:
+                - button "Please accept functional, analytics and performance cookies to access this content" [ref=f8e119] [cursor=pointer]
+              - figure [ref=f8e124]
+              - figure [ref=f8e127]:
+                - button "Please accept functional, analytics and performance cookies to access this content" [ref=f8e130] [cursor=pointer]
+            - figure [ref=f8e136]:
+              - button "Please accept functional, analytics and performance cookies to access this content" [ref=f8e139] [cursor=pointer]
+            - blockquote [ref=f8e145]:
+              - paragraph [ref=f8e146]: This all combines to create a brand that will help Woodgreen clearly communicate its key values, of compassion towards animals and their humans and the societal benefits that this special relationship can bring.
+          - generic [ref=f8e148]:
+            - text: "Share:"
+            - button "Twitter" [ref=f8e149] [cursor=pointer]
+            - text: ","
+            - button "LinkedIn" [ref=f8e150] [cursor=pointer]
+            - text: ","
+            - link "Email" [ref=f8e151] [cursor=pointer]:
+              - /url: mailto:?Subject=Woodgreen&Body=https://pentagram.production.a17.io/work/woodgreen
+      - link "Next Project The Mellon Foundation Identity framework for the largest funder of the arts and humanities in the US. Education Arts & Culture Non-profits Brand Identity Brand Strategy" [ref=f8e153] [cursor=pointer]:
+        - /url: https://www.pentagram.com/work/the-mellon-foundation
+        - separator [ref=f8e154]
+        - text: Next Project
+        - generic [ref=f8e155]:
+          - generic [ref=f8e156]:
+            - heading "The Mellon Foundation" [level=2] [ref=f8e157]
+            - generic [ref=f8e159]:
+              - paragraph [ref=f8e160]: Identity framework for the largest funder of the arts and humanities in the US.
+              - generic [ref=f8e161]:
+                - generic [ref=f8e162]: Education
+                - generic [ref=f8e163]: Arts & Culture
+                - generic [ref=f8e164]: Non-profits
+                - generic [ref=f8e165]: Brand Identity
+                - generic [ref=f8e166]: Brand Strategy
+          - article [ref=f8e169]:
+            - generic [ref=f8e170]: Loading...
+    - generic [ref=f8e174]:
+      - generic [ref=f8e176]:
+        - generic [ref=f8e177]:
+          - generic [ref=f8e178]:
+            - heading "New Business Inquiries" [level=3] [ref=f8e180]
+            - generic [ref=f8e181]:
+              - generic [ref=f8e182]:
+                - generic [ref=f8e183]: London
+                - link "london@pentagram.com" [ref=f8e185] [cursor=pointer]:
+                  - /url: mailto:london@pentagram.com
+              - generic [ref=f8e186]:
+                - generic [ref=f8e187]: New York
+                - link "newyork@pentagram.com" [ref=f8e189] [cursor=pointer]:
+                  - /url: mailto:newyork@pentagram.com
+              - generic [ref=f8e190]:
+                - generic [ref=f8e191]: Austin
+                - link "austin@pentagram.com" [ref=f8e193] [cursor=pointer]:
+                  - /url: mailto:austin@pentagram.com
+              - generic [ref=f8e194]:
+                - generic [ref=f8e195]: Berlin
+                - link "info@pentagram.de" [ref=f8e197] [cursor=pointer]:
+                  - /url: mailto:info@pentagram.de
+          - generic [ref=f8e198]:
+            - heading "About" [level=3] [ref=f8e199]
+            - paragraph [ref=f8e202]: Pentagram is the world’s most acclaimed creative collective, where 23 partners work independently and collaboratively to shape the future of design. Guided by curiosity and intellect, we create work that redefines ideas, shifts perceptions, and leaves an imprint across disciplines and industries.
+        - generic [ref=f8e205]:
+          - generic [ref=f8e206]:
+            - heading "Footer navigation" [level=3] [ref=f8e207]
+            - list "Footer navigation" [ref=f8e208]:
+              - listitem [ref=f8e209]:
+                - link "Instagram" [ref=f8e210] [cursor=pointer]:
+                  - /url: https://www.instagram.com/pentagramdesign
+              - listitem [ref=f8e211]:
+                - link "LinkedIn" [ref=f8e212] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/pentagram
+              - listitem [ref=f8e213]:
+                - link "X" [ref=f8e214] [cursor=pointer]:
+                  - /url: https://twitter.com/pentagram
+              - listitem [ref=f8e215]:
+                - link "Facebook" [ref=f8e216] [cursor=pointer]:
+                  - /url: https://www.facebook.com/pentagramdesign/
+              - listitem [ref=f8e217]:
+                - button "Newsletter" [ref=f8e218] [cursor=pointer]
+              - listitem [ref=f8e219]:
+                - link "Careers" [ref=f8e220] [cursor=pointer]:
+                  - /url: /careers
+          - generic [ref=f8e221]:
+            - link "Privacy Policy" [ref=f8e222] [cursor=pointer]:
+              - /url: /privacypolicy
+            - button "Cookie Settings" [ref=f8e223] [cursor=pointer]
+            - generic [ref=f8e224]: © 1972 – 2026 Pentagram
+      - generic [ref=f8e226]:
+        - textbox "email" [ref=f8e227]:
+          - /placeholder: Add your email address
+        - button "Subscribe" [disabled] [ref=f8e228] [cursor=pointer]
+  - text: xlarge

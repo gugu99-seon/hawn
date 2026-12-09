@@ -1,0 +1,166 @@
+- generic [active] [ref=f10e1]:
+  - navigation [ref=f10e2]:
+    - generic [ref=f10e3]:
+      - button "Go to homepage" [ref=f10e4] [cursor=pointer]
+      - generic [ref=f10e8]:
+        - link "Home" [ref=f10e10] [cursor=pointer]:
+          - /url: /
+        - link "Services" [ref=f10e12] [cursor=pointer]:
+          - /url: /services
+        - generic [ref=f10e13]:
+          - link "Showcase" [ref=f10e14] [cursor=pointer]:
+            - /url: /showcase
+          - superscript: (28)
+        - link "People" [ref=f10e16] [cursor=pointer]:
+          - /url: /people
+        - generic [ref=f10e17]:
+          - link "Blog" [ref=f10e18] [cursor=pointer]:
+            - /url: /blog
+          - superscript: (30)
+        - link "Lab" [ref=f10e20] [cursor=pointer]:
+          - /url: /lab
+      - generic [ref=f10e21]:
+        - button "Turn music on" [ref=f10e22] [cursor=pointer]
+        - button "Contact Us" [ref=f10e30] [cursor=pointer]
+  - generic [ref=f10e31]:
+    - main [ref=f10e32]:
+      - generic [ref=f10e35]:
+        - generic [ref=f10e36]:
+          - link "All Projects" [ref=f10e37] [cursor=pointer]:
+            - /url: /showcase#list
+          - generic [ref=f10e41]:
+            - checkbox "Grid" [checked] [ref=f10e42] [cursor=pointer]
+            - checkbox [checked] [aria-hidden]
+            - checkbox "Rows" [ref=f10e48] [cursor=pointer]
+            - checkbox [aria-hidden]
+        - list [ref=f10e53]:
+          - listitem [ref=f10e54]:
+            - generic [ref=f10e55]: Client
+            - generic [ref=f10e57]:
+              - generic [ref=f10e58]:
+                - img "Speakeasy"
+              - generic [ref=f10e59]: Speakeasy
+          - listitem [ref=f10e60]:
+            - generic [ref=f10e61]: Year
+            - generic [ref=f10e62]: "2025"
+          - listitem [ref=f10e63]:
+            - generic [ref=f10e64]: Type
+            - paragraph [ref=f10e66]:
+              - generic [ref=f10e67]: Visual Branding
+              - generic [ref=f10e68]: Websites & Features
+          - listitem [ref=f10e69]:
+            - generic [ref=f10e70]: Link
+            - link "www.speakeasy.com" [ref=f10e72]:
+              - /url: https://www.speakeasy.com
+        - generic [ref=f10e76]:
+          - paragraph [ref=f10e77]: "Speakeasy builds tools devs love. The SDKs, the docs, the workflows: clean, fast, and obsessive about clarity. We wanted the brand to feel the same way."
+          - paragraph [ref=f10e78]: Their founding designer flew in from the UK and joined us on-site for two weeks of deep work in Argentina. It was all about fast alignment and faster decisions.
+          - paragraph [ref=f10e79]: "We crafted a fresh, minimalistic visual identity, one built to scale with the product, not just sit on top of it. Every element was designed with engineers in mind: modular, precise, and designed to enhance the overall product experience."
+          - paragraph [ref=f10e80]: "From strategy to system to site, we focused on long-term impact: a brand that speaks to technical audiences today, and keeps pace with where Speakeasy’s headed next."
+        - generic [ref=f10e81]:
+          - heading "More Projects" [level=4] [ref=f10e82]
+          - list [ref=f10e83]:
+            - 'link "View MrBeast: Built to Handle the Beast" [ref=f10e84] [cursor=pointer]':
+              - /url: /showcase/mrbeast-built-to-handle-the-beast
+              - generic [ref=f10e85]:
+                - generic [ref=f10e86]:
+                  - img "Client logo"
+                - 'generic "MrBeast: Built to Handle the Beast" [ref=f10e87]'
+            - 'link "View World Labs: A New Dimension of AI" [ref=f10e90] [cursor=pointer]':
+              - /url: /showcase/world-labs
+              - generic [ref=f10e91]:
+                - generic [ref=f10e92]:
+                  - img "Client logo"
+                - 'generic "World Labs: A New Dimension of AI" [ref=f10e93]'
+    - contentinfo [ref=f10e128]:
+      - img "basement.studio" [ref=f10e130]
+      - generic [ref=f10e139]:
+        - list [ref=f10e140]:
+          - listitem [ref=f10e141]:
+            - link "Home" [ref=f10e142] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f10e144]:
+            - link "Services" [ref=f10e145] [cursor=pointer]:
+              - /url: /services
+          - listitem [ref=f10e147]:
+            - link "Showcase (28)" [ref=f10e148] [cursor=pointer]:
+              - /url: /showcase
+              - generic [ref=f10e149]: Showcase
+              - superscript [ref=f10e150]:
+                - generic [ref=f10e151]: (28)
+          - listitem [ref=f10e152]:
+            - link "People" [ref=f10e153] [cursor=pointer]:
+              - /url: /people
+          - listitem [ref=f10e155]:
+            - link "Blog (30)" [ref=f10e156] [cursor=pointer]:
+              - /url: /blog
+              - generic [ref=f10e157]: Blog
+              - superscript [ref=f10e158]:
+                - generic [ref=f10e159]: (30)
+          - listitem [ref=f10e160]:
+            - link "Lab" [ref=f10e161] [cursor=pointer]:
+              - /url: /lab
+          - listitem [ref=f10e163]:
+            - link "Ventures (opens in a new tab)" [ref=f10e164]:
+              - /url: https://basement.ventures/
+              - generic [ref=f10e165]: Ventures
+          - listitem [ref=f10e168]:
+            - button "Contact Us" [ref=f10e169] [cursor=pointer]
+        - generic [ref=f10e171]:
+          - paragraph [ref=f10e173]: Ready to tap into the basement vibe? Sign up for our newsletter and stay plugged into all the cool stuff we’re cooking up.
+          - generic [ref=f10e174]:
+            - textbox "Enter your Email" [ref=f10e175]
+            - button "Roll Me In" [disabled] [ref=f10e176]
+        - generic [ref=f10e181]:
+          - generic [ref=f10e182]:
+            - link "X (Twitter)" [ref=f10e183]:
+              - /url: https://x.com/basementstudio
+              - generic [aria-hidden] [ref=f10e184]: 𝕏
+            - generic [aria-hidden] [ref=f10e185]: ","
+            - link "Instagram" [ref=f10e186]:
+              - /url: https://www.instagram.com/basementdotstudio
+            - generic [aria-hidden] [ref=f10e188]: ","
+            - link "GitHub" [ref=f10e189]:
+              - /url: https://github.com/basementstudio
+            - generic [aria-hidden] [ref=f10e191]: ","
+            - link "LinkedIn" [ref=f10e192]:
+              - /url: https://www.linkedin.com/company/basementstudio
+          - paragraph [ref=f10e194]: © basement.studio LLC 2026 all rights reserved
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - group "CONTACT US"
+              - group "close":
+                - generic:
+                  - button "close"
+              - generic:
+                - generic:
+                  - textbox "NAME"
+                  - textbox "COMPANY"
+                - generic:
+                  - textbox "EMAIL"
+                  - textbox "BUDGET (OPTIONAL)"
+                - textbox "MESSAGE"
+              - generic:
+                - button "SEND MESSAGE →"
+            - generic:
+              - generic:
+                - link "X (Twitter)":
+                  - /url: https://x.com/basementstudio
+                - generic: ","
+                - link "Instagram":
+                  - /url: https://www.instagram.com/basementdotstudio
+                - generic: ","
+                - link "GitHub":
+                  - /url: https://github.com/basementstudio
+              - link "(hello@basement.studio)":
+                - /url: mailto:hello@basement.studio
+  - navigation "Site mode":
+    - generic [ref=f10e195]:
+      - generic [ref=f10e196]: Human
+      - link "Machine" [ref=f10e197] [cursor=pointer]:
+        - /url: /ai/showcase/speakeasy-on-site-on-point-built-to-scale
+  - alert [ref=f10e198]

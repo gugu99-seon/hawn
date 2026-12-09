@@ -1,0 +1,232 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#page-wrapper"
+  - generic [ref=e4]:
+    - banner [ref=e5]:
+      - generic [ref=e6]:
+        - link "Ragged Edge Homepage" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - dialog [aria-hidden] [ref=e10]:
+          - navigation [ref=e11]:
+            - menubar [ref=e12]:
+              - listitem [ref=e13]:
+                - link [ref=e14] [cursor=pointer]:
+                  - /url: https://raggededge.com/
+                  - text: Home
+              - listitem [ref=e15]:
+                - link [ref=e16] [cursor=pointer]:
+                  - /url: https://raggededge.com/partnerships
+                  - text: Partnerships
+              - listitem [ref=e17]:
+                - link [ref=e18] [cursor=pointer]:
+                  - /url: https://raggededge.com/approach
+                  - text: Approach
+              - listitem [ref=e19]:
+                - link [ref=e20] [cursor=pointer]:
+                  - /url: https://raggededge.com/happenings
+                  - text: Happenings
+              - listitem [ref=e21]:
+                - link [ref=e22] [cursor=pointer]:
+                  - /url: https://raggededge.com/join
+                  - text: Join
+              - listitem [ref=e23]:
+                - link [ref=e24] [cursor=pointer]:
+                  - /url: https://raggededge.com/contact
+                  - text: Contact
+    - main [ref=e26]:
+      - generic [ref=e28]:
+        - heading "Omlet" [level=2] [ref=e30]
+        - heading "Omlet committed to questioning everything. With a rebrand to help them grow internationally." [level=1] [ref=e34]
+      - generic [ref=e38]:
+        - list [aria-hidden] [ref=e39]:
+          - listitem [ref=e40]
+          - listitem [ref=e41]
+          - listitem [ref=e42]
+          - listitem [ref=e43]
+          - listitem [ref=e44]
+        - button "Show Chapters" [ref=e45] [cursor=pointer]:
+          - generic: Chapters
+      - link:
+        - /url: "#"
+      - generic [ref=e50]:
+        - paragraph [ref=e51]: “Can a chicken be a pet?” The product-designer founders at Omlet asked a simple question at the start of their journey. Their answer was the Eglu Cube, a totally new kind of chicken coop that makes chicken-keeping a breeze. When they came to us they’d sold 150,000 worldwide and built a passionate community of chicken-keepers along the way.
+        - paragraph [ref=e52]: With a growing range of products and new investment, the rebrand set out to help Omlet expand globally in the remarkably competitive $250+ billion pet care sector.
+      - generic [ref=e55]:
+        - heading "Overview" [level=5] [ref=e58]
+        - generic [ref=e60]:
+          - generic [ref=e61]:
+            - heading "The partnership" [level=5] [ref=e63]
+            - paragraph [ref=e66]: A full rebrand that puts Omlet’s questioning nature at the heart of the business. And a collaboration with the in-house team to bring it to life.
+          - generic [ref=e68]:
+            - generic [ref=e69]: 30%
+            - generic [ref=e73]: Increase in ad click-through rates in the first 12 months. Alongside an 87% increase in social engagement.
+      - link:
+        - /url: "#"
+      - generic [ref=e81]:
+        - heading "Define" [level=2] [ref=e83]
+        - paragraph [ref=e86]: In a category with little real innovation, Omlet asks different questions to find different answers. Working with the founding team, and building commitment throughout the business, we distilled Omlet’s questioning nature into a single, scalable idea. Pet keeping opens up a World Of Wonder.
+      - link:
+        - /url: "#"
+      - generic [ref=e93]:
+        - heading "Create" [level=2] [ref=e95]
+        - paragraph [ref=e98]: The World Of Wonder comes to life in an identity born from the brand’s own product design principles. A start from scratch approach, a pleasing tactility, and a playful irreverence.
+      - generic [ref=e113]:
+        - heading "Logo" [level=5] [ref=e116]
+        - paragraph [ref=e122]: The redrawn wordmark evokes the same joy felt in Omlet’s products. Is it an ‘O?’ Or is it an egg?
+      - generic [ref=e139]:
+        - heading "Illustrations" [level=5] [ref=e142]
+        - paragraph [ref=e148]: The tactile illustrations form the beating heart of the identity. From animated stories to individual icons, each one embraces the humour and imperfection of interacting with our pets. Together they make up the Curious Collective.
+      - generic [ref=e176]:
+        - heading "Verbal identity" [level=5] [ref=e179]
+        - paragraph [ref=e185]: Grounded in the thoughts that inspired real products, Omlet’s brand voice brings you into their ingenious thinking and encourages you to look deeper at your own animal.
+      - link:
+        - /url: "#"
+      - generic [ref=e217]:
+        - heading "Commit" [level=2] [ref=e219]
+        - paragraph [ref=e222]: The Omlet team is as creative as you’d expect. Our collaboration came to life across digital, packaging, and comms.
+      - generic [ref=e225]:
+        - generic [ref=e226]: “
+        - generic [ref=e228]:
+          - blockquote [ref=e230]: The team loves working with the brand. The system has proved to be endlessly inspiring, flexing effortlessly between campaigns, channels and platforms where it consistently delivers. And like an athlete who improves with training, the brand feels like it's getting better the more we use it.
+          - generic [ref=e231]:
+            - text: Johannes Paul
+            - generic [ref=e232]: Co-founder, Omlet
+        - generic [ref=e233]: ”
+      - link:
+        - /url: "#"
+      - generic [ref=e256]:
+        - heading "The different reality" [level=2] [ref=e258]
+        - paragraph [ref=e261]: The launch of the new brand began a new era for Omlet. Social engagement, ad click-throughs, and add-to-cart rates went up by 87%, 30%, and 44% in the first year. Sales of the Eglu have now topped 200k and continue to grow, particularly in the US. And just as importantly, the in-house team has wholly embraced the new identity. The playful roll out of the brand has the same surprising and delightful energy as pet ownership.
+      - generic [ref=e264]:
+        - generic [ref=e265]: “
+        - generic [ref=e267]:
+          - blockquote [ref=e269]: What first sold us on Ragged Edge was their passion. And then we watched as they poured themselves into this process, creating something that is truly a reflection of us. Merch drops don’t even make it onto the website before the team snaffles them up, which I think is probably the highest form of compliment you can get.
+          - generic [ref=e270]:
+            - text: Johannes Paul
+            - generic [ref=e271]: Co-Founder, Omlet
+        - generic [ref=e272]: ”
+      - generic [ref=e276]:
+        - heading "Questions and answers" [level=5] [ref=e279]
+        - generic [ref=e284]:
+          - paragraph [ref=e285]: Thanks to Johannes, Will, Simon, Jim, Sam, Chloe, Lauren, Shannon, Charlotte, Katy, Linnea, Élodie, Alice and the rest of the Omlet team for their trust and collaboration.
+          - paragraph [ref=e286]:
+            - text: Thanks to
+            - link "Holly Szcypka" [ref=e287] [cursor=pointer]:
+              - /url: https://www.instagram.com/holly.obj/
+            - text: for our Curious Collective illustrations, and
+            - link "Adam Garbutt" [ref=e288] [cursor=pointer]:
+              - /url: https://www.instagram.com/a_garbutt/
+            - text: who brought them to life.
+      - generic [ref=e291]:
+        - heading "Industry recognition for the Omlet rebrand" [level=3] [ref=e295]
+        - generic [ref=e296]:
+          - generic [ref=e298]:
+            - generic [ref=e299]:
+              - heading "Creative Review" [level=4] [ref=e300]
+              - paragraph [ref=e303]: Brand IdentityRebrandHonourable Mention
+            - generic [ref=e304]: "2024"
+          - generic [ref=e306]:
+            - generic [ref=e307]:
+              - heading "Art Directors Club" [level=4] [ref=e308]
+              - paragraph [ref=e311]: 103rd Annual AwardsMerit
+            - generic [ref=e312]: "2023"
+          - generic [ref=e314]:
+            - generic [ref=e315]:
+              - heading "Brand New" [level=4] [ref=e316]
+              - paragraph [ref=e319]: Review of 2023The BestNumber 4
+            - generic [ref=e320]: "2023"
+      - generic [ref=e323]:
+        - heading "This is not the end" [level=2] [ref=e325]
+        - generic [ref=e326]: Just the edge
+      - link "All partnerships" [ref=e334] [cursor=pointer]:
+        - /url: https://raggededge.com/partnerships/everything
+    - contentinfo [ref=e335]:
+      - generic [ref=e338]:
+        - heading "From the edge to your inbox" [level=2] [ref=e342]
+        - generic [ref=e347]:
+          - generic [ref=e351]:
+            - generic [ref=e352]: Your email address *
+            - textbox "Your email address" [ref=e354]
+          - button "Sign up" [ref=e356] [cursor=pointer]
+        - paragraph [ref=e357]:
+          - text: We’ll never share your details anywhere else.
+          - generic [ref=e358]:
+            - text: This site is protected by reCAPTCHA and the Google
+            - link "Privacy Policy" [ref=e359] [cursor=pointer]:
+              - /url: https://policies.google.com/privacy
+            - text: and
+            - link "Terms of Service" [ref=e360] [cursor=pointer]:
+              - /url: https://policies.google.com/terms
+            - text: apply.
+      - generic [ref=e363]:
+        - generic [ref=e365]:
+          - heading "Time to commit?" [level=6] [ref=e369]
+          - list [ref=e370]:
+            - listitem [ref=e371]:
+              - generic [ref=e372]: New business
+              - link "workwithus@raggededge.com" [ref=e374] [cursor=pointer]:
+                - /url: mailto:workwithus@raggededge.com
+              - button "Copy" [ref=e376] [cursor=pointer]
+            - listitem [ref=e377]:
+              - generic [ref=e378]: Find us
+              - link "The Bindery, 51–53 Hatton Garden, London EC1N 8HN" [ref=e380] [cursor=pointer]:
+                - /url: https://www.google.co.uk/maps/place/Ragged+Edge/@51.5238633,-0.1117664,17z/data=!3m1!4b1!4m2!3m1!1s0x487604cc8b5f97bf:0x9e5b9e17e0ab029c?shorturl=1
+              - button "Copy" [ref=e382] [cursor=pointer]
+            - listitem [ref=e383]:
+              - generic [ref=e384]: Call us
+              - link "+44(0) 20 7836 4881" [ref=e386] [cursor=pointer]:
+                - /url: tel:+442078364881
+              - button "Copy" [ref=e388] [cursor=pointer]
+            - listitem [ref=e389]:
+              - generic [ref=e390]: Email us
+              - link "hello@raggededge.com" [ref=e392] [cursor=pointer]:
+                - /url: mailto:hello@raggededge.com
+              - button "Copy" [ref=e394] [cursor=pointer]
+        - link [ref=e398] [cursor=pointer]:
+          - /url: https://raggededge.com/b-corp
+        - generic [ref=e402]:
+          - list [ref=e403]:
+            - listitem [ref=e404]:
+              - link "Join" [ref=e405] [cursor=pointer]:
+                - /url: https://raggededge.com/join
+          - list [ref=e406]:
+            - listitem [ref=e407]:
+              - link "Instagram" [ref=e408] [cursor=pointer]:
+                - /url: https://www.instagram.com/ragged_edge/
+            - listitem [ref=e409]:
+              - link "LinkedIn" [ref=e410] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/ragged-edge-design
+      - generic [ref=e412]:
+        - generic [ref=e413]:
+          - list [ref=e415]:
+            - listitem [ref=e416]:
+              - link "Home" [ref=e417] [cursor=pointer]:
+                - /url: https://raggededge.com/
+            - listitem [ref=e418]:
+              - link "Partnerships" [ref=e419] [cursor=pointer]:
+                - /url: https://raggededge.com/partnerships
+            - listitem [ref=e420]:
+              - link "Approach" [ref=e421] [cursor=pointer]:
+                - /url: https://raggededge.com/approach
+            - listitem [ref=e422]:
+              - link "Happenings" [ref=e423] [cursor=pointer]:
+                - /url: https://raggededge.com/happenings
+            - listitem [ref=e424]:
+              - link "Join" [ref=e425] [cursor=pointer]:
+                - /url: https://raggededge.com/join
+            - listitem [ref=e426]:
+              - link "Contact" [ref=e427] [cursor=pointer]:
+                - /url: https://raggededge.com/contact
+          - list [ref=e429]:
+            - listitem [ref=e430]:
+              - link "Planet" [ref=e431] [cursor=pointer]:
+                - /url: https://raggededge.com/planet
+            - listitem [ref=e432]:
+              - link "B Corp" [ref=e433] [cursor=pointer]:
+                - /url: https://raggededge.com/b-corp
+            - listitem [ref=e434]:
+              - link "Privacy Policy" [ref=e435] [cursor=pointer]:
+                - /url: https://raggededge.com/privacy
+            - listitem [ref=e436]:
+              - button "Cookies" [ref=e437] [cursor=pointer]
+        - generic [ref=e438]: © Ragged Edge 2026
