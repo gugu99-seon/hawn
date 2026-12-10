@@ -1,0 +1,1061 @@
+- generic [active] [ref=f7e1]:
+  - generic:
+    - navigation [ref=f7e3]:
+      - generic [ref=f7e4]:
+        - link "Work" [ref=f7e5] [cursor=pointer]:
+          - /url: /work
+        - button "Services" [ref=f7e7] [cursor=pointer]
+        - link "Careers" [ref=f7e11] [cursor=pointer]:
+          - /url: /careers
+        - link "Start a project" [ref=f7e13] [cursor=pointer]:
+          - /url: /contact
+    - link "Thought leadership 07.12.26 Nobody invented the apple." [ref=f7e17] [cursor=pointer]:
+      - /url: /news/nobody-invented-the-apple
+      - generic [ref=f7e18]:
+        - generic [ref=f7e21]:
+          - generic [ref=f7e22]: Thought leadership
+          - generic [ref=f7e24]: 07.12.26
+        - paragraph [ref=f7e27]: Nobody invented the apple.
+    - link [ref=f7e29] [cursor=pointer]:
+      - /url: /
+      - img "HOW+HOW logo" [ref=f7e30]
+  - main [ref=f7e35]:
+    - generic [ref=f7e37]:
+      - heading "Bristol Dockyards" [level=1] [ref=f7e38]
+      - paragraph [ref=f7e39]: Built different. How the Bristol Dockyards returned the SS Great Britain to the radical heart of its city.
+      - region "video player" [ref=f7e44]
+      - generic [ref=f7e48]:
+        - heading "What’s the truth?" [level=2] [ref=f7e49]
+        - paragraph [ref=f7e50]: In the face of dwindling ticket sales, an aging audience and increased scrutiny over the region’s cultural integrity, even Bristol’s historic SS Great Britain was struggling to keep the experience afloat.
+        - paragraph
+        - heading "How’d we turn it up?" [level=2] [ref=f7e51]
+        - paragraph [ref=f7e52]: We built different, and we built out. Expanding the Bristol Dockyards into a reinvigorated cultural experience that reflects the centuries of radical thinking and world-changing ideas its city is famous for.
+      - generic [ref=f7e53]:
+        - heading "We went all in on" [level=2] [ref=f7e54]
+        - generic [ref=f7e55]:
+          - link "Brand Strategy" [ref=f7e56] [cursor=pointer]:
+            - /url: /strategy
+          - link "Naming" [ref=f7e60] [cursor=pointer]:
+            - /url: /branding-handbook/verbal-identity/brand-naming
+          - link "Visual Identity" [ref=f7e64] [cursor=pointer]:
+            - /url: /branding-handbook/visual-identity
+          - link "Verbal Identity" [ref=f7e68] [cursor=pointer]:
+            - /url: /branding-handbook/verbal-identity
+          - link "Website Design" [ref=f7e72] [cursor=pointer]:
+            - /url: /digital
+          - link "Website Development" [ref=f7e76] [cursor=pointer]:
+            - /url: /digital
+          - link "Campaign" [ref=f7e80] [cursor=pointer]:
+            - /url: /branding-handbook/brand-experience/brand-campaign
+        - generic [ref=f7e84]:
+          - link "bristoldockyards.org" [ref=f7e85] [cursor=pointer]:
+            - /url: https://www.bristoldockyards.org/
+          - link "Press Pack" [ref=f7e91] [cursor=pointer]:
+            - /url: mailto:hello@how.studio
+        - generic [ref=f7e96]:
+          - generic [ref=f7e97]: Online conversion more than tripled
+          - generic [ref=f7e98]: Engagement nearly doubled to 54%
+          - generic [ref=f7e99]: Online bookings jumped to 48%
+    - img "Bristol Dockyards manifesto on olive green background" [ref=f7e103]
+    - generic [ref=f7e105]:
+      - img "Bristol Dockyards poster on the side of a building" [ref=f7e107]
+      - img "Bristol Dockyards painted mural on the side of a building - Welcome to Great Bristol" [ref=f7e109]
+    - region "video player" [ref=f7e116]
+    - generic [ref=f7e121]:
+      - region "video player" [ref=f7e126]
+      - generic [ref=f7e130]:
+        - button [ref=f7e131] [cursor=pointer]:
+          - heading "Naming" [level=2] [ref=f7e134]
+        - generic [ref=f7e138]:
+          - paragraph [ref=f7e140]: The new Bristol Dockyards name drops a postcode-sized pin on the map, and gives three central sub-experiences—The Being Brunel Museum, the Brunel Institute’s maritime archive and the ship itself—space to finally sell themselves.
+          - img "Pink poster with Bristol Dockyards logo at the bottom" [ref=f7e143]
+    - generic [ref=f7e145]:
+      - region "video player" [ref=f7e150]
+      - img "Cobble stone with BD for Bristol Dockyards on one of them in pink" [ref=f7e155]
+    - region "video player" [ref=f7e162]
+    - generic [ref=f7e167]:
+      - region "video player" [ref=f7e172]
+      - generic [ref=f7e176]:
+        - button [ref=f7e177] [cursor=pointer]:
+          - heading "Collage" [level=2] [ref=f7e180]
+        - generic [ref=f7e184]:
+          - paragraph [ref=f7e186]: A central collage system chronicles two centuries of history without gathering dust. It merges timelines, textures, typography and Dockyard trinkets in a tactile visual unmistakable across the Avon.
+          - img "Image of collage made by HOW+HOW for SS Great Britain" [ref=f7e189]
+    - img "poster of different print applications for Bristol Dockyards by HOW+HOW" [ref=f7e193]
+    - generic [ref=f7e195]:
+      - region "video player" [ref=f7e200]
+      - img "Signage for Bristol Dockyards outside" [ref=f7e205]
+    - img "Large out of home poster for Bristol Dockyards" [ref=f7e209]
+    - generic [ref=f7e211]:
+      - region "video player" [ref=f7e216]
+      - region "video player" [ref=f7e224]
+    - img "Image showing print brochure collage on a chair for Bristol Dockyards by HOW+HOW" [ref=f7e231]
+    - generic [ref=f7e233]:
+      - img "Wrist band tickets for Bristol Dockyards by HOW+HOW" [ref=f7e235]
+      - generic [ref=f7e236]:
+        - button [ref=f7e237] [cursor=pointer]:
+          - heading "Colour" [level=2] [ref=f7e240]
+        - generic [ref=f7e244]:
+          - paragraph [ref=f7e246]: A pink stolen from Cliftonwood’s terraces defies every other black and blue nautical-related brand. Complemented by a palette of bright yellows, greens and oranges, it feels at home with a city that’s still raving come opening time.
+          - 'img "Bristol Dockyards colour palette: Cliftonwood pink with bright yellows, greens and oranges" [ref=f7e249]'
+    - generic [ref=f7e251]:
+      - img "Image to tote bag in white with Bristol Dockyards logo in dark brown" [ref=f7e253]
+      - img "Skinny poster in pink showing Bristol Dockyards signage by HOW+HOW" [ref=f7e255]
+    - img "Print showcase of Bristol Dockyards by HOW+HOW" [ref=f7e259]
+    - generic [ref=f7e261]:
+      - region "video player" [ref=f7e266]
+      - img "Image of woman holding Bristol Dockyards brochure by HOW+HOW" [ref=f7e271]
+    - region "video player" [ref=f7e278]
+    - generic [ref=f7e283]:
+      - img "Poster reading Ideas That Change The World for Bristol Dockyards by HOW+HOW" [ref=f7e285]
+      - generic [ref=f7e286]:
+        - button [ref=f7e287] [cursor=pointer]:
+          - heading "Voice" [level=2] [ref=f7e290]
+        - generic [ref=f7e294]:
+          - paragraph [ref=f7e296]: Tonally, the voice also reflects a city that speaks up for itself. Deeper. Vaster. Braver. It doesn’t imitate Bristol or fleece off its accent, it channels its attitude into every word.
+          - img "Poster reading Deeper Vaster Braver for Bristol Dockyards by HOW+HOW" [ref=f7e299]
+    - region "video player" [ref=f7e306]
+    - generic [ref=f7e311]:
+      - region "video player" [ref=f7e316]
+      - region "video player" [ref=f7e324]
+    - img "image of Bristol Dockyards from the other side of the water" [ref=f7e331]
+    - generic [ref=f7e333]:
+      - generic [ref=f7e334]:
+        - blockquote [ref=f7e335]:
+          - paragraph [ref=f7e336]: "\"HOW+HOW helped us shape a new brand identity and digital platform, and did it at pace! They were selected because we wanted something that felt different for the sector, connected to Bristol’s creative energy, and genuinely true to SS Great Britain and our story."
+          - paragraph [ref=f7e337]: "\"The result feels fresh, flexible and full of life, while still being respectful of our heritage and wider global significance. It’s a joy to use. Because it's so rooted in meaning and storytelling, buy-in from across the organisation was easy to find. It truly feels like a brand that belongs in Bristol and reflects the energy and creativity of the city.\""
+        - generic [ref=f7e338]: Beth Meade, Marketing + Experience Director, Bristol Dockyards
+      - region "video player" [ref=f7e343]
+    - img "Three Bristol Dockyards flags flying at the site" [ref=f7e350]
+    - generic [ref=f7e353]:
+      - generic [ref=f7e354]:
+        - link "Press Feature 12.07.26 Communication Arts | Bristol Dockyards Communication Arts Logo" [ref=f7e355] [cursor=pointer]:
+          - /url: https://www.commarts.com/exhibit/bristol-dockyards-identity-and-environmental-graphics
+          - generic [ref=f7e356]:
+            - generic [ref=f7e359]:
+              - generic [ref=f7e360]: Press Feature
+              - generic [ref=f7e362]: 12.07.26
+            - paragraph [ref=f7e365]: Communication Arts | Bristol Dockyards
+          - img "Communication Arts Logo" [ref=f7e372]
+        - link "Press Feature 11.06.26 The Guardian | Bristol Dockyards the guardian logo in black" [ref=f7e373] [cursor=pointer]:
+          - /url: https://www.theguardian.com/uk-news/2026/jun/11/ss-great-britain-maritime-landmark-rebrand-bristol-dockyards
+          - generic [ref=f7e374]:
+            - generic [ref=f7e377]:
+              - generic [ref=f7e378]: Press Feature
+              - generic [ref=f7e380]: 11.06.26
+            - paragraph [ref=f7e383]: The Guardian | Bristol Dockyards
+          - img "the guardian logo in black" [ref=f7e390]
+        - link "TV Feature 12.06.26 ITV West | Bristol Dockyards itv west logo in black" [ref=f7e391] [cursor=pointer]:
+          - /url: https://www.itv.com/news/westcountry/2026-06-12/historic-landmark-site-to-be-renamed-in-rebrand-project
+          - generic [ref=f7e392]:
+            - generic [ref=f7e395]:
+              - generic [ref=f7e396]: TV Feature
+              - generic [ref=f7e398]: 12.06.26
+            - paragraph [ref=f7e401]: ITV West | Bristol Dockyards
+          - img "itv west logo in black" [ref=f7e408]
+        - link "Press Feature 23.06.26 BP&O | Bristol Dockyards BP&O logo in black" [ref=f7e409] [cursor=pointer]:
+          - /url: https://bpando.org/2026/06/23/how-and-how-bristol-dockyards-collage-brand-identity/
+          - generic [ref=f7e410]:
+            - generic [ref=f7e413]:
+              - generic [ref=f7e414]: Press Feature
+              - generic [ref=f7e416]: 23.06.26
+            - paragraph [ref=f7e419]: BP&O | Bristol Dockyards
+          - img "BP&O logo in black" [ref=f7e426]
+        - link "Press Feature 24.06.26 It's Nice That | Bristol Dockyards its nice that logo in black" [ref=f7e427] [cursor=pointer]:
+          - /url: https://www.itsnicethat.com/articles/how-and-how-bristol-dockyards-branding-project-240626
+          - generic [ref=f7e428]:
+            - generic [ref=f7e431]:
+              - generic [ref=f7e432]: Press Feature
+              - generic [ref=f7e434]: 24.06.26
+            - paragraph [ref=f7e437]: It's Nice That | Bristol Dockyards
+          - img "its nice that logo in black" [ref=f7e444]
+        - link "Press Feature 11.06.26 The Telegraph | Bristol Dockyards the telegraph logo in black" [ref=f7e445] [cursor=pointer]:
+          - /url: https://www.telegraph.co.uk/news/2026/06/11/great-britain-dropped-from-shipyard-museums-name/
+          - generic [ref=f7e446]:
+            - generic [ref=f7e449]:
+              - generic [ref=f7e450]: Press Feature
+              - generic [ref=f7e452]: 11.06.26
+            - paragraph [ref=f7e455]: The Telegraph | Bristol Dockyards
+          - img "the telegraph logo in black" [ref=f7e462]
+        - link "Press Feature 18.06.26 Creative Review | Bristol Dockyards creative review logo in black" [ref=f7e463] [cursor=pointer]:
+          - /url: https://www.creativereview.co.uk/how-and-how-bristol-dockyards-rebrand/
+          - generic [ref=f7e464]:
+            - generic [ref=f7e467]:
+              - generic [ref=f7e468]: Press Feature
+              - generic [ref=f7e470]: 18.06.26
+            - paragraph [ref=f7e473]: Creative Review | Bristol Dockyards
+          - img "creative review logo in black" [ref=f7e480]
+        - link "Press Feature 09.07.26 The Times | Bristol Dockyards the times logo in black" [ref=f7e481] [cursor=pointer]:
+          - /url: https://www.thetimes.com/culture/art/article/ss-great-britain-steamship-isambard-kingdom-brunel-history-bristol-7qnz296fr
+          - generic [ref=f7e482]:
+            - generic [ref=f7e485]:
+              - generic [ref=f7e486]: Press Feature
+              - generic [ref=f7e488]: 09.07.26
+            - paragraph [ref=f7e491]: The Times | Bristol Dockyards
+          - img "the times logo in black" [ref=f7e498]
+        - link "Press Feature 21.06.26 Design Week | Bristol Dockyards design week logo in black" [ref=f7e499] [cursor=pointer]:
+          - /url: https://www.designweek.co.uk/howhow-injects-radical-bristol-spirit-into-bristol-dockyards-rebrand/
+          - generic [ref=f7e500]:
+            - generic [ref=f7e503]:
+              - generic [ref=f7e504]: Press Feature
+              - generic [ref=f7e506]: 21.06.26
+            - paragraph [ref=f7e509]: Design Week | Bristol Dockyards
+          - img "design week logo in black" [ref=f7e516]
+        - link "Press Feature 23.06.26 Brand New | Bristol Dockyards Brand New logo in black" [ref=f7e517] [cursor=pointer]:
+          - /url: https://www.underconsideration.com/brandnew/archives/new_name_logo_and_identity_for_bristol_dockyards_by_howhow.php
+          - generic [ref=f7e518]:
+            - generic [ref=f7e521]:
+              - generic [ref=f7e522]: Press Feature
+              - generic [ref=f7e524]: 23.06.26
+            - paragraph [ref=f7e527]: Brand New | Bristol Dockyards
+          - img "Brand New logo in black" [ref=f7e534]
+        - link "Press Feature 18.06.26 Creative Bloq | Bristol Dockyards Creative bloq logo in black" [ref=f7e535] [cursor=pointer]:
+          - /url: https://www.creativebloq.com/design/branding/bristols-most-famous-ship-gets-a-glow-up
+          - generic [ref=f7e536]:
+            - generic [ref=f7e539]:
+              - generic [ref=f7e540]: Press Feature
+              - generic [ref=f7e542]: 18.06.26
+            - paragraph [ref=f7e545]: Creative Bloq | Bristol Dockyards
+          - img "Creative bloq logo in black" [ref=f7e552]
+        - link "Press Feature 18.06.26 Creative Boom | Bristol Dockyards Creative Boom logo in black" [ref=f7e553] [cursor=pointer]:
+          - /url: https://www.creativeboom.com/news/howhow-gives-bristols-most-radical-icon-a-brand-to-match-with-a-new-identity-for-the-bristol-dockyards/
+          - generic [ref=f7e554]:
+            - generic [ref=f7e557]:
+              - generic [ref=f7e558]: Press Feature
+              - generic [ref=f7e560]: 18.06.26
+            - paragraph [ref=f7e563]: Creative Boom | Bristol Dockyards
+          - img "Creative Boom logo in black" [ref=f7e570]
+        - link "Press Feature 25.06.26 Brrranding | Bristol Dockyards Brrranding Logo in black" [ref=f7e571] [cursor=pointer]:
+          - /url: https://www.brrranding.com/blog/bristol-dockyards
+          - generic [ref=f7e572]:
+            - generic [ref=f7e575]:
+              - generic [ref=f7e576]: Press Feature
+              - generic [ref=f7e578]: 25.06.26
+            - paragraph [ref=f7e581]: Brrranding | Bristol Dockyards
+          - img "Brrranding Logo in black" [ref=f7e588]
+        - link "Press Feature 15.06.26 Bristol 24/7 | Bristol Dockyards bristol 24/7 logo in black" [ref=f7e589] [cursor=pointer]:
+          - /url: https://www.bristol247.com/news-and-features/news/ss-great-britain-site-becomes-bristol-dockyards/
+          - generic [ref=f7e590]:
+            - generic [ref=f7e593]:
+              - generic [ref=f7e594]: Press Feature
+              - generic [ref=f7e596]: 15.06.26
+            - paragraph [ref=f7e599]: Bristol 24/7 | Bristol Dockyards
+          - img "bristol 24/7 logo in black" [ref=f7e606]
+        - link "Press Feature 25.06.26 Mindsparkle Mag | Bristol Dockyards Mindsparkle Magazine Logo" [ref=f7e607] [cursor=pointer]:
+          - /url: https://mindsparklemag.com/designs/bristol-dockyards
+          - generic [ref=f7e608]:
+            - generic [ref=f7e611]:
+              - generic [ref=f7e612]: Press Feature
+              - generic [ref=f7e614]: 25.06.26
+            - paragraph [ref=f7e617]: Mindsparkle Mag | Bristol Dockyards
+          - img "Mindsparkle Magazine Logo" [ref=f7e624]
+        - link "Press Feature 22.06.26 Visit Bristol | Bristol Dockyards Visit Bristol logo" [ref=f7e625] [cursor=pointer]:
+          - /url: https://www.visitbristol.info/news/bristol-dockyards-unveiled-as-ss-great-britain-site-begins-exciting-new-chapter
+          - generic [ref=f7e626]:
+            - generic [ref=f7e629]:
+              - generic [ref=f7e630]: Press Feature
+              - generic [ref=f7e632]: 22.06.26
+            - paragraph [ref=f7e635]: Visit Bristol | Bristol Dockyards
+          - img "Visit Bristol logo" [ref=f7e642]
+        - link "Press Feature 24.06.26 We & The Color | Bristol Dockyards We & The Color logo in black" [ref=f7e643] [cursor=pointer]:
+          - /url: https://weandthecolor.com/what-makes-the-bristol-dockyards-rebrand-by-howhow-actually-work/210318
+          - generic [ref=f7e644]:
+            - generic [ref=f7e647]:
+              - generic [ref=f7e648]: Press Feature
+              - generic [ref=f7e650]: 24.06.26
+            - paragraph [ref=f7e653]: We & The Color | Bristol Dockyards
+          - img "We & The Color logo in black" [ref=f7e660]
+        - link "Press Feature 23.06.26 Inspiration Grid | Bristol Dockyards inspiration grid logo in black" [ref=f7e661] [cursor=pointer]:
+          - /url: https://theinspirationgrid.com/bristol-dockyards-howhow-turns-a-historic-ship-into-a-citys-cultural-quarter/
+          - generic [ref=f7e662]:
+            - generic [ref=f7e665]:
+              - generic [ref=f7e666]: Press Feature
+              - generic [ref=f7e668]: 23.06.26
+            - paragraph [ref=f7e671]: Inspiration Grid | Bristol Dockyards
+          - img "inspiration grid logo in black" [ref=f7e678]
+      - generic [ref=f7e679]:
+        - link "Press Feature 12.07.26 Communication Arts | Bristol Dockyards Communication Arts Logo" [ref=f7e680] [cursor=pointer]:
+          - /url: https://www.commarts.com/exhibit/bristol-dockyards-identity-and-environmental-graphics
+          - generic [ref=f7e681]:
+            - generic [ref=f7e684]:
+              - generic [ref=f7e685]: Press Feature
+              - generic [ref=f7e687]: 12.07.26
+            - paragraph [ref=f7e690]: Communication Arts | Bristol Dockyards
+          - img "Communication Arts Logo" [ref=f7e697]
+        - link "Press Feature 11.06.26 The Guardian | Bristol Dockyards the guardian logo in black" [ref=f7e698] [cursor=pointer]:
+          - /url: https://www.theguardian.com/uk-news/2026/jun/11/ss-great-britain-maritime-landmark-rebrand-bristol-dockyards
+          - generic [ref=f7e699]:
+            - generic [ref=f7e702]:
+              - generic [ref=f7e703]: Press Feature
+              - generic [ref=f7e705]: 11.06.26
+            - paragraph [ref=f7e708]: The Guardian | Bristol Dockyards
+          - img "the guardian logo in black" [ref=f7e715]
+        - link "TV Feature 12.06.26 ITV West | Bristol Dockyards itv west logo in black" [ref=f7e716] [cursor=pointer]:
+          - /url: https://www.itv.com/news/westcountry/2026-06-12/historic-landmark-site-to-be-renamed-in-rebrand-project
+          - generic [ref=f7e717]:
+            - generic [ref=f7e720]:
+              - generic [ref=f7e721]: TV Feature
+              - generic [ref=f7e723]: 12.06.26
+            - paragraph [ref=f7e726]: ITV West | Bristol Dockyards
+          - img "itv west logo in black" [ref=f7e733]
+        - link "Press Feature 23.06.26 BP&O | Bristol Dockyards BP&O logo in black" [ref=f7e734] [cursor=pointer]:
+          - /url: https://bpando.org/2026/06/23/how-and-how-bristol-dockyards-collage-brand-identity/
+          - generic [ref=f7e735]:
+            - generic [ref=f7e738]:
+              - generic [ref=f7e739]: Press Feature
+              - generic [ref=f7e741]: 23.06.26
+            - paragraph [ref=f7e744]: BP&O | Bristol Dockyards
+          - img "BP&O logo in black" [ref=f7e751]
+        - link "Press Feature 24.06.26 It's Nice That | Bristol Dockyards its nice that logo in black" [ref=f7e752] [cursor=pointer]:
+          - /url: https://www.itsnicethat.com/articles/how-and-how-bristol-dockyards-branding-project-240626
+          - generic [ref=f7e753]:
+            - generic [ref=f7e756]:
+              - generic [ref=f7e757]: Press Feature
+              - generic [ref=f7e759]: 24.06.26
+            - paragraph [ref=f7e762]: It's Nice That | Bristol Dockyards
+          - img "its nice that logo in black" [ref=f7e769]
+        - link "Press Feature 11.06.26 The Telegraph | Bristol Dockyards the telegraph logo in black" [ref=f7e770] [cursor=pointer]:
+          - /url: https://www.telegraph.co.uk/news/2026/06/11/great-britain-dropped-from-shipyard-museums-name/
+          - generic [ref=f7e771]:
+            - generic [ref=f7e774]:
+              - generic [ref=f7e775]: Press Feature
+              - generic [ref=f7e777]: 11.06.26
+            - paragraph [ref=f7e780]: The Telegraph | Bristol Dockyards
+          - img "the telegraph logo in black" [ref=f7e787]
+        - link "Press Feature 18.06.26 Creative Review | Bristol Dockyards creative review logo in black" [ref=f7e788] [cursor=pointer]:
+          - /url: https://www.creativereview.co.uk/how-and-how-bristol-dockyards-rebrand/
+          - generic [ref=f7e789]:
+            - generic [ref=f7e792]:
+              - generic [ref=f7e793]: Press Feature
+              - generic [ref=f7e795]: 18.06.26
+            - paragraph [ref=f7e798]: Creative Review | Bristol Dockyards
+          - img "creative review logo in black" [ref=f7e805]
+        - link "Press Feature 09.07.26 The Times | Bristol Dockyards the times logo in black" [ref=f7e806] [cursor=pointer]:
+          - /url: https://www.thetimes.com/culture/art/article/ss-great-britain-steamship-isambard-kingdom-brunel-history-bristol-7qnz296fr
+          - generic [ref=f7e807]:
+            - generic [ref=f7e810]:
+              - generic [ref=f7e811]: Press Feature
+              - generic [ref=f7e813]: 09.07.26
+            - paragraph [ref=f7e816]: The Times | Bristol Dockyards
+          - img "the times logo in black" [ref=f7e823]
+        - link "Press Feature 21.06.26 Design Week | Bristol Dockyards design week logo in black" [ref=f7e824] [cursor=pointer]:
+          - /url: https://www.designweek.co.uk/howhow-injects-radical-bristol-spirit-into-bristol-dockyards-rebrand/
+          - generic [ref=f7e825]:
+            - generic [ref=f7e828]:
+              - generic [ref=f7e829]: Press Feature
+              - generic [ref=f7e831]: 21.06.26
+            - paragraph [ref=f7e834]: Design Week | Bristol Dockyards
+          - img "design week logo in black" [ref=f7e841]
+        - link "Press Feature 23.06.26 Brand New | Bristol Dockyards Brand New logo in black" [ref=f7e842] [cursor=pointer]:
+          - /url: https://www.underconsideration.com/brandnew/archives/new_name_logo_and_identity_for_bristol_dockyards_by_howhow.php
+          - generic [ref=f7e843]:
+            - generic [ref=f7e846]:
+              - generic [ref=f7e847]: Press Feature
+              - generic [ref=f7e849]: 23.06.26
+            - paragraph [ref=f7e852]: Brand New | Bristol Dockyards
+          - img "Brand New logo in black" [ref=f7e859]
+        - link "Press Feature 18.06.26 Creative Bloq | Bristol Dockyards Creative bloq logo in black" [ref=f7e860] [cursor=pointer]:
+          - /url: https://www.creativebloq.com/design/branding/bristols-most-famous-ship-gets-a-glow-up
+          - generic [ref=f7e861]:
+            - generic [ref=f7e864]:
+              - generic [ref=f7e865]: Press Feature
+              - generic [ref=f7e867]: 18.06.26
+            - paragraph [ref=f7e870]: Creative Bloq | Bristol Dockyards
+          - img "Creative bloq logo in black" [ref=f7e877]
+        - link "Press Feature 18.06.26 Creative Boom | Bristol Dockyards Creative Boom logo in black" [ref=f7e878] [cursor=pointer]:
+          - /url: https://www.creativeboom.com/news/howhow-gives-bristols-most-radical-icon-a-brand-to-match-with-a-new-identity-for-the-bristol-dockyards/
+          - generic [ref=f7e879]:
+            - generic [ref=f7e882]:
+              - generic [ref=f7e883]: Press Feature
+              - generic [ref=f7e885]: 18.06.26
+            - paragraph [ref=f7e888]: Creative Boom | Bristol Dockyards
+          - img "Creative Boom logo in black" [ref=f7e895]
+        - link "Press Feature 25.06.26 Brrranding | Bristol Dockyards Brrranding Logo in black" [ref=f7e896] [cursor=pointer]:
+          - /url: https://www.brrranding.com/blog/bristol-dockyards
+          - generic [ref=f7e897]:
+            - generic [ref=f7e900]:
+              - generic [ref=f7e901]: Press Feature
+              - generic [ref=f7e903]: 25.06.26
+            - paragraph [ref=f7e906]: Brrranding | Bristol Dockyards
+          - img "Brrranding Logo in black" [ref=f7e913]
+        - link "Press Feature 15.06.26 Bristol 24/7 | Bristol Dockyards bristol 24/7 logo in black" [ref=f7e914] [cursor=pointer]:
+          - /url: https://www.bristol247.com/news-and-features/news/ss-great-britain-site-becomes-bristol-dockyards/
+          - generic [ref=f7e915]:
+            - generic [ref=f7e918]:
+              - generic [ref=f7e919]: Press Feature
+              - generic [ref=f7e921]: 15.06.26
+            - paragraph [ref=f7e924]: Bristol 24/7 | Bristol Dockyards
+          - img "bristol 24/7 logo in black" [ref=f7e931]
+        - link "Press Feature 25.06.26 Mindsparkle Mag | Bristol Dockyards Mindsparkle Magazine Logo" [ref=f7e932] [cursor=pointer]:
+          - /url: https://mindsparklemag.com/designs/bristol-dockyards
+          - generic [ref=f7e933]:
+            - generic [ref=f7e936]:
+              - generic [ref=f7e937]: Press Feature
+              - generic [ref=f7e939]: 25.06.26
+            - paragraph [ref=f7e942]: Mindsparkle Mag | Bristol Dockyards
+          - img "Mindsparkle Magazine Logo" [ref=f7e949]
+        - link "Press Feature 22.06.26 Visit Bristol | Bristol Dockyards Visit Bristol logo" [ref=f7e950] [cursor=pointer]:
+          - /url: https://www.visitbristol.info/news/bristol-dockyards-unveiled-as-ss-great-britain-site-begins-exciting-new-chapter
+          - generic [ref=f7e951]:
+            - generic [ref=f7e954]:
+              - generic [ref=f7e955]: Press Feature
+              - generic [ref=f7e957]: 22.06.26
+            - paragraph [ref=f7e960]: Visit Bristol | Bristol Dockyards
+          - img "Visit Bristol logo" [ref=f7e967]
+        - link "Press Feature 24.06.26 We & The Color | Bristol Dockyards We & The Color logo in black" [ref=f7e968] [cursor=pointer]:
+          - /url: https://weandthecolor.com/what-makes-the-bristol-dockyards-rebrand-by-howhow-actually-work/210318
+          - generic [ref=f7e969]:
+            - generic [ref=f7e972]:
+              - generic [ref=f7e973]: Press Feature
+              - generic [ref=f7e975]: 24.06.26
+            - paragraph [ref=f7e978]: We & The Color | Bristol Dockyards
+          - img "We & The Color logo in black" [ref=f7e985]
+        - link "Press Feature 23.06.26 Inspiration Grid | Bristol Dockyards inspiration grid logo in black" [ref=f7e986] [cursor=pointer]:
+          - /url: https://theinspirationgrid.com/bristol-dockyards-howhow-turns-a-historic-ship-into-a-citys-cultural-quarter/
+          - generic [ref=f7e987]:
+            - generic [ref=f7e990]:
+              - generic [ref=f7e991]: Press Feature
+              - generic [ref=f7e993]: 23.06.26
+            - paragraph [ref=f7e996]: Inspiration Grid | Bristol Dockyards
+          - img "inspiration grid logo in black" [ref=f7e1003]
+      - generic [ref=f7e1004]:
+        - link "Press Feature 12.07.26 Communication Arts | Bristol Dockyards Communication Arts Logo" [ref=f7e1005] [cursor=pointer]:
+          - /url: https://www.commarts.com/exhibit/bristol-dockyards-identity-and-environmental-graphics
+          - generic [ref=f7e1006]:
+            - generic [ref=f7e1009]:
+              - generic [ref=f7e1010]: Press Feature
+              - generic [ref=f7e1012]: 12.07.26
+            - paragraph [ref=f7e1015]: Communication Arts | Bristol Dockyards
+          - img "Communication Arts Logo" [ref=f7e1022]
+        - link "Press Feature 11.06.26 The Guardian | Bristol Dockyards the guardian logo in black" [ref=f7e1023] [cursor=pointer]:
+          - /url: https://www.theguardian.com/uk-news/2026/jun/11/ss-great-britain-maritime-landmark-rebrand-bristol-dockyards
+          - generic [ref=f7e1024]:
+            - generic [ref=f7e1027]:
+              - generic [ref=f7e1028]: Press Feature
+              - generic [ref=f7e1030]: 11.06.26
+            - paragraph [ref=f7e1033]: The Guardian | Bristol Dockyards
+          - img "the guardian logo in black" [ref=f7e1040]
+        - link "TV Feature 12.06.26 ITV West | Bristol Dockyards itv west logo in black" [ref=f7e1041] [cursor=pointer]:
+          - /url: https://www.itv.com/news/westcountry/2026-06-12/historic-landmark-site-to-be-renamed-in-rebrand-project
+          - generic [ref=f7e1042]:
+            - generic [ref=f7e1045]:
+              - generic [ref=f7e1046]: TV Feature
+              - generic [ref=f7e1048]: 12.06.26
+            - paragraph [ref=f7e1051]: ITV West | Bristol Dockyards
+          - img "itv west logo in black" [ref=f7e1058]
+        - link "Press Feature 23.06.26 BP&O | Bristol Dockyards BP&O logo in black" [ref=f7e1059] [cursor=pointer]:
+          - /url: https://bpando.org/2026/06/23/how-and-how-bristol-dockyards-collage-brand-identity/
+          - generic [ref=f7e1060]:
+            - generic [ref=f7e1063]:
+              - generic [ref=f7e1064]: Press Feature
+              - generic [ref=f7e1066]: 23.06.26
+            - paragraph [ref=f7e1069]: BP&O | Bristol Dockyards
+          - img "BP&O logo in black" [ref=f7e1076]
+        - link "Press Feature 24.06.26 It's Nice That | Bristol Dockyards its nice that logo in black" [ref=f7e1077] [cursor=pointer]:
+          - /url: https://www.itsnicethat.com/articles/how-and-how-bristol-dockyards-branding-project-240626
+          - generic [ref=f7e1078]:
+            - generic [ref=f7e1081]:
+              - generic [ref=f7e1082]: Press Feature
+              - generic [ref=f7e1084]: 24.06.26
+            - paragraph [ref=f7e1087]: It's Nice That | Bristol Dockyards
+          - img "its nice that logo in black" [ref=f7e1094]
+        - link "Press Feature 11.06.26 The Telegraph | Bristol Dockyards the telegraph logo in black" [ref=f7e1095] [cursor=pointer]:
+          - /url: https://www.telegraph.co.uk/news/2026/06/11/great-britain-dropped-from-shipyard-museums-name/
+          - generic [ref=f7e1096]:
+            - generic [ref=f7e1099]:
+              - generic [ref=f7e1100]: Press Feature
+              - generic [ref=f7e1102]: 11.06.26
+            - paragraph [ref=f7e1105]: The Telegraph | Bristol Dockyards
+          - img "the telegraph logo in black" [ref=f7e1112]
+        - link "Press Feature 18.06.26 Creative Review | Bristol Dockyards creative review logo in black" [ref=f7e1113] [cursor=pointer]:
+          - /url: https://www.creativereview.co.uk/how-and-how-bristol-dockyards-rebrand/
+          - generic [ref=f7e1114]:
+            - generic [ref=f7e1117]:
+              - generic [ref=f7e1118]: Press Feature
+              - generic [ref=f7e1120]: 18.06.26
+            - paragraph [ref=f7e1123]: Creative Review | Bristol Dockyards
+          - img "creative review logo in black" [ref=f7e1130]
+        - link "Press Feature 09.07.26 The Times | Bristol Dockyards the times logo in black" [ref=f7e1131] [cursor=pointer]:
+          - /url: https://www.thetimes.com/culture/art/article/ss-great-britain-steamship-isambard-kingdom-brunel-history-bristol-7qnz296fr
+          - generic [ref=f7e1132]:
+            - generic [ref=f7e1135]:
+              - generic [ref=f7e1136]: Press Feature
+              - generic [ref=f7e1138]: 09.07.26
+            - paragraph [ref=f7e1141]: The Times | Bristol Dockyards
+          - img "the times logo in black" [ref=f7e1148]
+        - link "Press Feature 21.06.26 Design Week | Bristol Dockyards design week logo in black" [ref=f7e1149] [cursor=pointer]:
+          - /url: https://www.designweek.co.uk/howhow-injects-radical-bristol-spirit-into-bristol-dockyards-rebrand/
+          - generic [ref=f7e1150]:
+            - generic [ref=f7e1153]:
+              - generic [ref=f7e1154]: Press Feature
+              - generic [ref=f7e1156]: 21.06.26
+            - paragraph [ref=f7e1159]: Design Week | Bristol Dockyards
+          - img "design week logo in black" [ref=f7e1166]
+        - link "Press Feature 23.06.26 Brand New | Bristol Dockyards Brand New logo in black" [ref=f7e1167] [cursor=pointer]:
+          - /url: https://www.underconsideration.com/brandnew/archives/new_name_logo_and_identity_for_bristol_dockyards_by_howhow.php
+          - generic [ref=f7e1168]:
+            - generic [ref=f7e1171]:
+              - generic [ref=f7e1172]: Press Feature
+              - generic [ref=f7e1174]: 23.06.26
+            - paragraph [ref=f7e1177]: Brand New | Bristol Dockyards
+          - img "Brand New logo in black" [ref=f7e1184]
+        - link "Press Feature 18.06.26 Creative Bloq | Bristol Dockyards Creative bloq logo in black" [ref=f7e1185] [cursor=pointer]:
+          - /url: https://www.creativebloq.com/design/branding/bristols-most-famous-ship-gets-a-glow-up
+          - generic [ref=f7e1186]:
+            - generic [ref=f7e1189]:
+              - generic [ref=f7e1190]: Press Feature
+              - generic [ref=f7e1192]: 18.06.26
+            - paragraph [ref=f7e1195]: Creative Bloq | Bristol Dockyards
+          - img "Creative bloq logo in black" [ref=f7e1202]
+        - link "Press Feature 18.06.26 Creative Boom | Bristol Dockyards Creative Boom logo in black" [ref=f7e1203] [cursor=pointer]:
+          - /url: https://www.creativeboom.com/news/howhow-gives-bristols-most-radical-icon-a-brand-to-match-with-a-new-identity-for-the-bristol-dockyards/
+          - generic [ref=f7e1204]:
+            - generic [ref=f7e1207]:
+              - generic [ref=f7e1208]: Press Feature
+              - generic [ref=f7e1210]: 18.06.26
+            - paragraph [ref=f7e1213]: Creative Boom | Bristol Dockyards
+          - img "Creative Boom logo in black" [ref=f7e1220]
+        - link "Press Feature 25.06.26 Brrranding | Bristol Dockyards Brrranding Logo in black" [ref=f7e1221] [cursor=pointer]:
+          - /url: https://www.brrranding.com/blog/bristol-dockyards
+          - generic [ref=f7e1222]:
+            - generic [ref=f7e1225]:
+              - generic [ref=f7e1226]: Press Feature
+              - generic [ref=f7e1228]: 25.06.26
+            - paragraph [ref=f7e1231]: Brrranding | Bristol Dockyards
+          - img "Brrranding Logo in black" [ref=f7e1238]
+        - link "Press Feature 15.06.26 Bristol 24/7 | Bristol Dockyards bristol 24/7 logo in black" [ref=f7e1239] [cursor=pointer]:
+          - /url: https://www.bristol247.com/news-and-features/news/ss-great-britain-site-becomes-bristol-dockyards/
+          - generic [ref=f7e1240]:
+            - generic [ref=f7e1243]:
+              - generic [ref=f7e1244]: Press Feature
+              - generic [ref=f7e1246]: 15.06.26
+            - paragraph [ref=f7e1249]: Bristol 24/7 | Bristol Dockyards
+          - img "bristol 24/7 logo in black" [ref=f7e1256]
+        - link "Press Feature 25.06.26 Mindsparkle Mag | Bristol Dockyards Mindsparkle Magazine Logo" [ref=f7e1257] [cursor=pointer]:
+          - /url: https://mindsparklemag.com/designs/bristol-dockyards
+          - generic [ref=f7e1258]:
+            - generic [ref=f7e1261]:
+              - generic [ref=f7e1262]: Press Feature
+              - generic [ref=f7e1264]: 25.06.26
+            - paragraph [ref=f7e1267]: Mindsparkle Mag | Bristol Dockyards
+          - img "Mindsparkle Magazine Logo" [ref=f7e1274]
+        - link "Press Feature 22.06.26 Visit Bristol | Bristol Dockyards Visit Bristol logo" [ref=f7e1275] [cursor=pointer]:
+          - /url: https://www.visitbristol.info/news/bristol-dockyards-unveiled-as-ss-great-britain-site-begins-exciting-new-chapter
+          - generic [ref=f7e1276]:
+            - generic [ref=f7e1279]:
+              - generic [ref=f7e1280]: Press Feature
+              - generic [ref=f7e1282]: 22.06.26
+            - paragraph [ref=f7e1285]: Visit Bristol | Bristol Dockyards
+          - img "Visit Bristol logo" [ref=f7e1292]
+        - link "Press Feature 24.06.26 We & The Color | Bristol Dockyards We & The Color logo in black" [ref=f7e1293] [cursor=pointer]:
+          - /url: https://weandthecolor.com/what-makes-the-bristol-dockyards-rebrand-by-howhow-actually-work/210318
+          - generic [ref=f7e1294]:
+            - generic [ref=f7e1297]:
+              - generic [ref=f7e1298]: Press Feature
+              - generic [ref=f7e1300]: 24.06.26
+            - paragraph [ref=f7e1303]: We & The Color | Bristol Dockyards
+          - img "We & The Color logo in black" [ref=f7e1310]
+        - link "Press Feature 23.06.26 Inspiration Grid | Bristol Dockyards inspiration grid logo in black" [ref=f7e1311] [cursor=pointer]:
+          - /url: https://theinspirationgrid.com/bristol-dockyards-howhow-turns-a-historic-ship-into-a-citys-cultural-quarter/
+          - generic [ref=f7e1312]:
+            - generic [ref=f7e1315]:
+              - generic [ref=f7e1316]: Press Feature
+              - generic [ref=f7e1318]: 23.06.26
+            - paragraph [ref=f7e1321]: Inspiration Grid | Bristol Dockyards
+          - img "inspiration grid logo in black" [ref=f7e1328]
+      - generic [ref=f7e1329]:
+        - link "Press Feature 12.07.26 Communication Arts | Bristol Dockyards Communication Arts Logo" [ref=f7e1330] [cursor=pointer]:
+          - /url: https://www.commarts.com/exhibit/bristol-dockyards-identity-and-environmental-graphics
+          - generic [ref=f7e1331]:
+            - generic [ref=f7e1334]:
+              - generic [ref=f7e1335]: Press Feature
+              - generic [ref=f7e1337]: 12.07.26
+            - paragraph [ref=f7e1340]: Communication Arts | Bristol Dockyards
+          - img "Communication Arts Logo" [ref=f7e1347]
+        - link "Press Feature 11.06.26 The Guardian | Bristol Dockyards the guardian logo in black" [ref=f7e1348] [cursor=pointer]:
+          - /url: https://www.theguardian.com/uk-news/2026/jun/11/ss-great-britain-maritime-landmark-rebrand-bristol-dockyards
+          - generic [ref=f7e1349]:
+            - generic [ref=f7e1352]:
+              - generic [ref=f7e1353]: Press Feature
+              - generic [ref=f7e1355]: 11.06.26
+            - paragraph [ref=f7e1358]: The Guardian | Bristol Dockyards
+          - img "the guardian logo in black" [ref=f7e1365]
+        - link "TV Feature 12.06.26 ITV West | Bristol Dockyards itv west logo in black" [ref=f7e1366] [cursor=pointer]:
+          - /url: https://www.itv.com/news/westcountry/2026-06-12/historic-landmark-site-to-be-renamed-in-rebrand-project
+          - generic [ref=f7e1367]:
+            - generic [ref=f7e1370]:
+              - generic [ref=f7e1371]: TV Feature
+              - generic [ref=f7e1373]: 12.06.26
+            - paragraph [ref=f7e1376]: ITV West | Bristol Dockyards
+          - img "itv west logo in black" [ref=f7e1383]
+        - link "Press Feature 23.06.26 BP&O | Bristol Dockyards BP&O logo in black" [ref=f7e1384] [cursor=pointer]:
+          - /url: https://bpando.org/2026/06/23/how-and-how-bristol-dockyards-collage-brand-identity/
+          - generic [ref=f7e1385]:
+            - generic [ref=f7e1388]:
+              - generic [ref=f7e1389]: Press Feature
+              - generic [ref=f7e1391]: 23.06.26
+            - paragraph [ref=f7e1394]: BP&O | Bristol Dockyards
+          - img "BP&O logo in black" [ref=f7e1401]
+        - link "Press Feature 24.06.26 It's Nice That | Bristol Dockyards its nice that logo in black" [ref=f7e1402] [cursor=pointer]:
+          - /url: https://www.itsnicethat.com/articles/how-and-how-bristol-dockyards-branding-project-240626
+          - generic [ref=f7e1403]:
+            - generic [ref=f7e1406]:
+              - generic [ref=f7e1407]: Press Feature
+              - generic [ref=f7e1409]: 24.06.26
+            - paragraph [ref=f7e1412]: It's Nice That | Bristol Dockyards
+          - img "its nice that logo in black" [ref=f7e1419]
+        - link "Press Feature 11.06.26 The Telegraph | Bristol Dockyards the telegraph logo in black" [ref=f7e1420] [cursor=pointer]:
+          - /url: https://www.telegraph.co.uk/news/2026/06/11/great-britain-dropped-from-shipyard-museums-name/
+          - generic [ref=f7e1421]:
+            - generic [ref=f7e1424]:
+              - generic [ref=f7e1425]: Press Feature
+              - generic [ref=f7e1427]: 11.06.26
+            - paragraph [ref=f7e1430]: The Telegraph | Bristol Dockyards
+          - img "the telegraph logo in black" [ref=f7e1437]
+        - link "Press Feature 18.06.26 Creative Review | Bristol Dockyards creative review logo in black" [ref=f7e1438] [cursor=pointer]:
+          - /url: https://www.creativereview.co.uk/how-and-how-bristol-dockyards-rebrand/
+          - generic [ref=f7e1439]:
+            - generic [ref=f7e1442]:
+              - generic [ref=f7e1443]: Press Feature
+              - generic [ref=f7e1445]: 18.06.26
+            - paragraph [ref=f7e1448]: Creative Review | Bristol Dockyards
+          - img "creative review logo in black" [ref=f7e1455]
+        - link "Press Feature 09.07.26 The Times | Bristol Dockyards the times logo in black" [ref=f7e1456] [cursor=pointer]:
+          - /url: https://www.thetimes.com/culture/art/article/ss-great-britain-steamship-isambard-kingdom-brunel-history-bristol-7qnz296fr
+          - generic [ref=f7e1457]:
+            - generic [ref=f7e1460]:
+              - generic [ref=f7e1461]: Press Feature
+              - generic [ref=f7e1463]: 09.07.26
+            - paragraph [ref=f7e1466]: The Times | Bristol Dockyards
+          - img "the times logo in black" [ref=f7e1473]
+        - link "Press Feature 21.06.26 Design Week | Bristol Dockyards design week logo in black" [ref=f7e1474] [cursor=pointer]:
+          - /url: https://www.designweek.co.uk/howhow-injects-radical-bristol-spirit-into-bristol-dockyards-rebrand/
+          - generic [ref=f7e1475]:
+            - generic [ref=f7e1478]:
+              - generic [ref=f7e1479]: Press Feature
+              - generic [ref=f7e1481]: 21.06.26
+            - paragraph [ref=f7e1484]: Design Week | Bristol Dockyards
+          - img "design week logo in black" [ref=f7e1491]
+        - link "Press Feature 23.06.26 Brand New | Bristol Dockyards Brand New logo in black" [ref=f7e1492] [cursor=pointer]:
+          - /url: https://www.underconsideration.com/brandnew/archives/new_name_logo_and_identity_for_bristol_dockyards_by_howhow.php
+          - generic [ref=f7e1493]:
+            - generic [ref=f7e1496]:
+              - generic [ref=f7e1497]: Press Feature
+              - generic [ref=f7e1499]: 23.06.26
+            - paragraph [ref=f7e1502]: Brand New | Bristol Dockyards
+          - img "Brand New logo in black" [ref=f7e1509]
+        - link "Press Feature 18.06.26 Creative Bloq | Bristol Dockyards Creative bloq logo in black" [ref=f7e1510] [cursor=pointer]:
+          - /url: https://www.creativebloq.com/design/branding/bristols-most-famous-ship-gets-a-glow-up
+          - generic [ref=f7e1511]:
+            - generic [ref=f7e1514]:
+              - generic [ref=f7e1515]: Press Feature
+              - generic [ref=f7e1517]: 18.06.26
+            - paragraph [ref=f7e1520]: Creative Bloq | Bristol Dockyards
+          - img "Creative bloq logo in black" [ref=f7e1527]
+        - link "Press Feature 18.06.26 Creative Boom | Bristol Dockyards Creative Boom logo in black" [ref=f7e1528] [cursor=pointer]:
+          - /url: https://www.creativeboom.com/news/howhow-gives-bristols-most-radical-icon-a-brand-to-match-with-a-new-identity-for-the-bristol-dockyards/
+          - generic [ref=f7e1529]:
+            - generic [ref=f7e1532]:
+              - generic [ref=f7e1533]: Press Feature
+              - generic [ref=f7e1535]: 18.06.26
+            - paragraph [ref=f7e1538]: Creative Boom | Bristol Dockyards
+          - img "Creative Boom logo in black" [ref=f7e1545]
+        - link "Press Feature 25.06.26 Brrranding | Bristol Dockyards Brrranding Logo in black" [ref=f7e1546] [cursor=pointer]:
+          - /url: https://www.brrranding.com/blog/bristol-dockyards
+          - generic [ref=f7e1547]:
+            - generic [ref=f7e1550]:
+              - generic [ref=f7e1551]: Press Feature
+              - generic [ref=f7e1553]: 25.06.26
+            - paragraph [ref=f7e1556]: Brrranding | Bristol Dockyards
+          - img "Brrranding Logo in black" [ref=f7e1563]
+        - link "Press Feature 15.06.26 Bristol 24/7 | Bristol Dockyards bristol 24/7 logo in black" [ref=f7e1564] [cursor=pointer]:
+          - /url: https://www.bristol247.com/news-and-features/news/ss-great-britain-site-becomes-bristol-dockyards/
+          - generic [ref=f7e1565]:
+            - generic [ref=f7e1568]:
+              - generic [ref=f7e1569]: Press Feature
+              - generic [ref=f7e1571]: 15.06.26
+            - paragraph [ref=f7e1574]: Bristol 24/7 | Bristol Dockyards
+          - img "bristol 24/7 logo in black" [ref=f7e1581]
+        - link "Press Feature 25.06.26 Mindsparkle Mag | Bristol Dockyards Mindsparkle Magazine Logo" [ref=f7e1582] [cursor=pointer]:
+          - /url: https://mindsparklemag.com/designs/bristol-dockyards
+          - generic [ref=f7e1583]:
+            - generic [ref=f7e1586]:
+              - generic [ref=f7e1587]: Press Feature
+              - generic [ref=f7e1589]: 25.06.26
+            - paragraph [ref=f7e1592]: Mindsparkle Mag | Bristol Dockyards
+          - img "Mindsparkle Magazine Logo" [ref=f7e1599]
+        - link "Press Feature 22.06.26 Visit Bristol | Bristol Dockyards Visit Bristol logo" [ref=f7e1600] [cursor=pointer]:
+          - /url: https://www.visitbristol.info/news/bristol-dockyards-unveiled-as-ss-great-britain-site-begins-exciting-new-chapter
+          - generic [ref=f7e1601]:
+            - generic [ref=f7e1604]:
+              - generic [ref=f7e1605]: Press Feature
+              - generic [ref=f7e1607]: 22.06.26
+            - paragraph [ref=f7e1610]: Visit Bristol | Bristol Dockyards
+          - img "Visit Bristol logo" [ref=f7e1617]
+        - link "Press Feature 24.06.26 We & The Color | Bristol Dockyards We & The Color logo in black" [ref=f7e1618] [cursor=pointer]:
+          - /url: https://weandthecolor.com/what-makes-the-bristol-dockyards-rebrand-by-howhow-actually-work/210318
+          - generic [ref=f7e1619]:
+            - generic [ref=f7e1622]:
+              - generic [ref=f7e1623]: Press Feature
+              - generic [ref=f7e1625]: 24.06.26
+            - paragraph [ref=f7e1628]: We & The Color | Bristol Dockyards
+          - img "We & The Color logo in black" [ref=f7e1635]
+        - link "Press Feature 23.06.26 Inspiration Grid | Bristol Dockyards inspiration grid logo in black" [ref=f7e1636] [cursor=pointer]:
+          - /url: https://theinspirationgrid.com/bristol-dockyards-howhow-turns-a-historic-ship-into-a-citys-cultural-quarter/
+          - generic [ref=f7e1637]:
+            - generic [ref=f7e1640]:
+              - generic [ref=f7e1641]: Press Feature
+              - generic [ref=f7e1643]: 23.06.26
+            - paragraph [ref=f7e1646]: Inspiration Grid | Bristol Dockyards
+          - img "inspiration grid logo in black" [ref=f7e1653]
+      - generic [ref=f7e1654]:
+        - link "Press Feature 12.07.26 Communication Arts | Bristol Dockyards Communication Arts Logo" [ref=f7e1655] [cursor=pointer]:
+          - /url: https://www.commarts.com/exhibit/bristol-dockyards-identity-and-environmental-graphics
+          - generic [ref=f7e1656]:
+            - generic [ref=f7e1659]:
+              - generic [ref=f7e1660]: Press Feature
+              - generic [ref=f7e1662]: 12.07.26
+            - paragraph [ref=f7e1665]: Communication Arts | Bristol Dockyards
+          - img "Communication Arts Logo" [ref=f7e1672]
+        - link "Press Feature 11.06.26 The Guardian | Bristol Dockyards the guardian logo in black" [ref=f7e1673] [cursor=pointer]:
+          - /url: https://www.theguardian.com/uk-news/2026/jun/11/ss-great-britain-maritime-landmark-rebrand-bristol-dockyards
+          - generic [ref=f7e1674]:
+            - generic [ref=f7e1677]:
+              - generic [ref=f7e1678]: Press Feature
+              - generic [ref=f7e1680]: 11.06.26
+            - paragraph [ref=f7e1683]: The Guardian | Bristol Dockyards
+          - img "the guardian logo in black" [ref=f7e1690]
+        - link "TV Feature 12.06.26 ITV West | Bristol Dockyards itv west logo in black" [ref=f7e1691] [cursor=pointer]:
+          - /url: https://www.itv.com/news/westcountry/2026-06-12/historic-landmark-site-to-be-renamed-in-rebrand-project
+          - generic [ref=f7e1692]:
+            - generic [ref=f7e1695]:
+              - generic [ref=f7e1696]: TV Feature
+              - generic [ref=f7e1698]: 12.06.26
+            - paragraph [ref=f7e1701]: ITV West | Bristol Dockyards
+          - img "itv west logo in black" [ref=f7e1708]
+        - link "Press Feature 23.06.26 BP&O | Bristol Dockyards BP&O logo in black" [ref=f7e1709] [cursor=pointer]:
+          - /url: https://bpando.org/2026/06/23/how-and-how-bristol-dockyards-collage-brand-identity/
+          - generic [ref=f7e1710]:
+            - generic [ref=f7e1713]:
+              - generic [ref=f7e1714]: Press Feature
+              - generic [ref=f7e1716]: 23.06.26
+            - paragraph [ref=f7e1719]: BP&O | Bristol Dockyards
+          - img "BP&O logo in black" [ref=f7e1726]
+        - link "Press Feature 24.06.26 It's Nice That | Bristol Dockyards its nice that logo in black" [ref=f7e1727] [cursor=pointer]:
+          - /url: https://www.itsnicethat.com/articles/how-and-how-bristol-dockyards-branding-project-240626
+          - generic [ref=f7e1728]:
+            - generic [ref=f7e1731]:
+              - generic [ref=f7e1732]: Press Feature
+              - generic [ref=f7e1734]: 24.06.26
+            - paragraph [ref=f7e1737]: It's Nice That | Bristol Dockyards
+          - img "its nice that logo in black" [ref=f7e1744]
+        - link "Press Feature 11.06.26 The Telegraph | Bristol Dockyards the telegraph logo in black" [ref=f7e1745] [cursor=pointer]:
+          - /url: https://www.telegraph.co.uk/news/2026/06/11/great-britain-dropped-from-shipyard-museums-name/
+          - generic [ref=f7e1746]:
+            - generic [ref=f7e1749]:
+              - generic [ref=f7e1750]: Press Feature
+              - generic [ref=f7e1752]: 11.06.26
+            - paragraph [ref=f7e1755]: The Telegraph | Bristol Dockyards
+          - img "the telegraph logo in black" [ref=f7e1762]
+        - link "Press Feature 18.06.26 Creative Review | Bristol Dockyards creative review logo in black" [ref=f7e1763] [cursor=pointer]:
+          - /url: https://www.creativereview.co.uk/how-and-how-bristol-dockyards-rebrand/
+          - generic [ref=f7e1764]:
+            - generic [ref=f7e1767]:
+              - generic [ref=f7e1768]: Press Feature
+              - generic [ref=f7e1770]: 18.06.26
+            - paragraph [ref=f7e1773]: Creative Review | Bristol Dockyards
+          - img "creative review logo in black" [ref=f7e1780]
+        - link "Press Feature 09.07.26 The Times | Bristol Dockyards the times logo in black" [ref=f7e1781] [cursor=pointer]:
+          - /url: https://www.thetimes.com/culture/art/article/ss-great-britain-steamship-isambard-kingdom-brunel-history-bristol-7qnz296fr
+          - generic [ref=f7e1782]:
+            - generic [ref=f7e1785]:
+              - generic [ref=f7e1786]: Press Feature
+              - generic [ref=f7e1788]: 09.07.26
+            - paragraph [ref=f7e1791]: The Times | Bristol Dockyards
+          - img "the times logo in black" [ref=f7e1798]
+        - link "Press Feature 21.06.26 Design Week | Bristol Dockyards design week logo in black" [ref=f7e1799] [cursor=pointer]:
+          - /url: https://www.designweek.co.uk/howhow-injects-radical-bristol-spirit-into-bristol-dockyards-rebrand/
+          - generic [ref=f7e1800]:
+            - generic [ref=f7e1803]:
+              - generic [ref=f7e1804]: Press Feature
+              - generic [ref=f7e1806]: 21.06.26
+            - paragraph [ref=f7e1809]: Design Week | Bristol Dockyards
+          - img "design week logo in black" [ref=f7e1816]
+        - link "Press Feature 23.06.26 Brand New | Bristol Dockyards Brand New logo in black" [ref=f7e1817] [cursor=pointer]:
+          - /url: https://www.underconsideration.com/brandnew/archives/new_name_logo_and_identity_for_bristol_dockyards_by_howhow.php
+          - generic [ref=f7e1818]:
+            - generic [ref=f7e1821]:
+              - generic [ref=f7e1822]: Press Feature
+              - generic [ref=f7e1824]: 23.06.26
+            - paragraph [ref=f7e1827]: Brand New | Bristol Dockyards
+          - img "Brand New logo in black" [ref=f7e1834]
+        - link "Press Feature 18.06.26 Creative Bloq | Bristol Dockyards Creative bloq logo in black" [ref=f7e1835] [cursor=pointer]:
+          - /url: https://www.creativebloq.com/design/branding/bristols-most-famous-ship-gets-a-glow-up
+          - generic [ref=f7e1836]:
+            - generic [ref=f7e1839]:
+              - generic [ref=f7e1840]: Press Feature
+              - generic [ref=f7e1842]: 18.06.26
+            - paragraph [ref=f7e1845]: Creative Bloq | Bristol Dockyards
+          - img "Creative bloq logo in black" [ref=f7e1852]
+        - link "Press Feature 18.06.26 Creative Boom | Bristol Dockyards Creative Boom logo in black" [ref=f7e1853] [cursor=pointer]:
+          - /url: https://www.creativeboom.com/news/howhow-gives-bristols-most-radical-icon-a-brand-to-match-with-a-new-identity-for-the-bristol-dockyards/
+          - generic [ref=f7e1854]:
+            - generic [ref=f7e1857]:
+              - generic [ref=f7e1858]: Press Feature
+              - generic [ref=f7e1860]: 18.06.26
+            - paragraph [ref=f7e1863]: Creative Boom | Bristol Dockyards
+          - img "Creative Boom logo in black" [ref=f7e1870]
+        - link "Press Feature 25.06.26 Brrranding | Bristol Dockyards Brrranding Logo in black" [ref=f7e1871] [cursor=pointer]:
+          - /url: https://www.brrranding.com/blog/bristol-dockyards
+          - generic [ref=f7e1872]:
+            - generic [ref=f7e1875]:
+              - generic [ref=f7e1876]: Press Feature
+              - generic [ref=f7e1878]: 25.06.26
+            - paragraph [ref=f7e1881]: Brrranding | Bristol Dockyards
+          - img "Brrranding Logo in black" [ref=f7e1888]
+        - link "Press Feature 15.06.26 Bristol 24/7 | Bristol Dockyards bristol 24/7 logo in black" [ref=f7e1889] [cursor=pointer]:
+          - /url: https://www.bristol247.com/news-and-features/news/ss-great-britain-site-becomes-bristol-dockyards/
+          - generic [ref=f7e1890]:
+            - generic [ref=f7e1893]:
+              - generic [ref=f7e1894]: Press Feature
+              - generic [ref=f7e1896]: 15.06.26
+            - paragraph [ref=f7e1899]: Bristol 24/7 | Bristol Dockyards
+          - img "bristol 24/7 logo in black" [ref=f7e1906]
+        - link "Press Feature 25.06.26 Mindsparkle Mag | Bristol Dockyards Mindsparkle Magazine Logo" [ref=f7e1907] [cursor=pointer]:
+          - /url: https://mindsparklemag.com/designs/bristol-dockyards
+          - generic [ref=f7e1908]:
+            - generic [ref=f7e1911]:
+              - generic [ref=f7e1912]: Press Feature
+              - generic [ref=f7e1914]: 25.06.26
+            - paragraph [ref=f7e1917]: Mindsparkle Mag | Bristol Dockyards
+          - img "Mindsparkle Magazine Logo" [ref=f7e1924]
+        - link "Press Feature 22.06.26 Visit Bristol | Bristol Dockyards Visit Bristol logo" [ref=f7e1925] [cursor=pointer]:
+          - /url: https://www.visitbristol.info/news/bristol-dockyards-unveiled-as-ss-great-britain-site-begins-exciting-new-chapter
+          - generic [ref=f7e1926]:
+            - generic [ref=f7e1929]:
+              - generic [ref=f7e1930]: Press Feature
+              - generic [ref=f7e1932]: 22.06.26
+            - paragraph [ref=f7e1935]: Visit Bristol | Bristol Dockyards
+          - img "Visit Bristol logo" [ref=f7e1942]
+        - link "Press Feature 24.06.26 We & The Color | Bristol Dockyards We & The Color logo in black" [ref=f7e1943] [cursor=pointer]:
+          - /url: https://weandthecolor.com/what-makes-the-bristol-dockyards-rebrand-by-howhow-actually-work/210318
+          - generic [ref=f7e1944]:
+            - generic [ref=f7e1947]:
+              - generic [ref=f7e1948]: Press Feature
+              - generic [ref=f7e1950]: 24.06.26
+            - paragraph [ref=f7e1953]: We & The Color | Bristol Dockyards
+          - img "We & The Color logo in black" [ref=f7e1960]
+        - link "Press Feature 23.06.26 Inspiration Grid | Bristol Dockyards inspiration grid logo in black" [ref=f7e1961] [cursor=pointer]:
+          - /url: https://theinspirationgrid.com/bristol-dockyards-howhow-turns-a-historic-ship-into-a-citys-cultural-quarter/
+          - generic [ref=f7e1962]:
+            - generic [ref=f7e1965]:
+              - generic [ref=f7e1966]: Press Feature
+              - generic [ref=f7e1968]: 23.06.26
+            - paragraph [ref=f7e1971]: Inspiration Grid | Bristol Dockyards
+          - img "inspiration grid logo in black" [ref=f7e1978]
+      - generic [ref=f7e1979]:
+        - link "Press Feature 12.07.26 Communication Arts | Bristol Dockyards Communication Arts Logo" [ref=f7e1980] [cursor=pointer]:
+          - /url: https://www.commarts.com/exhibit/bristol-dockyards-identity-and-environmental-graphics
+          - generic [ref=f7e1981]:
+            - generic [ref=f7e1984]:
+              - generic [ref=f7e1985]: Press Feature
+              - generic [ref=f7e1987]: 12.07.26
+            - paragraph [ref=f7e1990]: Communication Arts | Bristol Dockyards
+          - img "Communication Arts Logo" [ref=f7e1997]
+        - link "Press Feature 11.06.26 The Guardian | Bristol Dockyards the guardian logo in black" [ref=f7e1998] [cursor=pointer]:
+          - /url: https://www.theguardian.com/uk-news/2026/jun/11/ss-great-britain-maritime-landmark-rebrand-bristol-dockyards
+          - generic [ref=f7e1999]:
+            - generic [ref=f7e2002]:
+              - generic [ref=f7e2003]: Press Feature
+              - generic [ref=f7e2005]: 11.06.26
+            - paragraph [ref=f7e2008]: The Guardian | Bristol Dockyards
+          - img "the guardian logo in black" [ref=f7e2015]
+        - link "TV Feature 12.06.26 ITV West | Bristol Dockyards itv west logo in black" [ref=f7e2016] [cursor=pointer]:
+          - /url: https://www.itv.com/news/westcountry/2026-06-12/historic-landmark-site-to-be-renamed-in-rebrand-project
+          - generic [ref=f7e2017]:
+            - generic [ref=f7e2020]:
+              - generic [ref=f7e2021]: TV Feature
+              - generic [ref=f7e2023]: 12.06.26
+            - paragraph [ref=f7e2026]: ITV West | Bristol Dockyards
+          - img "itv west logo in black" [ref=f7e2033]
+        - link "Press Feature 23.06.26 BP&O | Bristol Dockyards BP&O logo in black" [ref=f7e2034] [cursor=pointer]:
+          - /url: https://bpando.org/2026/06/23/how-and-how-bristol-dockyards-collage-brand-identity/
+          - generic [ref=f7e2035]:
+            - generic [ref=f7e2038]:
+              - generic [ref=f7e2039]: Press Feature
+              - generic [ref=f7e2041]: 23.06.26
+            - paragraph [ref=f7e2044]: BP&O | Bristol Dockyards
+          - img "BP&O logo in black" [ref=f7e2051]
+        - link "Press Feature 24.06.26 It's Nice That | Bristol Dockyards its nice that logo in black" [ref=f7e2052] [cursor=pointer]:
+          - /url: https://www.itsnicethat.com/articles/how-and-how-bristol-dockyards-branding-project-240626
+          - generic [ref=f7e2053]:
+            - generic [ref=f7e2056]:
+              - generic [ref=f7e2057]: Press Feature
+              - generic [ref=f7e2059]: 24.06.26
+            - paragraph [ref=f7e2062]: It's Nice That | Bristol Dockyards
+          - img "its nice that logo in black" [ref=f7e2069]
+        - link "Press Feature 11.06.26 The Telegraph | Bristol Dockyards the telegraph logo in black" [ref=f7e2070] [cursor=pointer]:
+          - /url: https://www.telegraph.co.uk/news/2026/06/11/great-britain-dropped-from-shipyard-museums-name/
+          - generic [ref=f7e2071]:
+            - generic [ref=f7e2074]:
+              - generic [ref=f7e2075]: Press Feature
+              - generic [ref=f7e2077]: 11.06.26
+            - paragraph [ref=f7e2080]: The Telegraph | Bristol Dockyards
+          - img "the telegraph logo in black" [ref=f7e2087]
+        - link "Press Feature 18.06.26 Creative Review | Bristol Dockyards creative review logo in black" [ref=f7e2088] [cursor=pointer]:
+          - /url: https://www.creativereview.co.uk/how-and-how-bristol-dockyards-rebrand/
+          - generic [ref=f7e2089]:
+            - generic [ref=f7e2092]:
+              - generic [ref=f7e2093]: Press Feature
+              - generic [ref=f7e2095]: 18.06.26
+            - paragraph [ref=f7e2098]: Creative Review | Bristol Dockyards
+          - img "creative review logo in black" [ref=f7e2105]
+        - link "Press Feature 09.07.26 The Times | Bristol Dockyards the times logo in black" [ref=f7e2106] [cursor=pointer]:
+          - /url: https://www.thetimes.com/culture/art/article/ss-great-britain-steamship-isambard-kingdom-brunel-history-bristol-7qnz296fr
+          - generic [ref=f7e2107]:
+            - generic [ref=f7e2110]:
+              - generic [ref=f7e2111]: Press Feature
+              - generic [ref=f7e2113]: 09.07.26
+            - paragraph [ref=f7e2116]: The Times | Bristol Dockyards
+          - img "the times logo in black" [ref=f7e2123]
+        - link "Press Feature 21.06.26 Design Week | Bristol Dockyards design week logo in black" [ref=f7e2124] [cursor=pointer]:
+          - /url: https://www.designweek.co.uk/howhow-injects-radical-bristol-spirit-into-bristol-dockyards-rebrand/
+          - generic [ref=f7e2125]:
+            - generic [ref=f7e2128]:
+              - generic [ref=f7e2129]: Press Feature
+              - generic [ref=f7e2131]: 21.06.26
+            - paragraph [ref=f7e2134]: Design Week | Bristol Dockyards
+          - img "design week logo in black" [ref=f7e2141]
+        - link "Press Feature 23.06.26 Brand New | Bristol Dockyards Brand New logo in black" [ref=f7e2142] [cursor=pointer]:
+          - /url: https://www.underconsideration.com/brandnew/archives/new_name_logo_and_identity_for_bristol_dockyards_by_howhow.php
+          - generic [ref=f7e2143]:
+            - generic [ref=f7e2146]:
+              - generic [ref=f7e2147]: Press Feature
+              - generic [ref=f7e2149]: 23.06.26
+            - paragraph [ref=f7e2152]: Brand New | Bristol Dockyards
+          - img "Brand New logo in black" [ref=f7e2159]
+        - link "Press Feature 18.06.26 Creative Bloq | Bristol Dockyards Creative bloq logo in black" [ref=f7e2160] [cursor=pointer]:
+          - /url: https://www.creativebloq.com/design/branding/bristols-most-famous-ship-gets-a-glow-up
+          - generic [ref=f7e2161]:
+            - generic [ref=f7e2164]:
+              - generic [ref=f7e2165]: Press Feature
+              - generic [ref=f7e2167]: 18.06.26
+            - paragraph [ref=f7e2170]: Creative Bloq | Bristol Dockyards
+          - img "Creative bloq logo in black" [ref=f7e2177]
+        - link "Press Feature 18.06.26 Creative Boom | Bristol Dockyards Creative Boom logo in black" [ref=f7e2178] [cursor=pointer]:
+          - /url: https://www.creativeboom.com/news/howhow-gives-bristols-most-radical-icon-a-brand-to-match-with-a-new-identity-for-the-bristol-dockyards/
+          - generic [ref=f7e2179]:
+            - generic [ref=f7e2182]:
+              - generic [ref=f7e2183]: Press Feature
+              - generic [ref=f7e2185]: 18.06.26
+            - paragraph [ref=f7e2188]: Creative Boom | Bristol Dockyards
+          - img "Creative Boom logo in black" [ref=f7e2195]
+        - link "Press Feature 25.06.26 Brrranding | Bristol Dockyards Brrranding Logo in black" [ref=f7e2196] [cursor=pointer]:
+          - /url: https://www.brrranding.com/blog/bristol-dockyards
+          - generic [ref=f7e2197]:
+            - generic [ref=f7e2200]:
+              - generic [ref=f7e2201]: Press Feature
+              - generic [ref=f7e2203]: 25.06.26
+            - paragraph [ref=f7e2206]: Brrranding | Bristol Dockyards
+          - img "Brrranding Logo in black" [ref=f7e2213]
+        - link "Press Feature 15.06.26 Bristol 24/7 | Bristol Dockyards bristol 24/7 logo in black" [ref=f7e2214] [cursor=pointer]:
+          - /url: https://www.bristol247.com/news-and-features/news/ss-great-britain-site-becomes-bristol-dockyards/
+          - generic [ref=f7e2215]:
+            - generic [ref=f7e2218]:
+              - generic [ref=f7e2219]: Press Feature
+              - generic [ref=f7e2221]: 15.06.26
+            - paragraph [ref=f7e2224]: Bristol 24/7 | Bristol Dockyards
+          - img "bristol 24/7 logo in black" [ref=f7e2231]
+        - link "Press Feature 25.06.26 Mindsparkle Mag | Bristol Dockyards Mindsparkle Magazine Logo" [ref=f7e2232] [cursor=pointer]:
+          - /url: https://mindsparklemag.com/designs/bristol-dockyards
+          - generic [ref=f7e2233]:
+            - generic [ref=f7e2236]:
+              - generic [ref=f7e2237]: Press Feature
+              - generic [ref=f7e2239]: 25.06.26
+            - paragraph [ref=f7e2242]: Mindsparkle Mag | Bristol Dockyards
+          - img "Mindsparkle Magazine Logo" [ref=f7e2249]
+        - link "Press Feature 22.06.26 Visit Bristol | Bristol Dockyards Visit Bristol logo" [ref=f7e2250] [cursor=pointer]:
+          - /url: https://www.visitbristol.info/news/bristol-dockyards-unveiled-as-ss-great-britain-site-begins-exciting-new-chapter
+          - generic [ref=f7e2251]:
+            - generic [ref=f7e2254]:
+              - generic [ref=f7e2255]: Press Feature
+              - generic [ref=f7e2257]: 22.06.26
+            - paragraph [ref=f7e2260]: Visit Bristol | Bristol Dockyards
+          - img "Visit Bristol logo" [ref=f7e2267]
+        - link "Press Feature 24.06.26 We & The Color | Bristol Dockyards We & The Color logo in black" [ref=f7e2268] [cursor=pointer]:
+          - /url: https://weandthecolor.com/what-makes-the-bristol-dockyards-rebrand-by-howhow-actually-work/210318
+          - generic [ref=f7e2269]:
+            - generic [ref=f7e2272]:
+              - generic [ref=f7e2273]: Press Feature
+              - generic [ref=f7e2275]: 24.06.26
+            - paragraph [ref=f7e2278]: We & The Color | Bristol Dockyards
+          - img "We & The Color logo in black" [ref=f7e2285]
+        - link "Press Feature 23.06.26 Inspiration Grid | Bristol Dockyards inspiration grid logo in black" [ref=f7e2286] [cursor=pointer]:
+          - /url: https://theinspirationgrid.com/bristol-dockyards-howhow-turns-a-historic-ship-into-a-citys-cultural-quarter/
+          - generic [ref=f7e2287]:
+            - generic [ref=f7e2290]:
+              - generic [ref=f7e2291]: Press Feature
+              - generic [ref=f7e2293]: 23.06.26
+            - paragraph [ref=f7e2296]: Inspiration Grid | Bristol Dockyards
+          - img "inspiration grid logo in black" [ref=f7e2303]
+    - generic [ref=f7e2305]:
+      - heading "Proof of the truth" [level=2] [ref=f7e2306]
+      - generic [ref=f7e2307]:
+        - generic [ref=f7e2310]:
+          - generic [ref=f7e2311]: 54%
+          - generic [ref=f7e2312]: engagement nearly doubled to 54%
+        - generic [ref=f7e2315]:
+          - generic [ref=f7e2316]: 3X
+          - generic [ref=f7e2317]: online conversion more than tripled
+        - generic [ref=f7e2320]:
+          - generic [ref=f7e2321]: 48%
+          - generic [ref=f7e2322]: online bookings jumped by 48%
+        - generic [ref=f7e2325]:
+          - generic [ref=f7e2326]: 1.165B
+          - generic [ref=f7e2327]: 1.165 Billion total coverage reach
+    - generic [ref=f7e2329]:
+      - heading "Credits" [level=2] [ref=f7e2330]
+      - generic [ref=f7e2331]:
+        - generic [ref=f7e2332]:
+          - generic [ref=f7e2333]: Senior Partnerships Manager
+          - generic [ref=f7e2334]: Jojo Jardim
+        - generic [ref=f7e2335]:
+          - generic [ref=f7e2336]: Junior Designer
+          - generic [ref=f7e2337]: Danhua Zhu
+        - generic [ref=f7e2338]:
+          - generic [ref=f7e2339]: Designers
+          - generic [ref=f7e2340]: Robbie Isaacs + Stefano Barbieri
+        - generic [ref=f7e2341]:
+          - generic [ref=f7e2342]: Senior Designer
+          - generic [ref=f7e2343]: Tor Ronald
+        - generic [ref=f7e2344]:
+          - generic [ref=f7e2345]: Design Directors
+          - generic [ref=f7e2346]: Callum Richards + Collette Duong
+        - generic [ref=f7e2347]:
+          - generic [ref=f7e2348]: Digital Designer
+          - generic [ref=f7e2349]: Rose Norgrove
+        - generic [ref=f7e2350]:
+          - generic [ref=f7e2351]: Senior Digital Designer
+          - generic [ref=f7e2352]: Fraser Clark
+        - generic [ref=f7e2353]:
+          - generic [ref=f7e2354]: Associate Digital Design Director
+          - generic [ref=f7e2355]: Raaya Pathare
+        - generic [ref=f7e2356]:
+          - generic [ref=f7e2357]: Digital Project Manager
+          - generic [ref=f7e2358]: Edie Kueh
+        - generic [ref=f7e2359]:
+          - generic [ref=f7e2360]: Senior Account Manager
+          - generic [ref=f7e2361]: Alex Hewett
+        - generic [ref=f7e2362]:
+          - generic [ref=f7e2363]: Client Services Director
+          - generic [ref=f7e2364]: Stephi Burdoch
+        - generic [ref=f7e2365]:
+          - generic [ref=f7e2366]: Director of Narrative
+          - generic [ref=f7e2367]: Will Nicklin
+        - generic [ref=f7e2368]:
+          - generic [ref=f7e2369]: Creative Director
+          - generic [ref=f7e2370]: Chris Clayton
+    - link [ref=f7e2372] [cursor=pointer]:
+      - /url: /work/ideogram
+      - img "Ideogram brand identity by HOW+HOW" [ref=f7e2373]
+      - generic: "Next project: Ideogram"

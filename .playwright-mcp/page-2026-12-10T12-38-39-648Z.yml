@@ -1,0 +1,1678 @@
+- generic [active] [ref=e1]:
+  - main [ref=e9]:
+    - generic [ref=e10]:
+      - generic [ref=e11] [cursor=pointer]:
+        - img "logo" [ref=e12]
+        - generic [ref=e13]: Exat — New typeface by Hot Type
+      - generic [ref=e14]:
+        - link "Get Font →" [ref=e15] [cursor=pointer]:
+          - /url: https://hottype.co/fonts/exat
+          - generic [ref=e16]:
+            - text: Get Font
+            - generic [ref=e17]: →
+        - generic [ref=e18] [cursor=pointer]
+    - text: ● ● ● ● ● ● ●
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - generic [ref=e30]: ● About font
+        - generic [ref=e34]:
+          - generic [ref=e35]:
+            - generic [ref=e36]: Inspired by EXAT 51’s artistic and architectural endeavors, this typeface features clean lines and structural clarity. The Exat typeface captures the very essence of modernist ideas, striking a harmonious balance between form and function.
+            - generic [ref=e37]: It undeniably references one of the most popular typefaces of all time, all while incorporating extraordinary width and weight options in a robust character set. Exat is inarguably our most ambitious release yet, offering the user total control in choosing the right type—fit for any situation.
+          - generic [ref=e39]:
+            - img "author" [ref=e41]
+            - generic [ref=e42]:
+              - strong [ref=e43]: Ivan Picelj,
+              - text: a renowned Croatian artist and EXAT 51 co-founder, was a key figure in the 1960s New Tendencies movement.
+        - generic [ref=e44]:
+          - generic [ref=e45]: A compound of the abbreviation of the term “Experimental Atelier” and the year in which its members officially formed a collective, EXAT 51 was a prolific and pioneering group of Croatian architects and artists. They came together to promote abstract art and contemporary communication with the desire to establish a model of Total Design. Ivan Picelj, a world- renowned Croatian artist and designer, was among its most prominent members. He not only co-founded EXAT 51 but was also a crucial contributor to the New Tendencies, an international movement during the 1960s.
+          - generic [ref=e47]: In 1962, Picelj initiated a series of his self-published “Edition a” art booklets, having released a total of seven publications up until 1964. Each issue of “Edition a” featured the work of one artist —mostly of a colleague whose work he admired. On top of that, Picelj designed, edited, and printed these all by himself. The visually most striking part of these 16×16 cm booklets was their covers, which featured the lowercase letter “a”, silk-screened in a different, vibrant color for each of these issues. The letter itself appears to be a modified version of Helvetica, a tremendously popular typeface during that period. Concurrently, most European designers of that time sought clarity and visual unity, making modernism a powerful force in global graphic design, with its influence being palpable even today. Propelled by the work of Swiss masters—like Josef Müller-Brockmann, Armin Hofmann, and Emil Ruder—and the widespread use of the Helvetica typeface, modernism swiftly conquered the world, later even bearing the name International Style. The resulting designs were eclectic, vibrant, and infused with modernist energy. In large part thanks to Picelj, who “brought Helvetica to Croatia”, this style was cherished locally as well, putting Zagreb and Croatia on the International Style map.
+          - generic [ref=e50]:
+            - generic [ref=e51]:
+              - img "type" [ref=e52]
+              - img "type" [ref=e53]
+            - generic [ref=e54]: Exat started as a redrawing of a single letter “a” and the desire to craft a typographic world around it.
+        - generic [ref=e56]:
+          - img "2" [ref=e58]
+          - generic [ref=e59]: Hot Type constructed a typeface that would bear witness to the local story of homeland — Croatia, but also be used by creatives all around the world, without necessarily having to know how it came to be.
+      - generic [ref=e65]:
+        - generic [ref=e66]: →
+        - heading "Exat strikes a balance between form and function, neutrality and character." [level=2] [ref=e69]
+      - generic [ref=e70]:
+        - img "ex" [ref=e72]
+        - img "ex" [ref=e74]
+        - img "ex" [ref=e76]
+        - img "ex" [ref=e78]
+        - img "ex" [ref=e80]
+        - img "ex" [ref=e82]
+        - img "ex" [ref=e84]
+        - img "ex" [ref=e86]
+        - img "ex" [ref=e88]
+        - img "ex" [ref=e90]
+        - img "ex" [ref=e92]
+        - img "ex" [ref=e94]
+        - img "ex" [ref=e96]
+        - img "ex" [ref=e98]
+        - img "ex" [ref=e100]
+        - img "ex" [ref=e102]
+        - img "ex" [ref=e104]
+        - img "ex" [ref=e106]
+        - img "ex" [ref=e108]
+        - img "ex" [ref=e110]
+        - img "ex" [ref=e112]
+        - img "ex" [ref=e114]
+        - img "ex" [ref=e116]
+        - img "ex" [ref=e118]
+        - img "ex" [ref=e120]
+        - img "ex" [ref=e122]
+        - img "ex" [ref=e124]
+        - img "ex" [ref=e126]
+        - img "ex" [ref=e128]
+        - img "ex" [ref=e130]
+        - img "ex" [ref=e132]
+        - img "ex" [ref=e134]
+        - img "ex" [ref=e136]
+        - img "ex" [ref=e138]
+        - img "ex" [ref=e140]
+    - generic [ref=e142]:
+      - generic [ref=e143]: ● Type tester
+      - generic [ref=e146]:
+        - combobox "Font style selection dropdown" [ref=e148]:
+          - option "Exat" [selected]
+          - option "Exat Condensed"
+          - option "Exat Wide"
+        - combobox "Font weight selection dropdown" [ref=e150]:
+          - option "Extra Light"
+          - option "Light"
+          - option "Regular"
+          - option "Medium" [selected]
+          - option "Bold"
+          - option "Extra Bold"
+          - option "Black"
+        - generic [ref=e152]:
+          - text: Size
+          - slider "110px" [ref=e154] [cursor=pointer]: "110"
+        - generic [ref=e156]:
+          - text: Line Height
+          - slider "87%" [ref=e158] [cursor=pointer]: "87"
+        - generic [ref=e160]:
+          - text: Letter Spacing
+          - slider "0%" [ref=e162] [cursor=pointer]: "0"
+        - generic [ref=e164]:
+          - generic [ref=e165] [cursor=pointer]
+          - generic [ref=e167] [cursor=pointer]
+          - generic [ref=e169] [cursor=pointer]
+          - generic [ref=e171] [cursor=pointer]
+        - generic [ref=e174]:
+          - generic [ref=e175] [cursor=pointer]
+          - generic [ref=e176] [cursor=pointer]
+          - generic [ref=e177] [cursor=pointer]
+          - generic [ref=e178] [cursor=pointer]
+          - generic [ref=e179] [cursor=pointer]
+      - textbox "Playground area for testing font" [ref=e180]: EXAT 51 is the pioneering Croatian art and architecture collective of the 1950s.
+    - generic [ref=e182]:
+      - generic [ref=e183]:
+        - generic [ref=e184]:
+          - generic [ref=e185]: "28"
+          - generic [ref=e186]: "28"
+          - generic [ref=e187]: "28"
+          - generic [ref=e188]: "28"
+          - generic [ref=e189]: "28"
+          - generic [ref=e190]: "28"
+          - generic [ref=e191]: "28"
+          - generic [ref=e192]: "28"
+          - generic [ref=e193]: "28"
+          - generic [ref=e194]: "28"
+        - generic [ref=e195]:
+          - generic [ref=e196]:
+            - generic [ref=e197]: modernism
+            - img "m" [ref=e199]
+          - generic [ref=e200]: becić dabac detoni džamonja horvat knifer meštrović murtić petlevski picelj richter srnec vaništa
+      - generic [ref=e228]:
+        - img "example" [ref=e231]
+        - generic [ref=e318]: Modernism in Croatia emerged as part of broader European trends during the late 19th and early 20th centuries, reflecting the nation’s unique cultural and historical context. The movement gained prominence in architecture, literature, painting, and design, where Croatian artists sought to balance international modernist ideals with local traditions and identities. Key influences included the Vienna Secession, Bauhaus, and other European avant-garde movements, which inspired Croatian creatives to challenge classical forms and embrace innovation.
+      - generic [ref=e324]:
+        - generic [ref=e325]: Croatian modernism developed as part of the broader European modernist movement, yet it retained a unique identity shaped by the country’s cultural traditions and socio-political circumstances. It flourished in the arts, architecture, and literature, leaving a lasting legacy on Croatian culture.
+        - generic [ref=e326]: The modernist movement in Croatia during the early 20th century marked a period of significant innovation across various artistic disciplines. Influenced by European trends like the Vienna Secession, Cubism, and Bauhaus, Croatian modernists sought to merge international styles with a strong sense of national identity. This synthesis is particularly evident in architecture, where figures such as Drago Ibler and Stjepan Planić created iconic works blending functionalism with local aesthetics. Literature also flourished during this period, with Miroslav Krleža at the forefront, using modernist techniques to critique social and political realities. In the visual arts, Josip Račić and the Munich Circle introduced expressive and symbolic elements that later evolved into abstraction. The EXAT 51 group, established in 1950, became a pivotal force in advancing modernist ideals in post-war Croatia, promoting abstract art and connecting Croatian modernism to global movements. Despite political and cultural challenges, Croatian modernism achieved remarkable innovation, cementing its place as a key chapter in the country’s cultural history.
+    - generic [ref=e352]:
+      - generic [ref=e353]: ● Glyphs for all occasions
+      - generic [ref=e356]:
+        - generic [ref=e357]: Extensive Character Set
+        - generic [ref=e359]: Exat consists of a whopping 1715 glyphs per style, ensuring adaptability across various design contexts. The font includes many sets of numerals, symbols, standard and uppercase punctuation, extensive currency symbol support, circled and squared letters and numbers, math symbols, arrows—and even a dingbat set. All this makes Exat a powerful typographic tool, aimed to aid in tackling your most demanding tasks.
+      - generic [ref=e361]:
+        - generic [ref=e362]:
+          - img "example" [ref=e366]
+          - img "example" [ref=e368]
+        - generic [ref=e370]:
+          - img "example" [ref=e371]
+          - img "example" [ref=e372]
+          - img "example" [ref=e373]
+      - generic [ref=e374]:
+        - generic [ref=e376]:
+          - img "size" [ref=e377]
+          - generic [ref=e378]: Exat has a range of glyphs, including some alternate symbols, making it flexible for all kinds of design projects.
+        - generic [ref=e380]:
+          - img "circle" [ref=e381]
+          - img "circle" [ref=e382]
+          - img "circle" [ref=e383]
+          - img "circle" [ref=e384]
+          - img "circle" [ref=e385]
+          - img "circle" [ref=e386]
+          - img "circle" [ref=e387]
+          - img "circle" [ref=e388]
+    - generic [ref=e389]:
+      - generic [ref=e390]:
+        - generic [ref=e391]: Glyphset
+        - generic [ref=e394]:
+          - generic [ref=e395]:
+            - generic [ref=e397] [cursor=pointer]: ● Uppercase, Lowercase & Accented
+            - generic [ref=e404]:
+              - generic [ref=e405]:
+                - generic [ref=e406] [cursor=pointer]: A
+                - generic [ref=e407] [cursor=pointer]: B
+                - generic [ref=e408] [cursor=pointer]: C
+                - generic [ref=e409] [cursor=pointer]: D
+                - generic [ref=e410] [cursor=pointer]: E
+                - generic [ref=e411] [cursor=pointer]: F
+                - generic [ref=e412] [cursor=pointer]: G
+                - generic [ref=e413] [cursor=pointer]: H
+                - generic [ref=e414] [cursor=pointer]: I
+                - generic [ref=e415] [cursor=pointer]: J
+                - generic [ref=e416] [cursor=pointer]: K
+                - generic [ref=e417] [cursor=pointer]: L
+                - generic [ref=e418] [cursor=pointer]: M
+                - generic [ref=e419] [cursor=pointer]: "N"
+                - generic [ref=e420] [cursor=pointer]: O
+                - generic [ref=e421] [cursor=pointer]: P
+                - generic [ref=e422] [cursor=pointer]: R
+                - generic [ref=e423] [cursor=pointer]: Q
+                - generic [ref=e424] [cursor=pointer]: S
+                - generic [ref=e425] [cursor=pointer]: T
+                - generic [ref=e426] [cursor=pointer]: U
+                - generic [ref=e427] [cursor=pointer]: V
+                - generic [ref=e428] [cursor=pointer]: W
+                - generic [ref=e429] [cursor=pointer]: X
+                - generic [ref=e430] [cursor=pointer]: "Y"
+                - generic [ref=e431] [cursor=pointer]: Z
+                - generic [ref=e432] [cursor=pointer]: a
+                - generic [ref=e433] [cursor=pointer]: b
+                - generic [ref=e434] [cursor=pointer]: c
+                - generic [ref=e435] [cursor=pointer]: d
+                - generic [ref=e436] [cursor=pointer]: e
+                - generic [ref=e437] [cursor=pointer]: f
+                - generic [ref=e438] [cursor=pointer]: g
+                - generic [ref=e439] [cursor=pointer]: h
+                - generic [ref=e440] [cursor=pointer]: i
+                - generic [ref=e441] [cursor=pointer]: j
+                - generic [ref=e442] [cursor=pointer]: k
+                - generic [ref=e443] [cursor=pointer]: l
+                - generic [ref=e444] [cursor=pointer]: m
+                - generic [ref=e445] [cursor=pointer]: "n"
+                - generic [ref=e446] [cursor=pointer]: o
+                - generic [ref=e447] [cursor=pointer]: p
+                - generic [ref=e448] [cursor=pointer]: r
+                - generic [ref=e449] [cursor=pointer]: q
+                - generic [ref=e450] [cursor=pointer]: s
+                - generic [ref=e451] [cursor=pointer]: t
+                - generic [ref=e452] [cursor=pointer]: u
+                - generic [ref=e453] [cursor=pointer]: v
+                - generic [ref=e454] [cursor=pointer]: w
+                - generic [ref=e455] [cursor=pointer]: x
+                - generic [ref=e456] [cursor=pointer]: "y"
+                - generic [ref=e457] [cursor=pointer]: z
+                - generic [ref=e458] [cursor=pointer]: Á
+                - generic [ref=e459] [cursor=pointer]: Ă
+                - generic [ref=e460] [cursor=pointer]: Ǎ
+                - generic [ref=e461] [cursor=pointer]: Â
+                - generic [ref=e462] [cursor=pointer]: Ä
+                - generic [ref=e463] [cursor=pointer]: Ạ
+                - generic [ref=e464] [cursor=pointer]: À
+                - generic [ref=e465] [cursor=pointer]: Ā
+                - generic [ref=e466] [cursor=pointer]: Ą
+                - generic [ref=e467] [cursor=pointer]: Å
+                - generic [ref=e468] [cursor=pointer]: Ã
+                - generic [ref=e469] [cursor=pointer]: Ắ
+                - generic [ref=e470] [cursor=pointer]: Ặ
+                - generic [ref=e471] [cursor=pointer]: Ằ
+                - generic [ref=e472] [cursor=pointer]: Ẳ
+                - generic [ref=e473] [cursor=pointer]: Ẵ
+                - generic [ref=e474] [cursor=pointer]: Ấ
+                - generic [ref=e475] [cursor=pointer]: Ậ
+                - generic [ref=e476] [cursor=pointer]: Ầ
+                - generic [ref=e477] [cursor=pointer]: Ẩ
+                - generic [ref=e478] [cursor=pointer]: Ẫ
+                - generic [ref=e479] [cursor=pointer]: Ả
+                - generic [ref=e480] [cursor=pointer]: Æ
+                - generic [ref=e481] [cursor=pointer]: Ǽ
+                - generic [ref=e482] [cursor=pointer]: Ǣ
+                - generic [ref=e483] [cursor=pointer]: Ḅ
+                - generic [ref=e484] [cursor=pointer]: Ɓ
+                - generic [ref=e485] [cursor=pointer]: Ć
+                - generic [ref=e486] [cursor=pointer]: Č
+                - generic [ref=e487] [cursor=pointer]: Ç
+                - generic [ref=e488] [cursor=pointer]: Ĉ
+                - generic [ref=e489] [cursor=pointer]: Ċ
+                - generic [ref=e490] [cursor=pointer]: Ð
+                - generic [ref=e491] [cursor=pointer]: Ď
+                - generic [ref=e492] [cursor=pointer]: Đ
+                - generic [ref=e493] [cursor=pointer]: Ḍ
+                - generic [ref=e494] [cursor=pointer]: Ɗ
+                - generic [ref=e495] [cursor=pointer]: Ḏ
+                - generic [ref=e496] [cursor=pointer]: É
+                - generic [ref=e497] [cursor=pointer]: Ĕ
+                - generic [ref=e498] [cursor=pointer]: Ě
+                - generic [ref=e499] [cursor=pointer]: Ȩ
+                - generic [ref=e500] [cursor=pointer]: Ê
+                - generic [ref=e501] [cursor=pointer]: Ế
+                - generic [ref=e502] [cursor=pointer]: Ệ
+                - generic [ref=e503] [cursor=pointer]: Ề
+                - generic [ref=e504] [cursor=pointer]: Ể
+                - generic [ref=e505] [cursor=pointer]: Ễ
+                - generic [ref=e506] [cursor=pointer]: Ë
+                - generic [ref=e507] [cursor=pointer]: Ė
+                - generic [ref=e508] [cursor=pointer]: Ẹ
+                - generic [ref=e509] [cursor=pointer]: È
+                - generic [ref=e510] [cursor=pointer]: Ē
+                - generic [ref=e511] [cursor=pointer]: Ę
+                - generic [ref=e512] [cursor=pointer]: Ɛ
+                - generic [ref=e513] [cursor=pointer]: Ǝ
+                - generic [ref=e514] [cursor=pointer]: Ẽ
+                - generic [ref=e515] [cursor=pointer]: Ẻ
+                - generic [ref=e516] [cursor=pointer]: Ğ
+                - generic [ref=e517] [cursor=pointer]: Ĝ
+                - generic [ref=e518] [cursor=pointer]: Ģ
+                - generic [ref=e519] [cursor=pointer]: Ġ
+                - generic [ref=e520] [cursor=pointer]: Ḡ
+                - generic [ref=e521] [cursor=pointer]: Ǧ
+                - generic [ref=e522] [cursor=pointer]: Ħ
+                - generic [ref=e523] [cursor=pointer]: Ḫ
+                - generic [ref=e524] [cursor=pointer]: Ḩ
+                - generic [ref=e525] [cursor=pointer]: Ĥ
+                - generic [ref=e526] [cursor=pointer]: Ḧ
+                - generic [ref=e527] [cursor=pointer]: Ḥ
+                - generic [ref=e528] [cursor=pointer]: Í
+                - generic [ref=e529] [cursor=pointer]: Ĭ
+                - generic [ref=e530] [cursor=pointer]: Ǐ
+                - generic [ref=e531] [cursor=pointer]: Î
+                - generic [ref=e532] [cursor=pointer]: Ï
+                - generic [ref=e533] [cursor=pointer]: İ
+                - generic [ref=e534] [cursor=pointer]: Ị
+                - generic [ref=e535] [cursor=pointer]: Ì
+                - generic [ref=e536] [cursor=pointer]: Ỉ
+                - generic [ref=e537] [cursor=pointer]: Ī
+                - generic [ref=e538] [cursor=pointer]: Į
+                - generic [ref=e539] [cursor=pointer]: Ɨ
+                - generic [ref=e540] [cursor=pointer]: Ĩ
+                - generic [ref=e541] [cursor=pointer]: Ĳ
+                - generic [ref=e542] [cursor=pointer]: Ĵ
+                - generic [ref=e543] [cursor=pointer]: Ķ
+                - generic [ref=e544] [cursor=pointer]: Ḳ
+                - generic [ref=e545] [cursor=pointer]: Ḵ
+                - generic [ref=e546] [cursor=pointer]: Ƙ
+                - generic [ref=e547] [cursor=pointer]: Ĺ
+                - generic [ref=e548] [cursor=pointer]: Ľ
+                - generic [ref=e549] [cursor=pointer]: Ļ
+                - generic [ref=e550] [cursor=pointer]: Ḷ
+                - generic [ref=e551] [cursor=pointer]: Ḹ
+                - generic [ref=e552] [cursor=pointer]: Ŀ
+                - generic [ref=e553] [cursor=pointer]: Ḻ
+                - generic [ref=e554] [cursor=pointer]: Ł
+                - generic [ref=e555] [cursor=pointer]: Ṁ
+                - generic [ref=e556] [cursor=pointer]: Ṃ
+                - generic [ref=e557] [cursor=pointer]: Ń
+                - generic [ref=e558] [cursor=pointer]: Ň
+                - generic [ref=e559] [cursor=pointer]: Ņ
+                - generic [ref=e560] [cursor=pointer]: Ṅ
+                - generic [ref=e561] [cursor=pointer]: Ṇ
+                - generic [ref=e562] [cursor=pointer]: Ɲ
+                - generic [ref=e563] [cursor=pointer]: Ṉ
+                - generic [ref=e564] [cursor=pointer]: Ñ
+                - generic [ref=e565] [cursor=pointer]: Ŋ
+                - generic [ref=e566] [cursor=pointer]: Ó
+                - generic [ref=e567] [cursor=pointer]: Ŏ
+                - generic [ref=e568] [cursor=pointer]: Ǒ
+                - generic [ref=e569] [cursor=pointer]: Ô
+                - generic [ref=e570] [cursor=pointer]: Ố
+                - generic [ref=e571] [cursor=pointer]: Ộ
+                - generic [ref=e572] [cursor=pointer]: Ồ
+                - generic [ref=e573] [cursor=pointer]: Ổ
+                - generic [ref=e574] [cursor=pointer]: Ỗ
+                - generic [ref=e575] [cursor=pointer]: Ỏ
+                - generic [ref=e576] [cursor=pointer]: Ơ
+                - generic [ref=e577] [cursor=pointer]: Ớ
+                - generic [ref=e578] [cursor=pointer]: Ợ
+                - generic [ref=e579] [cursor=pointer]: Ờ
+                - generic [ref=e580] [cursor=pointer]: Ở
+                - generic [ref=e581] [cursor=pointer]: Ỡ
+                - generic [ref=e582] [cursor=pointer]: Ö
+                - generic [ref=e583] [cursor=pointer]: Ọ
+                - generic [ref=e584] [cursor=pointer]: Ò
+                - generic [ref=e585] [cursor=pointer]: Ő
+                - generic [ref=e586] [cursor=pointer]: Ō
+                - generic [ref=e587] [cursor=pointer]: Ɔ
+                - generic [ref=e588] [cursor=pointer]: Ø
+                - generic [ref=e589] [cursor=pointer]: Ǿ
+                - generic [ref=e590] [cursor=pointer]: Õ
+                - generic [ref=e591] [cursor=pointer]: Œ
+                - generic [ref=e592] [cursor=pointer]: Ṗ
+                - generic [ref=e593] [cursor=pointer]: Þ
+                - generic [ref=e594] [cursor=pointer]: Ŕ
+                - generic [ref=e595] [cursor=pointer]: Ř
+                - generic [ref=e596] [cursor=pointer]: Ŗ
+                - generic [ref=e597] [cursor=pointer]: Ṙ
+                - generic [ref=e598] [cursor=pointer]: Ṛ
+                - generic [ref=e599] [cursor=pointer]: Ṝ
+                - generic [ref=e600] [cursor=pointer]: Ṟ
+                - generic [ref=e601] [cursor=pointer]: Ś
+                - generic [ref=e602] [cursor=pointer]: Š
+                - generic [ref=e603] [cursor=pointer]: Ş
+                - generic [ref=e604] [cursor=pointer]: Ŝ
+                - generic [ref=e605] [cursor=pointer]: Ș
+                - generic [ref=e606] [cursor=pointer]: Ṣ
+                - generic [ref=e607] [cursor=pointer]: ẞ
+                - generic [ref=e608] [cursor=pointer]: Ə
+                - generic [ref=e609] [cursor=pointer]: Ŧ
+                - generic [ref=e610] [cursor=pointer]: Ť
+                - generic [ref=e611] [cursor=pointer]: Ţ
+                - generic [ref=e612] [cursor=pointer]: Ț
+                - generic [ref=e613] [cursor=pointer]: Ṭ
+                - generic [ref=e614] [cursor=pointer]: Ṯ
+                - generic [ref=e615] [cursor=pointer]: Ú
+                - generic [ref=e616] [cursor=pointer]: Ŭ
+                - generic [ref=e617] [cursor=pointer]: Ǔ
+                - generic [ref=e618] [cursor=pointer]: Û
+                - generic [ref=e619] [cursor=pointer]: Ü
+                - generic [ref=e620] [cursor=pointer]: Ǘ
+                - generic [ref=e621] [cursor=pointer]: Ǚ
+                - generic [ref=e622] [cursor=pointer]: Ǜ
+                - generic [ref=e623] [cursor=pointer]: Ǖ
+                - generic [ref=e624] [cursor=pointer]: Ủ
+                - generic [ref=e625] [cursor=pointer]: Ư
+                - generic [ref=e626] [cursor=pointer]: Ứ
+                - generic [ref=e627] [cursor=pointer]: Ự
+                - generic [ref=e628] [cursor=pointer]: Ừ
+                - generic [ref=e629] [cursor=pointer]: Ử
+                - generic [ref=e630] [cursor=pointer]: Ữ
+                - generic [ref=e631] [cursor=pointer]: Ụ
+                - generic [ref=e632] [cursor=pointer]: Ù
+                - generic [ref=e633] [cursor=pointer]: Ű
+                - generic [ref=e634] [cursor=pointer]: Ū
+                - generic [ref=e635] [cursor=pointer]: Ų
+                - generic [ref=e636] [cursor=pointer]: Ů
+                - generic [ref=e637] [cursor=pointer]: Ũ
+                - generic [ref=e638] [cursor=pointer]: Ʌ
+                - generic [ref=e639] [cursor=pointer]: Ẃ
+                - generic [ref=e640] [cursor=pointer]: Ŵ
+                - generic [ref=e641] [cursor=pointer]: Ẅ
+                - generic [ref=e642] [cursor=pointer]: Ẉ
+                - generic [ref=e643] [cursor=pointer]: Ẁ
+                - generic [ref=e644] [cursor=pointer]: Ẍ
+                - generic [ref=e645] [cursor=pointer]: Ý
+                - generic [ref=e646] [cursor=pointer]: Ŷ
+                - generic [ref=e647] [cursor=pointer]: Ÿ
+                - generic [ref=e648] [cursor=pointer]: Ẏ
+                - generic [ref=e649] [cursor=pointer]: Ỵ
+                - generic [ref=e650] [cursor=pointer]: Ỳ
+                - generic [ref=e651] [cursor=pointer]: Ƴ
+                - generic [ref=e652] [cursor=pointer]: Ỷ
+                - generic [ref=e653] [cursor=pointer]: Ỹ
+                - generic [ref=e654] [cursor=pointer]: Ȳ
+                - generic [ref=e655] [cursor=pointer]: Ź
+                - generic [ref=e656] [cursor=pointer]: Ž
+                - generic [ref=e657] [cursor=pointer]: Ż
+                - generic [ref=e658] [cursor=pointer]: Ẓ
+                - generic [ref=e659] [cursor=pointer]: Ẕ
+                - generic [ref=e660] [cursor=pointer]: á
+                - generic [ref=e661] [cursor=pointer]: ă
+                - generic [ref=e662] [cursor=pointer]: ắ
+                - generic [ref=e663] [cursor=pointer]: ặ
+                - generic [ref=e664] [cursor=pointer]: ằ
+                - generic [ref=e665] [cursor=pointer]: ẳ
+                - generic [ref=e666] [cursor=pointer]: ẵ
+                - generic [ref=e667] [cursor=pointer]: ǎ
+                - generic [ref=e668] [cursor=pointer]: â
+                - generic [ref=e669] [cursor=pointer]: ấ
+                - generic [ref=e670] [cursor=pointer]: ậ
+                - generic [ref=e671] [cursor=pointer]: ầ
+                - generic [ref=e672] [cursor=pointer]: ẩ
+                - generic [ref=e673] [cursor=pointer]: ẫ
+                - generic [ref=e674] [cursor=pointer]: ä
+                - generic [ref=e675] [cursor=pointer]: ạ
+                - generic [ref=e676] [cursor=pointer]: à
+                - generic [ref=e677] [cursor=pointer]: ả
+                - generic [ref=e678] [cursor=pointer]: ā
+                - generic [ref=e679] [cursor=pointer]: ą
+                - generic [ref=e680] [cursor=pointer]: å
+                - generic [ref=e681] [cursor=pointer]: ã
+                - generic [ref=e682] [cursor=pointer]: æ
+                - generic [ref=e683] [cursor=pointer]: ǽ
+                - generic [ref=e684] [cursor=pointer]: ǣ
+                - generic [ref=e685] [cursor=pointer]: ḅ
+                - generic [ref=e686] [cursor=pointer]: ɓ
+                - generic [ref=e687] [cursor=pointer]: ć
+                - generic [ref=e688] [cursor=pointer]: č
+                - generic [ref=e689] [cursor=pointer]: ç
+                - generic [ref=e690] [cursor=pointer]: ĉ
+                - generic [ref=e691] [cursor=pointer]: ċ
+                - generic [ref=e692] [cursor=pointer]: ð
+                - generic [ref=e693] [cursor=pointer]: ď
+                - generic [ref=e694] [cursor=pointer]: đ
+                - generic [ref=e695] [cursor=pointer]: ḍ
+                - generic [ref=e696] [cursor=pointer]: ḏ
+                - generic [ref=e697] [cursor=pointer]: ɗ
+                - generic [ref=e698] [cursor=pointer]: é
+                - generic [ref=e699] [cursor=pointer]: ĕ
+                - generic [ref=e700] [cursor=pointer]: ě
+                - generic [ref=e701] [cursor=pointer]: ȩ
+                - generic [ref=e702] [cursor=pointer]: ê
+                - generic [ref=e703] [cursor=pointer]: ế
+                - generic [ref=e704] [cursor=pointer]: ệ
+                - generic [ref=e705] [cursor=pointer]: ề
+                - generic [ref=e706] [cursor=pointer]: ể
+                - generic [ref=e707] [cursor=pointer]: ễ
+                - generic [ref=e708] [cursor=pointer]: ë
+                - generic [ref=e709] [cursor=pointer]: ė
+                - generic [ref=e710] [cursor=pointer]: ẹ
+                - generic [ref=e711] [cursor=pointer]: è
+                - generic [ref=e712] [cursor=pointer]: ẻ
+                - generic [ref=e713] [cursor=pointer]: ē
+                - generic [ref=e714] [cursor=pointer]: ę
+                - generic [ref=e715] [cursor=pointer]: ɛ
+                - generic [ref=e716] [cursor=pointer]: ẽ
+                - generic [ref=e717] [cursor=pointer]: ǝ
+                - generic [ref=e718] [cursor=pointer]: ə
+                - generic [ref=e719] [cursor=pointer]: ğ
+                - generic [ref=e720] [cursor=pointer]: ĝ
+                - generic [ref=e721] [cursor=pointer]: ģ
+                - generic [ref=e722] [cursor=pointer]: ġ
+                - generic [ref=e723] [cursor=pointer]: ḡ
+                - generic [ref=e724] [cursor=pointer]: ǧ
+                - generic [ref=e725] [cursor=pointer]: ħ
+                - generic [ref=e726] [cursor=pointer]: ḫ
+                - generic [ref=e727] [cursor=pointer]: ĥ
+                - generic [ref=e728] [cursor=pointer]: ḩ
+                - generic [ref=e729] [cursor=pointer]: ḧ
+                - generic [ref=e730] [cursor=pointer]: ḥ
+                - generic [ref=e731] [cursor=pointer]: ẖ
+                - generic [ref=e732] [cursor=pointer]: ı
+                - generic [ref=e733] [cursor=pointer]: í
+                - generic [ref=e734] [cursor=pointer]: ĭ
+                - generic [ref=e735] [cursor=pointer]: ǐ
+                - generic [ref=e736] [cursor=pointer]: î
+                - generic [ref=e737] [cursor=pointer]: ï
+                - generic [ref=e738] [cursor=pointer]: ị
+                - generic [ref=e739] [cursor=pointer]: ì
+                - generic [ref=e740] [cursor=pointer]: ỉ
+                - generic [ref=e741] [cursor=pointer]: ī
+                - generic [ref=e742] [cursor=pointer]: į
+                - generic [ref=e743] [cursor=pointer]: ɨ
+                - generic [ref=e744] [cursor=pointer]: ĩ
+                - generic [ref=e745] [cursor=pointer]: í
+                - generic [ref=e746] [cursor=pointer]: j
+                - generic [ref=e747] [cursor=pointer]: ĳ
+                - generic [ref=e748] [cursor=pointer]: j
+                - generic [ref=e749] [cursor=pointer]: ȷ
+                - generic [ref=e750] [cursor=pointer]: ĵ
+                - generic [ref=e751] [cursor=pointer]: ķ
+                - generic [ref=e752] [cursor=pointer]: ḳ
+                - generic [ref=e753] [cursor=pointer]: ḵ
+                - generic [ref=e754] [cursor=pointer]: ƙ
+                - generic [ref=e755] [cursor=pointer]: ĺ
+                - generic [ref=e756] [cursor=pointer]: ľ
+                - generic [ref=e757] [cursor=pointer]: ļ
+                - generic [ref=e758] [cursor=pointer]: ŀ
+                - generic [ref=e759] [cursor=pointer]: ḷ
+                - generic [ref=e760] [cursor=pointer]: ḹ
+                - generic [ref=e761] [cursor=pointer]: ḻ
+                - generic [ref=e762] [cursor=pointer]: ł
+                - generic [ref=e763] [cursor=pointer]: ṁ
+                - generic [ref=e764] [cursor=pointer]: ṃ
+                - generic [ref=e765] [cursor=pointer]: ń
+                - generic [ref=e766] [cursor=pointer]: ň
+                - generic [ref=e767] [cursor=pointer]: ņ
+                - generic [ref=e768] [cursor=pointer]: ṅ
+                - generic [ref=e769] [cursor=pointer]: ṇ
+                - generic [ref=e770] [cursor=pointer]: ɲ
+                - generic [ref=e771] [cursor=pointer]: ṉ
+                - generic [ref=e772] [cursor=pointer]: ñ
+                - generic [ref=e773] [cursor=pointer]: ŋ
+                - generic [ref=e774] [cursor=pointer]: ó
+                - generic [ref=e775] [cursor=pointer]: ŏ
+                - generic [ref=e776] [cursor=pointer]: ǒ
+                - generic [ref=e777] [cursor=pointer]: ô
+                - generic [ref=e778] [cursor=pointer]: ố
+                - generic [ref=e779] [cursor=pointer]: ộ
+                - generic [ref=e780] [cursor=pointer]: ồ
+                - generic [ref=e781] [cursor=pointer]: ổ
+                - generic [ref=e782] [cursor=pointer]: ỗ
+                - generic [ref=e783] [cursor=pointer]: ö
+                - generic [ref=e784] [cursor=pointer]: ọ
+                - generic [ref=e785] [cursor=pointer]: ò
+                - generic [ref=e786] [cursor=pointer]: ỏ
+                - generic [ref=e787] [cursor=pointer]: ơ
+                - generic [ref=e788] [cursor=pointer]: ớ
+                - generic [ref=e789] [cursor=pointer]: ợ
+                - generic [ref=e790] [cursor=pointer]: ờ
+                - generic [ref=e791] [cursor=pointer]: ở
+                - generic [ref=e792] [cursor=pointer]: ỡ
+                - generic [ref=e793] [cursor=pointer]: ő
+                - generic [ref=e794] [cursor=pointer]: ō
+                - generic [ref=e795] [cursor=pointer]: ɔ
+                - generic [ref=e796] [cursor=pointer]: ø
+                - generic [ref=e797] [cursor=pointer]: ǿ
+                - generic [ref=e798] [cursor=pointer]: õ
+                - generic [ref=e799] [cursor=pointer]: œ
+                - generic [ref=e800] [cursor=pointer]: ṗ
+                - generic [ref=e801] [cursor=pointer]: þ
+                - generic [ref=e802] [cursor=pointer]: ŕ
+                - generic [ref=e803] [cursor=pointer]: ř
+                - generic [ref=e804] [cursor=pointer]: ŗ
+                - generic [ref=e805] [cursor=pointer]: ṙ
+                - generic [ref=e806] [cursor=pointer]: ṛ
+                - generic [ref=e807] [cursor=pointer]: ṝ
+                - generic [ref=e808] [cursor=pointer]: ṟ
+                - generic [ref=e809] [cursor=pointer]: ś
+                - generic [ref=e810] [cursor=pointer]: š
+                - generic [ref=e811] [cursor=pointer]: ş
+                - generic [ref=e812] [cursor=pointer]: ŝ
+                - generic [ref=e813] [cursor=pointer]: ș
+                - generic [ref=e814] [cursor=pointer]: ṣ
+                - generic [ref=e815] [cursor=pointer]: ß
+                - generic [ref=e816] [cursor=pointer]: ŧ
+                - generic [ref=e817] [cursor=pointer]: ť
+                - generic [ref=e818] [cursor=pointer]: ţ
+                - generic [ref=e819] [cursor=pointer]: ț
+                - generic [ref=e820] [cursor=pointer]: ṭ
+                - generic [ref=e821] [cursor=pointer]: ṯ
+                - generic [ref=e822] [cursor=pointer]: ú
+                - generic [ref=e823] [cursor=pointer]: ŭ
+                - generic [ref=e824] [cursor=pointer]: ǔ
+                - generic [ref=e825] [cursor=pointer]: û
+                - generic [ref=e826] [cursor=pointer]: ü
+                - generic [ref=e827] [cursor=pointer]: ǘ
+                - generic [ref=e828] [cursor=pointer]: ǚ
+                - generic [ref=e829] [cursor=pointer]: ǜ
+                - generic [ref=e830] [cursor=pointer]: ǖ
+                - generic [ref=e831] [cursor=pointer]: ụ
+                - generic [ref=e832] [cursor=pointer]: ù
+                - generic [ref=e833] [cursor=pointer]: ủ
+                - generic [ref=e834] [cursor=pointer]: ư
+                - generic [ref=e835] [cursor=pointer]: ứ
+                - generic [ref=e836] [cursor=pointer]: ự
+                - generic [ref=e837] [cursor=pointer]: ừ
+                - generic [ref=e838] [cursor=pointer]: ử
+                - generic [ref=e839] [cursor=pointer]: ữ
+                - generic [ref=e840] [cursor=pointer]: ű
+                - generic [ref=e841] [cursor=pointer]: ū
+                - generic [ref=e842] [cursor=pointer]: ų
+                - generic [ref=e843] [cursor=pointer]: ů
+                - generic [ref=e844] [cursor=pointer]: ũ
+                - generic [ref=e845] [cursor=pointer]: ʌ
+                - generic [ref=e846] [cursor=pointer]: ẃ
+                - generic [ref=e847] [cursor=pointer]: ŵ
+                - generic [ref=e848] [cursor=pointer]: ẅ
+                - generic [ref=e849] [cursor=pointer]: ẉ
+                - generic [ref=e850] [cursor=pointer]: ẁ
+                - generic [ref=e851] [cursor=pointer]: ẍ
+                - generic [ref=e852] [cursor=pointer]: ý
+                - generic [ref=e853] [cursor=pointer]: ŷ
+                - generic [ref=e854] [cursor=pointer]: ÿ
+                - generic [ref=e855] [cursor=pointer]: ẏ
+                - generic [ref=e856] [cursor=pointer]: ỵ
+                - generic [ref=e857] [cursor=pointer]: ỳ
+                - generic [ref=e858] [cursor=pointer]: ƴ
+                - generic [ref=e859] [cursor=pointer]: ỷ
+                - generic [ref=e860] [cursor=pointer]: ỹ
+                - generic [ref=e861] [cursor=pointer]: ȳ
+                - generic [ref=e862] [cursor=pointer]: ź
+                - generic [ref=e863] [cursor=pointer]: ž
+                - generic [ref=e864] [cursor=pointer]: ż
+                - generic [ref=e865] [cursor=pointer]: ẓ
+                - generic [ref=e866] [cursor=pointer]: ẕ
+              - generic:
+                - generic:
+                  - generic: Cap height
+                  - generic: X height
+                - generic:
+                  - generic: Baseline
+                  - generic: Descender
+                - generic: č
+          - generic [ref=e867]:
+            - generic [ref=e869] [cursor=pointer]: ● Cyrillic
+            - generic [ref=e876]:
+              - generic [ref=e877]:
+                - generic [ref=e878] [cursor=pointer]: А
+                - generic [ref=e879] [cursor=pointer]: Б
+                - generic [ref=e880] [cursor=pointer]: В
+                - generic [ref=e881] [cursor=pointer]: Г
+                - generic [ref=e882] [cursor=pointer]: Ѓ
+                - generic [ref=e883] [cursor=pointer]: Ґ
+                - generic [ref=e884] [cursor=pointer]: Ғ
+                - generic [ref=e885] [cursor=pointer]: Д
+                - generic [ref=e886] [cursor=pointer]: Е
+                - generic [ref=e887] [cursor=pointer]: Ѐ
+                - generic [ref=e888] [cursor=pointer]: Ё
+                - generic [ref=e889] [cursor=pointer]: Я
+                - generic [ref=e890] [cursor=pointer]: Ю
+                - generic [ref=e891] [cursor=pointer]: Ж
+                - generic [ref=e892] [cursor=pointer]: З
+                - generic [ref=e893] [cursor=pointer]: И
+                - generic [ref=e894] [cursor=pointer]: Й
+                - generic [ref=e895] [cursor=pointer]: Ѝ
+                - generic [ref=e896] [cursor=pointer]: К
+                - generic [ref=e897] [cursor=pointer]: Ќ
+                - generic [ref=e898] [cursor=pointer]: Л
+                - generic [ref=e899] [cursor=pointer]: М
+                - generic [ref=e900] [cursor=pointer]: Н
+                - generic [ref=e901] [cursor=pointer]: О
+                - generic [ref=e902] [cursor=pointer]: П
+                - generic [ref=e903] [cursor=pointer]: Р
+                - generic [ref=e904] [cursor=pointer]: С
+                - generic [ref=e905] [cursor=pointer]: Т
+                - generic [ref=e906] [cursor=pointer]: У
+                - generic [ref=e907] [cursor=pointer]: Ў
+                - generic [ref=e908] [cursor=pointer]: Ф
+                - generic [ref=e909] [cursor=pointer]: Х
+                - generic [ref=e910] [cursor=pointer]: Ц
+                - generic [ref=e911] [cursor=pointer]: Ч
+                - generic [ref=e912] [cursor=pointer]: Ш
+                - generic [ref=e913] [cursor=pointer]: Щ
+                - generic [ref=e914] [cursor=pointer]: Џ
+                - generic [ref=e915] [cursor=pointer]: Ь
+                - generic [ref=e916] [cursor=pointer]: Ы
+                - generic [ref=e917] [cursor=pointer]: Ъ
+                - generic [ref=e918] [cursor=pointer]: Љ
+                - generic [ref=e919] [cursor=pointer]: Њ
+                - generic [ref=e920] [cursor=pointer]: Ѕ
+                - generic [ref=e921] [cursor=pointer]: Є
+                - generic [ref=e922] [cursor=pointer]: Э
+                - generic [ref=e923] [cursor=pointer]: І
+                - generic [ref=e924] [cursor=pointer]: Ї
+                - generic [ref=e925] [cursor=pointer]: Ј
+                - generic [ref=e926] [cursor=pointer]: Ћ
+                - generic [ref=e927] [cursor=pointer]: Ђ
+                - generic [ref=e928] [cursor=pointer]: Ѣ
+                - generic [ref=e929] [cursor=pointer]: Ѳ
+                - generic [ref=e930] [cursor=pointer]: Ѵ
+                - generic [ref=e931] [cursor=pointer]: Җ
+                - generic [ref=e932] [cursor=pointer]: Қ
+                - generic [ref=e933] [cursor=pointer]: Ҡ
+                - generic [ref=e934] [cursor=pointer]: Ң
+                - generic [ref=e935] [cursor=pointer]: Ԥ
+                - generic [ref=e936] [cursor=pointer]: Ҭ
+                - generic [ref=e937] [cursor=pointer]: Ү
+                - generic [ref=e938] [cursor=pointer]: Ұ
+                - generic [ref=e939] [cursor=pointer]: Ҳ
+                - generic [ref=e940] [cursor=pointer]: Ҵ
+                - generic [ref=e941] [cursor=pointer]: Ҷ
+                - generic [ref=e942] [cursor=pointer]: Һ
+                - generic [ref=e943] [cursor=pointer]: Ԧ
+                - generic [ref=e944] [cursor=pointer]: Ӏ
+                - generic [ref=e945] [cursor=pointer]: Ә
+                - generic [ref=e946] [cursor=pointer]: Ӣ
+                - generic [ref=e947] [cursor=pointer]: Ӯ
+                - generic [ref=e948] [cursor=pointer]: Ө
+                - generic [ref=e949] [cursor=pointer]: Д
+                - generic [ref=e950] [cursor=pointer]: Л
+                - generic [ref=e951] [cursor=pointer]: ӡ
+                - generic [ref=e952] [cursor=pointer]: Ф
+                - generic [ref=e953] [cursor=pointer]: а
+                - generic [ref=e954] [cursor=pointer]: б
+                - generic [ref=e955] [cursor=pointer]: в
+                - generic [ref=e956] [cursor=pointer]: г
+                - generic [ref=e957] [cursor=pointer]: ѓ
+                - generic [ref=e958] [cursor=pointer]: ґ
+                - generic [ref=e959] [cursor=pointer]: ғ
+                - generic [ref=e960] [cursor=pointer]: д
+                - generic [ref=e961] [cursor=pointer]: е
+                - generic [ref=e962] [cursor=pointer]: ѐ
+                - generic [ref=e963] [cursor=pointer]: я
+                - generic [ref=e964] [cursor=pointer]: ё
+                - generic [ref=e965] [cursor=pointer]: ю
+                - generic [ref=e966] [cursor=pointer]: ж
+                - generic [ref=e967] [cursor=pointer]: з
+                - generic [ref=e968] [cursor=pointer]: и
+                - generic [ref=e969] [cursor=pointer]: й
+                - generic [ref=e970] [cursor=pointer]: ѝ
+                - generic [ref=e971] [cursor=pointer]: к
+                - generic [ref=e972] [cursor=pointer]: ќ
+                - generic [ref=e973] [cursor=pointer]: л
+                - generic [ref=e974] [cursor=pointer]: м
+                - generic [ref=e975] [cursor=pointer]: н
+                - generic [ref=e976] [cursor=pointer]: о
+                - generic [ref=e977] [cursor=pointer]: п
+                - generic [ref=e978] [cursor=pointer]: р
+                - generic [ref=e979] [cursor=pointer]: с
+                - generic [ref=e980] [cursor=pointer]: т
+                - generic [ref=e981] [cursor=pointer]: у
+                - generic [ref=e982] [cursor=pointer]: ў
+                - generic [ref=e983] [cursor=pointer]: ф
+                - generic [ref=e984] [cursor=pointer]: х
+                - generic [ref=e985] [cursor=pointer]: ц
+                - generic [ref=e986] [cursor=pointer]: ч
+                - generic [ref=e987] [cursor=pointer]: ш
+                - generic [ref=e988] [cursor=pointer]: щ
+                - generic [ref=e989] [cursor=pointer]: џ
+                - generic [ref=e990] [cursor=pointer]: ь
+                - generic [ref=e991] [cursor=pointer]: ы
+                - generic [ref=e992] [cursor=pointer]: ъ
+                - generic [ref=e993] [cursor=pointer]: љ
+                - generic [ref=e994] [cursor=pointer]: њ
+                - generic [ref=e995] [cursor=pointer]: ѕ
+                - generic [ref=e996] [cursor=pointer]: є
+                - generic [ref=e997] [cursor=pointer]: э
+                - generic [ref=e998] [cursor=pointer]: і
+                - generic [ref=e999] [cursor=pointer]: ї
+                - generic [ref=e1000] [cursor=pointer]: ј
+                - generic [ref=e1001] [cursor=pointer]: ћ
+                - generic [ref=e1002] [cursor=pointer]: ђ
+                - generic [ref=e1003] [cursor=pointer]: ѣ
+                - generic [ref=e1004] [cursor=pointer]: ѳ
+                - generic [ref=e1005] [cursor=pointer]: ѵ
+                - generic [ref=e1006] [cursor=pointer]: җ
+                - generic [ref=e1007] [cursor=pointer]: қ
+                - generic [ref=e1008] [cursor=pointer]: ң
+                - generic [ref=e1009] [cursor=pointer]: ү
+                - generic [ref=e1010] [cursor=pointer]: ұ
+                - generic [ref=e1011] [cursor=pointer]: ҳ
+                - generic [ref=e1012] [cursor=pointer]: ҷ
+                - generic [ref=e1013] [cursor=pointer]: һ
+                - generic [ref=e1014] [cursor=pointer]: ӏ
+                - generic [ref=e1015] [cursor=pointer]: ә
+                - generic [ref=e1016] [cursor=pointer]: ӡ
+                - generic [ref=e1017] [cursor=pointer]: ӣ
+                - generic [ref=e1018] [cursor=pointer]: ө
+                - generic [ref=e1019] [cursor=pointer]: ӯ
+                - generic [ref=e1020] [cursor=pointer]: д
+                - generic [ref=e1021] [cursor=pointer]: г
+                - generic [ref=e1022] [cursor=pointer]: л
+                - generic [ref=e1023] [cursor=pointer]: ж
+                - generic [ref=e1024] [cursor=pointer]: з
+                - generic [ref=e1025] [cursor=pointer]: и
+                - generic [ref=e1026] [cursor=pointer]: й
+                - generic [ref=e1027] [cursor=pointer]: к
+                - generic [ref=e1028] [cursor=pointer]: ш
+                - generic [ref=e1029] [cursor=pointer]: щ
+                - generic [ref=e1030] [cursor=pointer]: ю
+                - generic [ref=e1031] [cursor=pointer]: ї
+                - generic [ref=e1032] [cursor=pointer]: б
+                - generic [ref=e1033] [cursor=pointer]: в
+                - generic [ref=e1034] [cursor=pointer]: ъ
+                - generic [ref=e1035] [cursor=pointer]: ь
+                - generic [ref=e1036] [cursor=pointer]: ԧ
+                - generic [ref=e1037] [cursor=pointer]: ҭ
+                - generic [ref=e1038] [cursor=pointer]: ҡ
+                - generic [ref=e1039] [cursor=pointer]: ҵ
+              - generic:
+                - generic:
+                  - generic: Cap height
+                  - generic: X height
+                - generic:
+                  - generic: Baseline
+                  - generic: Descender
+                - generic: č
+          - generic [ref=e1040]:
+            - generic [ref=e1042] [cursor=pointer]: ● Figures & Symbols
+            - generic [ref=e1049]:
+              - generic [ref=e1050]:
+                - generic [ref=e1051] [cursor=pointer]: "0"
+                - generic [ref=e1052] [cursor=pointer]: "1"
+                - generic [ref=e1053] [cursor=pointer]: "2"
+                - generic [ref=e1054] [cursor=pointer]: "3"
+                - generic [ref=e1055] [cursor=pointer]: "4"
+                - generic [ref=e1056] [cursor=pointer]: "5"
+                - generic [ref=e1057] [cursor=pointer]: "6"
+                - generic [ref=e1058] [cursor=pointer]: "7"
+                - generic [ref=e1059] [cursor=pointer]: "8"
+                - generic [ref=e1060] [cursor=pointer]: "9"
+                - generic [ref=e1061] [cursor=pointer]: ⓿
+                - generic [ref=e1062] [cursor=pointer]: ❶
+                - generic [ref=e1063] [cursor=pointer]: ❷
+                - generic [ref=e1064] [cursor=pointer]: ❸
+                - generic [ref=e1065] [cursor=pointer]: ❹
+                - generic [ref=e1066] [cursor=pointer]: ❺
+                - generic [ref=e1067] [cursor=pointer]: ❻
+                - generic [ref=e1068] [cursor=pointer]: ❼
+                - generic [ref=e1069] [cursor=pointer]: ❽
+                - generic [ref=e1070] [cursor=pointer]: ❾
+                - generic [ref=e1071] [cursor=pointer]: "0"
+                - generic [ref=e1072] [cursor=pointer]: "1"
+                - generic [ref=e1073] [cursor=pointer]: "2"
+                - generic [ref=e1074] [cursor=pointer]: "3"
+                - generic [ref=e1075] [cursor=pointer]: "4"
+                - generic [ref=e1076] [cursor=pointer]: "5"
+                - generic [ref=e1077] [cursor=pointer]: "6"
+                - generic [ref=e1078] [cursor=pointer]: "7"
+                - generic [ref=e1079] [cursor=pointer]: "8"
+                - generic [ref=e1080] [cursor=pointer]: "9"
+                - generic [ref=e1081] [cursor=pointer]: "0"
+                - generic [ref=e1082] [cursor=pointer]: "1"
+                - generic [ref=e1083] [cursor=pointer]: "2"
+                - generic [ref=e1084] [cursor=pointer]: "3"
+                - generic [ref=e1085] [cursor=pointer]: "4"
+                - generic [ref=e1086] [cursor=pointer]: "5"
+                - generic [ref=e1087] [cursor=pointer]: "6"
+                - generic [ref=e1088] [cursor=pointer]: "7"
+                - generic [ref=e1089] [cursor=pointer]: "8"
+                - generic [ref=e1090] [cursor=pointer]: "9"
+                - generic [ref=e1091] [cursor=pointer]: "0"
+                - generic [ref=e1092] [cursor=pointer]: "1"
+                - generic [ref=e1093] [cursor=pointer]: "2"
+                - generic [ref=e1094] [cursor=pointer]: "3"
+                - generic [ref=e1095] [cursor=pointer]: "4"
+                - generic [ref=e1096] [cursor=pointer]: "5"
+                - generic [ref=e1097] [cursor=pointer]: "6"
+                - generic [ref=e1098] [cursor=pointer]: "7"
+                - generic [ref=e1099] [cursor=pointer]: "8"
+                - generic [ref=e1100] [cursor=pointer]: "9"
+                - generic [ref=e1101] [cursor=pointer]: "0"
+                - generic [ref=e1102] [cursor=pointer]: "1"
+                - generic [ref=e1103] [cursor=pointer]: "2"
+                - generic [ref=e1104] [cursor=pointer]: "3"
+                - generic [ref=e1105] [cursor=pointer]: "4"
+                - generic [ref=e1106] [cursor=pointer]: "5"
+                - generic [ref=e1107] [cursor=pointer]: "6"
+                - generic [ref=e1108] [cursor=pointer]: "7"
+                - generic [ref=e1109] [cursor=pointer]: "8"
+                - generic [ref=e1110] [cursor=pointer]: "9"
+                - generic [ref=e1111] [cursor=pointer]: ฿
+                - generic [ref=e1112] [cursor=pointer]: ₿
+                - generic [ref=e1113] [cursor=pointer]: ¢
+                - generic [ref=e1114] [cursor=pointer]: ₢
+                - generic [ref=e1115] [cursor=pointer]: ¤
+                - generic [ref=e1116] [cursor=pointer]: $
+                - generic [ref=e1117] [cursor=pointer]: €
+                - generic [ref=e1118] [cursor=pointer]: ₣
+                - generic [ref=e1119] [cursor=pointer]: ₲
+                - generic [ref=e1120] [cursor=pointer]: ₴
+                - generic [ref=e1121] [cursor=pointer]: ₭
+                - generic [ref=e1122] [cursor=pointer]: ₾
+                - generic [ref=e1123] [cursor=pointer]: ₤
+                - generic [ref=e1124] [cursor=pointer]: ₼
+                - generic [ref=e1125] [cursor=pointer]: ₥
+                - generic [ref=e1126] [cursor=pointer]: ₦
+                - generic [ref=e1127] [cursor=pointer]: ₧
+                - generic [ref=e1128] [cursor=pointer]: ₱
+                - generic [ref=e1129] [cursor=pointer]: ₽
+                - generic [ref=e1130] [cursor=pointer]: ₨
+                - generic [ref=e1131] [cursor=pointer]: ₹
+                - generic [ref=e1132] [cursor=pointer]: £
+                - generic [ref=e1133] [cursor=pointer]: ₸
+                - generic [ref=e1134] [cursor=pointer]: ₮
+                - generic [ref=e1135] [cursor=pointer]: ₩
+                - generic [ref=e1136] [cursor=pointer]: ¥
+                - generic [ref=e1137] [cursor=pointer]: ￠
+                - generic [ref=e1138] [cursor=pointer]: ￦
+                - generic [ref=e1139] [cursor=pointer]: ₫
+                - generic [ref=e1140] [cursor=pointer]: ₵
+                - generic [ref=e1141] [cursor=pointer]: ₺
+                - generic [ref=e1142] [cursor=pointer]: ₡
+                - generic [ref=e1143] [cursor=pointer]: ↑
+                - generic [ref=e1144] [cursor=pointer]: ↗
+                - generic [ref=e1145] [cursor=pointer]: →
+                - generic [ref=e1146] [cursor=pointer]: ↘
+                - generic [ref=e1147] [cursor=pointer]: ↓
+                - generic [ref=e1148] [cursor=pointer]: ↙
+                - generic [ref=e1149] [cursor=pointer]: ←
+                - generic [ref=e1150] [cursor=pointer]: ↖
+                - generic [ref=e1151] [cursor=pointer]: ↔
+                - generic [ref=e1152] [cursor=pointer]: ↕
+                - generic [ref=e1153] [cursor=pointer]: ↤
+                - generic [ref=e1154] [cursor=pointer]: ↥
+                - generic [ref=e1155] [cursor=pointer]: ↦
+                - generic [ref=e1156] [cursor=pointer]: ↧
+                - generic [ref=e1157] [cursor=pointer]: ⇤
+                - generic [ref=e1158] [cursor=pointer]: ⇥
+                - generic [ref=e1159] [cursor=pointer]: ↩
+                - generic [ref=e1160] [cursor=pointer]: ↪
+                - generic [ref=e1161] [cursor=pointer]: ↺
+                - generic [ref=e1162] [cursor=pointer]: ↻
+                - generic [ref=e1163] [cursor=pointer]: ⇅
+                - generic [ref=e1164] [cursor=pointer]: ⇈
+                - generic [ref=e1165] [cursor=pointer]: ⇉
+                - generic [ref=e1166] [cursor=pointer]: ⇊
+                - generic [ref=e1167] [cursor=pointer]: ⇇
+                - generic [ref=e1168] [cursor=pointer]: ■
+                - generic [ref=e1169] [cursor=pointer]: □
+                - generic [ref=e1170] [cursor=pointer]: ●
+                - generic [ref=e1171] [cursor=pointer]: ○
+                - generic [ref=e1172] [cursor=pointer]: ◊
+                - generic [ref=e1173] [cursor=pointer]: .
+                - generic [ref=e1174] [cursor=pointer]: ","
+                - generic [ref=e1175] [cursor=pointer]: ":"
+                - generic [ref=e1176] [cursor=pointer]: ;
+                - generic [ref=e1177] [cursor=pointer]: …
+                - generic [ref=e1178] [cursor=pointer]: "!"
+                - generic [ref=e1179] [cursor=pointer]: ¡
+                - generic [ref=e1180] [cursor=pointer]: "?"
+                - generic [ref=e1181] [cursor=pointer]: ¿
+                - generic [ref=e1182] [cursor=pointer]: ·
+                - generic [ref=e1183] [cursor=pointer]: •
+                - generic [ref=e1184] [cursor=pointer]: "*"
+                - generic [ref=e1185] [cursor=pointer]: ⁕
+                - generic [ref=e1186] [cursor=pointer]: "#"
+                - generic [ref=e1187] [cursor=pointer]: /
+                - generic [ref=e1188] [cursor=pointer]: \
+                - generic [ref=e1189] [cursor=pointer]: "-"
+                - generic [ref=e1190] [cursor=pointer]: –
+                - generic [ref=e1191] [cursor=pointer]: —
+                - generic [ref=e1192] [cursor=pointer]: _
+                - generic [ref=e1193] [cursor=pointer]: /
+                - generic [ref=e1194] [cursor=pointer]: (
+                - generic [ref=e1195] [cursor=pointer]: )
+                - generic [ref=e1196] [cursor=pointer]: "{"
+                - generic [ref=e1197] [cursor=pointer]: "}"
+                - generic [ref=e1198] [cursor=pointer]: "["
+                - generic [ref=e1199] [cursor=pointer]: "]"
+                - generic [ref=e1200] [cursor=pointer]: 〚
+                - generic [ref=e1201] [cursor=pointer]: 〛
+                - generic [ref=e1202] [cursor=pointer]: ‚
+                - generic [ref=e1203] [cursor=pointer]: „
+                - generic [ref=e1204] [cursor=pointer]: “
+                - generic [ref=e1205] [cursor=pointer]: ”
+                - generic [ref=e1206] [cursor=pointer]: ‘
+                - generic [ref=e1207] [cursor=pointer]: ’
+                - generic [ref=e1208] [cursor=pointer]: «
+                - generic [ref=e1209] [cursor=pointer]: »
+                - generic [ref=e1210] [cursor=pointer]: ‹
+                - generic [ref=e1211] [cursor=pointer]: ›
+                - generic [ref=e1212] [cursor=pointer]: "\""
+                - generic [ref=e1213] [cursor=pointer]: "'"
+                - generic [ref=e1214] [cursor=pointer]: "@"
+                - generic [ref=e1215] [cursor=pointer]: "&"
+                - generic [ref=e1216] [cursor=pointer]: ¶
+                - generic [ref=e1217] [cursor=pointer]: §
+                - generic [ref=e1218] [cursor=pointer]: ©
+                - generic [ref=e1219] [cursor=pointer]: ®
+                - generic [ref=e1220] [cursor=pointer]: ™
+                - generic [ref=e1221] [cursor=pointer]: °
+                - generic [ref=e1222] [cursor=pointer]: "|"
+                - generic [ref=e1223] [cursor=pointer]: ¦
+                - generic [ref=e1224] [cursor=pointer]: †
+                - generic [ref=e1225] [cursor=pointer]: ‡
+                - generic [ref=e1226] [cursor=pointer]: №
+                - generic [ref=e1227] [cursor=pointer]: ☹
+                - generic [ref=e1228] [cursor=pointer]: ☺
+                - generic [ref=e1229] [cursor=pointer]: ✳
+                - generic [ref=e1230] [cursor=pointer]: µ
+                - generic [ref=e1231] [cursor=pointer]: ª
+                - generic [ref=e1232] [cursor=pointer]: º
+                - generic [ref=e1233] [cursor=pointer]: 
+                - generic [ref=e1234] [cursor=pointer]: +
+                - generic [ref=e1235] [cursor=pointer]: −
+                - generic [ref=e1236] [cursor=pointer]: ×
+                - generic [ref=e1237] [cursor=pointer]: ÷
+                - generic [ref=e1238] [cursor=pointer]: =
+                - generic [ref=e1239] [cursor=pointer]: ≠
+                - generic [ref=e1240] [cursor=pointer]: ">"
+                - generic [ref=e1241] [cursor=pointer]: <
+                - generic [ref=e1242] [cursor=pointer]: ≥
+                - generic [ref=e1243] [cursor=pointer]: ≤
+                - generic [ref=e1244] [cursor=pointer]: ±
+                - generic [ref=e1245] [cursor=pointer]: ≈
+                - generic [ref=e1246] [cursor=pointer]: "~"
+                - generic [ref=e1247] [cursor=pointer]: ¬
+                - generic [ref=e1248] [cursor=pointer]: ^
+                - generic [ref=e1249] [cursor=pointer]: ∅
+                - generic [ref=e1250] [cursor=pointer]: ∏
+                - generic [ref=e1251] [cursor=pointer]: ∑
+                - generic [ref=e1252] [cursor=pointer]: "%"
+                - generic [ref=e1253] [cursor=pointer]: ‰
+                - generic [ref=e1254] [cursor=pointer]: ℀
+                - generic [ref=e1255] [cursor=pointer]: ℅
+                - generic [ref=e1256] [cursor=pointer]: ℆
+                - generic [ref=e1257] [cursor=pointer]: ⅟
+                - generic [ref=e1258] [cursor=pointer]: ½
+                - generic [ref=e1259] [cursor=pointer]: ↉
+                - generic [ref=e1260] [cursor=pointer]: ⅓
+                - generic [ref=e1261] [cursor=pointer]: ⅔
+                - generic [ref=e1262] [cursor=pointer]: ¼
+                - generic [ref=e1263] [cursor=pointer]: ¾
+                - generic [ref=e1264] [cursor=pointer]: ⅕
+                - generic [ref=e1265] [cursor=pointer]: ⅖
+                - generic [ref=e1266] [cursor=pointer]: ⅗
+                - generic [ref=e1267] [cursor=pointer]: ⅘
+                - generic [ref=e1268] [cursor=pointer]: ⅙
+                - generic [ref=e1269] [cursor=pointer]: ⅚
+                - generic [ref=e1270] [cursor=pointer]: ⅐
+                - generic [ref=e1271] [cursor=pointer]: ⅛
+                - generic [ref=e1272] [cursor=pointer]: ⅜
+                - generic [ref=e1273] [cursor=pointer]: ⅝
+                - generic [ref=e1274] [cursor=pointer]: ⅞
+                - generic [ref=e1275] [cursor=pointer]: ⅑
+                - generic [ref=e1276] [cursor=pointer]: ⅒
+                - generic [ref=e1277] [cursor=pointer]: 🅐
+                - generic [ref=e1278] [cursor=pointer]: 🅑
+                - generic [ref=e1279] [cursor=pointer]: 🅒
+                - generic [ref=e1280] [cursor=pointer]: 🅓
+                - generic [ref=e1281] [cursor=pointer]: 🅔
+                - generic [ref=e1282] [cursor=pointer]: 🅕
+                - generic [ref=e1283] [cursor=pointer]: 🅖
+                - generic [ref=e1284] [cursor=pointer]: 🅗
+                - generic [ref=e1285] [cursor=pointer]: 🅘
+                - generic [ref=e1286] [cursor=pointer]: 🅙
+                - generic [ref=e1287] [cursor=pointer]: 🅚
+                - generic [ref=e1288] [cursor=pointer]: 🅛
+                - generic [ref=e1289] [cursor=pointer]: 🅜
+                - generic [ref=e1290] [cursor=pointer]: 🅝
+                - generic [ref=e1291] [cursor=pointer]: 🅞
+                - generic [ref=e1292] [cursor=pointer]: 🅟
+                - generic [ref=e1293] [cursor=pointer]: 🅠
+                - generic [ref=e1294] [cursor=pointer]: 🅡
+                - generic [ref=e1295] [cursor=pointer]: 🅢
+                - generic [ref=e1296] [cursor=pointer]: 🅣
+                - generic [ref=e1297] [cursor=pointer]: 🅤
+                - generic [ref=e1298] [cursor=pointer]: 🅥
+                - generic [ref=e1299] [cursor=pointer]: 🅦
+                - generic [ref=e1300] [cursor=pointer]: 🅧
+                - generic [ref=e1301] [cursor=pointer]: 🅨
+                - generic [ref=e1302] [cursor=pointer]: 🅩
+                - generic [ref=e1303] [cursor=pointer]: A
+                - generic [ref=e1304] [cursor=pointer]: B
+                - generic [ref=e1305] [cursor=pointer]: C
+                - generic [ref=e1306] [cursor=pointer]: D
+                - generic [ref=e1307] [cursor=pointer]: E
+                - generic [ref=e1308] [cursor=pointer]: F
+                - generic [ref=e1309] [cursor=pointer]: G
+                - generic [ref=e1310] [cursor=pointer]: H
+                - generic [ref=e1311] [cursor=pointer]: I
+                - generic [ref=e1312] [cursor=pointer]: J
+                - generic [ref=e1313] [cursor=pointer]: K
+                - generic [ref=e1314] [cursor=pointer]: L
+                - generic [ref=e1315] [cursor=pointer]: M
+                - generic [ref=e1316] [cursor=pointer]: "N"
+                - generic [ref=e1317] [cursor=pointer]: O
+                - generic [ref=e1318] [cursor=pointer]: P
+                - generic [ref=e1319] [cursor=pointer]: R
+                - generic [ref=e1320] [cursor=pointer]: Q
+                - generic [ref=e1321] [cursor=pointer]: S
+                - generic [ref=e1322] [cursor=pointer]: T
+                - generic [ref=e1323] [cursor=pointer]: U
+                - generic [ref=e1324] [cursor=pointer]: V
+                - generic [ref=e1325] [cursor=pointer]: W
+                - generic [ref=e1326] [cursor=pointer]: X
+                - generic [ref=e1327] [cursor=pointer]: "Y"
+                - generic [ref=e1328] [cursor=pointer]: Z
+                - generic [ref=e1329] [cursor=pointer]: A
+                - generic [ref=e1330] [cursor=pointer]: B
+                - generic [ref=e1331] [cursor=pointer]: C
+                - generic [ref=e1332] [cursor=pointer]: D
+                - generic [ref=e1333] [cursor=pointer]: E
+                - generic [ref=e1334] [cursor=pointer]: F
+                - generic [ref=e1335] [cursor=pointer]: G
+                - generic [ref=e1336] [cursor=pointer]: H
+                - generic [ref=e1337] [cursor=pointer]: I
+                - generic [ref=e1338] [cursor=pointer]: J
+                - generic [ref=e1339] [cursor=pointer]: K
+                - generic [ref=e1340] [cursor=pointer]: L
+                - generic [ref=e1341] [cursor=pointer]: M
+                - generic [ref=e1342] [cursor=pointer]: "N"
+                - generic [ref=e1343] [cursor=pointer]: O
+                - generic [ref=e1344] [cursor=pointer]: P
+                - generic [ref=e1345] [cursor=pointer]: R
+                - generic [ref=e1346] [cursor=pointer]: Q
+                - generic [ref=e1347] [cursor=pointer]: S
+                - generic [ref=e1348] [cursor=pointer]: T
+                - generic [ref=e1349] [cursor=pointer]: U
+                - generic [ref=e1350] [cursor=pointer]: V
+                - generic [ref=e1351] [cursor=pointer]: W
+                - generic [ref=e1352] [cursor=pointer]: X
+                - generic [ref=e1353] [cursor=pointer]: "Y"
+                - generic [ref=e1354] [cursor=pointer]: Z
+                - generic [ref=e1355] [cursor=pointer]: A
+                - generic [ref=e1356] [cursor=pointer]: B
+                - generic [ref=e1357] [cursor=pointer]: C
+                - generic [ref=e1358] [cursor=pointer]: D
+                - generic [ref=e1359] [cursor=pointer]: E
+                - generic [ref=e1360] [cursor=pointer]: F
+                - generic [ref=e1361] [cursor=pointer]: G
+                - generic [ref=e1362] [cursor=pointer]: H
+                - generic [ref=e1363] [cursor=pointer]: I
+                - generic [ref=e1364] [cursor=pointer]: J
+                - generic [ref=e1365] [cursor=pointer]: K
+                - generic [ref=e1366] [cursor=pointer]: L
+                - generic [ref=e1367] [cursor=pointer]: M
+                - generic [ref=e1368] [cursor=pointer]: "N"
+                - generic [ref=e1369] [cursor=pointer]: O
+                - generic [ref=e1370] [cursor=pointer]: P
+                - generic [ref=e1371] [cursor=pointer]: R
+                - generic [ref=e1372] [cursor=pointer]: Q
+                - generic [ref=e1373] [cursor=pointer]: S
+                - generic [ref=e1374] [cursor=pointer]: T
+                - generic [ref=e1375] [cursor=pointer]: U
+                - generic [ref=e1376] [cursor=pointer]: V
+                - generic [ref=e1377] [cursor=pointer]: W
+                - generic [ref=e1378] [cursor=pointer]: X
+                - generic [ref=e1379] [cursor=pointer]: "Y"
+                - generic [ref=e1380] [cursor=pointer]: Z
+                - generic [ref=e1381] [cursor=pointer]: A
+                - generic [ref=e1382] [cursor=pointer]: B
+                - generic [ref=e1383] [cursor=pointer]: C
+                - generic [ref=e1384] [cursor=pointer]: D
+                - generic [ref=e1385] [cursor=pointer]: E
+                - generic [ref=e1386] [cursor=pointer]: F
+                - generic [ref=e1387] [cursor=pointer]: G
+                - generic [ref=e1388] [cursor=pointer]: H
+                - generic [ref=e1389] [cursor=pointer]: I
+                - generic [ref=e1390] [cursor=pointer]: J
+                - generic [ref=e1391] [cursor=pointer]: K
+                - generic [ref=e1392] [cursor=pointer]: L
+                - generic [ref=e1393] [cursor=pointer]: M
+                - generic [ref=e1394] [cursor=pointer]: "N"
+                - generic [ref=e1395] [cursor=pointer]: O
+                - generic [ref=e1396] [cursor=pointer]: P
+                - generic [ref=e1397] [cursor=pointer]: R
+                - generic [ref=e1398] [cursor=pointer]: Q
+                - generic [ref=e1399] [cursor=pointer]: S
+                - generic [ref=e1400] [cursor=pointer]: T
+                - generic [ref=e1401] [cursor=pointer]: U
+                - generic [ref=e1402] [cursor=pointer]: V
+                - generic [ref=e1403] [cursor=pointer]: W
+                - generic [ref=e1404] [cursor=pointer]: X
+                - generic [ref=e1405] [cursor=pointer]: "Y"
+                - generic [ref=e1406] [cursor=pointer]: Z
+              - generic:
+                - generic:
+                  - generic: Cap height
+                  - generic: X height
+                - generic:
+                  - generic: Baseline
+                  - generic: Descender
+                - generic: č
+      - generic [ref=e1407]:
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+        - generic: a
+    - generic [ref=e1408]:
+      - generic [ref=e1409]:
+        - generic [ref=e1410]: ● Widths, weights & variable font
+        - generic [ref=e1413]:
+          - generic [ref=e1414]: Design Space
+          - generic [ref=e1417]: Exat comes in seven weights, ranging from Extra Light to Black. We expanded the system to the Condensed, Normal, and Wide subfamilies to further enhance its versatility. This makes for a total of 21 carefully crafted styles that retain a print-like quality on account of their tight spacing and refined curves. The variable font technology provides users with maximum control in choosing the exact type—fit for any setting.
+        - generic [ref=e1420]:
+          - list [ref=e1423]:
+            - listitem [ref=e1424] [cursor=pointer]:
+              - text: ●
+              - generic [ref=e1425]: Extra Light Condensed
+            - listitem [ref=e1426] [cursor=pointer]:
+              - text: ●
+              - generic [ref=e1427]: Light Condensed
+            - listitem [ref=e1428] [cursor=pointer]:
+              - text: ●
+              - generic [ref=e1429]: Regular Condensed
+            - listitem [ref=e1430] [cursor=pointer]:
+              - text: ●
+              - generic [ref=e1431]: Medium Condensed
+            - listitem [ref=e1432] [cursor=pointer]:
+              - text: ●
+              - generic [ref=e1433]: Bold Condensed
+            - listitem [ref=e1434] [cursor=pointer]:
+              - text: ●
+              - generic [ref=e1435]: Extra Bold Condensed
+            - listitem [ref=e1436] [cursor=pointer]:
+              - text: ●
+              - generic [ref=e1437]: Black Condensed
+            - listitem [ref=e1438] [cursor=pointer]:
+              - text: ●
+              - generic [ref=e1439]: Extra Light
+            - listitem [ref=e1440] [cursor=pointer]:
+              - text: ●
+              - generic [ref=e1441]: Light
+            - listitem [ref=e1442] [cursor=pointer]:
+              - text: ●
+              - generic [ref=e1443]: Regular
+            - listitem [ref=e1444] [cursor=pointer]:
+              - text: ●
+              - generic [ref=e1445]: Medium
+            - listitem [ref=e1446] [cursor=pointer]:
+              - text: ●
+              - generic [ref=e1447]: Bold
+            - listitem [ref=e1448] [cursor=pointer]:
+              - text: ●
+              - generic [ref=e1449]: Extra Bold
+            - listitem [ref=e1450] [cursor=pointer]:
+              - text: ●
+              - generic [ref=e1451]: Black
+            - listitem [ref=e1452] [cursor=pointer]:
+              - text: ●
+              - generic [ref=e1453]: Extra Light Wide
+            - listitem [ref=e1454] [cursor=pointer]:
+              - text: ●
+              - generic [ref=e1455]: Light Wide
+            - listitem [ref=e1456] [cursor=pointer]:
+              - text: ●
+              - generic [ref=e1457]: Regular Wide
+            - listitem [ref=e1458] [cursor=pointer]:
+              - text: ●
+              - generic [ref=e1459]: Medium Wide
+            - listitem [ref=e1460] [cursor=pointer]:
+              - text: ●
+              - generic [ref=e1461]: Bold Wide
+            - listitem [ref=e1462] [cursor=pointer]:
+              - text: ●
+              - generic [ref=e1463]: Extra Bold Wide
+            - listitem [ref=e1464] [cursor=pointer]:
+              - text: ●
+              - generic [ref=e1465]: Black Wide
+          - generic: Rẽ
+      - generic [ref=e1467]:
+        - generic [ref=e1468]:
+          - generic [ref=e1469]: ● Condensed
+          - generic [ref=e1471]:
+            - generic [ref=e1472]: Fonts frame form, clarity, and balance.
+            - generic [ref=e1473]: Fonts frame form, clarity, and balance.
+            - generic [ref=e1474]: Fonts frame form, clarity, and balance.
+            - generic [ref=e1475]: Fonts frame form, clarity, and balance.
+            - generic [ref=e1476]: Fonts frame form, clarity, and balance.
+            - generic [ref=e1477]: Fonts frame form, clarity, and balance.
+            - generic [ref=e1478]: Fonts frame form, clarity, and balance.
+        - generic [ref=e1479]:
+          - generic [ref=e1480]: ● Standard
+          - generic [ref=e1482]:
+            - generic [ref=e1483]: Fonts frame form, clarity, and balance.
+            - generic [ref=e1484]: Fonts frame form, clarity, and balance.
+            - generic [ref=e1485]: Fonts frame form, clarity, and balance.
+            - generic [ref=e1486]: Fonts frame form, clarity, and balance.
+            - generic [ref=e1487]: Fonts frame form, clarity, and balance.
+            - generic [ref=e1488]: Fonts frame form, clarity, and balance.
+            - generic [ref=e1489]: Fonts frame form, clarity, and balance.
+        - generic [ref=e1490]:
+          - generic [ref=e1491]: ● Wide
+          - generic [ref=e1493]:
+            - generic [ref=e1494]: Fonts frame form, clarity, and balance.
+            - generic [ref=e1495]: Fonts frame form, clarity, and balance.
+            - generic [ref=e1496]: Fonts frame form, clarity, and balance.
+            - generic [ref=e1497]: Fonts frame form, clarity, and balance.
+            - generic [ref=e1498]: Fonts frame form, clarity, and balance.
+            - generic [ref=e1499]: Fonts frame form, clarity, and balance.
+            - generic [ref=e1500]: Fonts frame form, clarity, and balance.
+      - generic [ref=e1502]:
+        - generic [ref=e1609]: In modernist graphic design, artists often sought to depict motion by using dynamic compositions, lines, and abstract forms that conveyed energy and movement. Inspired by advancements in technology and the fast-paced rhythm of modern life, many modernists aimed to capture the speed and dynamism of the era. This is evident in works from movements like Futurism, where diagonal lines, repetitive patterns, and overlapping shapes were employed to evoke a sense of motion and acceleration. The idea of motion was further explored in Bauhaus graphic design, which used geometric forms and asymmetry to create visual tension and flow.
+        - img "example" [ref=e1620]
+        - generic [ref=e1623]:
+          - generic [ref=e1624]: This approach can be closely linked to contemporary motion design, where the principles of rhythm, flow, and dynamism are translated into animated graphics.
+          - generic [ref=e1625]: Just as modernist designs aimed to imply movement in static media, motion design takes these ideas a step further by bringing them to life through animation, transforming visual elements into dynamic experiences. While modernist artists relied on lines, shapes, and composition to create the illusion of motion on a flat, static surface, motion design builds upon these principles by incorporating time as a key dimension. This allows designers to manipulate how elements move, interact, and evolve over time, adding layers of meaning and engagement that static visuals cannot achieve.
+      - generic [ref=e1626]:
+        - img "ex" [ref=e1628]
+        - img "ex" [ref=e1630]
+        - img "ex" [ref=e1632]
+        - img "ex" [ref=e1634]
+        - img "ex" [ref=e1636]
+        - img "ex" [ref=e1638]
+        - img "ex" [ref=e1640]
+        - img "ex" [ref=e1642]
+        - img "ex" [ref=e1644]
+        - img "ex" [ref=e1646]
+        - img "ex" [ref=e1648]
+        - img "ex" [ref=e1650]
+        - img "ex" [ref=e1652]
+        - img "ex" [ref=e1654]
+        - img "ex" [ref=e1656]
+    - generic [ref=e1657]:
+      - generic [ref=e1658]:
+        - generic [ref=e1659]: ● Customisation with alternates
+        - generic [ref=e1662]:
+          - generic [ref=e1663]: Stylistic sets
+          - generic [ref=e1666]: Inspired by the modernist era and local Croatian graphic design quirks—such as modified thin accents—we developed a stylistic set that can turn diacritics, punctuation, and even symbols into their thinner alternates. There is a substitute shape for the lowercase letter “a”, as well as options to place letters and numbers into squares and circles.
+        - generic [ref=e1669]:
+          - generic [ref=e1671]:
+            - generic [ref=e1672]: Thin Alternates
+            - generic [ref=e1673]: With this unique stylistic set you're able to transform all accents and symbols into thin alternatives.
+          - generic [ref=e1675] [cursor=pointer]:
+            - img "example" [ref=e1676]
+            - img "example" [ref=e1677]
+          - generic [ref=e1679] [cursor=pointer]:
+            - img "example" [ref=e1680]
+            - img "example" [ref=e1681]
+          - generic [ref=e1684] [cursor=pointer]:
+            - img "example" [ref=e1685]
+            - img "example" [ref=e1686]
+          - generic [ref=e1692] [cursor=pointer]:
+            - img "example" [ref=e1693]
+            - img "example" [ref=e1694]
+          - generic [ref=e1696] [cursor=pointer]:
+            - img "example" [ref=e1697]
+            - img "example" [ref=e1698]
+          - generic [ref=e1700]:
+            - generic [ref=e1701]: Encapsulated Numbers
+            - generic [ref=e1702]: Whether you're designing a wayfinding project or making a magazine pagination, numbers inside circles and squares can often come in handy.
+          - generic [ref=e1706] [cursor=pointer]:
+            - img "example" [ref=e1707]
+            - img "example" [ref=e1708]
+          - generic [ref=e1710] [cursor=pointer]:
+            - img "example" [ref=e1711]
+            - img "example" [ref=e1712]
+          - generic [ref=e1714]:
+            - generic [ref=e1715]: Encapsulated Letters
+            - generic [ref=e1716]: For a stronger visual impact, automatically place every letter into a square or a circle. There are options with both full or empty shapes.
+          - generic [ref=e1718] [cursor=pointer]:
+            - img "example" [ref=e1719]
+            - img "example" [ref=e1720]
+          - generic [ref=e1722] [cursor=pointer]:
+            - img "example" [ref=e1723]
+            - img "example" [ref=e1724]
+          - generic [ref=e1727] [cursor=pointer]:
+            - img "example" [ref=e1728]
+            - img "example" [ref=e1729]
+          - generic [ref=e1731] [cursor=pointer]:
+            - img "example" [ref=e1732]
+            - img "example" [ref=e1733]
+          - generic [ref=e1738] [cursor=pointer]:
+            - img "example" [ref=e1739]
+            - img "example" [ref=e1740]
+          - generic [ref=e1742] [cursor=pointer]:
+            - img "example" [ref=e1743]
+            - img "example" [ref=e1744]
+          - generic [ref=e1746]:
+            - generic [ref=e1747]: Alternative a
+            - generic [ref=e1748]: When the job gets really specific, opt for a version of lowercase letter a with a tail.
+      - generic [ref=e1753]:
+        - generic [ref=e1754]: ● Smart functionality
+        - generic [ref=e1757]:
+          - generic [ref=e1758]: Open Type Features
+          - generic [ref=e1760]: "Everything you’d need when it comes to all-encompassing functionality—and then Exat can do some more: case-sensitive characteristics, language-specific features, stylistic interventions, and number-related properties, such as a slashed zero, fractions, and superior/inferior figures. Find out what Exat can do for you—it’s just a click away in the Open Type menu."
+        - list [ref=e1764]:
+          - listitem [ref=e1765] [cursor=pointer]: ● Case sensitive forms
+          - listitem [ref=e1766] [cursor=pointer]: ● Fractions
+          - listitem [ref=e1767] [cursor=pointer]: ● Numerators
+          - listitem [ref=e1768] [cursor=pointer]: ● Denominators
+          - listitem [ref=e1769] [cursor=pointer]: ● Superscript
+          - listitem [ref=e1770] [cursor=pointer]: ● Subscript
+          - listitem [ref=e1771] [cursor=pointer]: ● Tabular figures
+          - listitem [ref=e1772] [cursor=pointer]: ● Slashed zero
+          - listitem [ref=e1773] [cursor=pointer]: ● Catalan
+          - listitem [ref=e1774] [cursor=pointer]: ● Dutch
+          - listitem [ref=e1775] [cursor=pointer]: ● Romanian & Moldavian
+          - listitem [ref=e1776] [cursor=pointer]: ● Serbian
+          - listitem [ref=e1777] [cursor=pointer]: ● Bulgarian
+          - listitem [ref=e1778] [cursor=pointer]: ● Ukraininan
+      - generic [ref=e1860]:
+        - generic [ref=e1862]:
+          - generic [ref=e1863]: Do bạch kim rất quý nên sẽ dùng để lắp vô xương.
+          - generic [ref=e1864]: "Language: Vietnameese"
+        - generic [ref=e1866]:
+          - generic [ref=e1867]: Ó, náhlý déšť již zvířil prach a čilá laň teď běží s houfcem gazel k úkrytům.
+          - generic [ref=e1868]: "Language: Czech"
+        - generic [ref=e1870]:
+          - generic [ref=e1871]: Høj bly gom vandt fræk sexquiz på wc.
+          - generic [ref=e1872]: "Language: Danish"
+        - generic [ref=e1874]:
+          - generic [ref=e1875]: В чащах юга жил бы цитрус? Да, но фальшивый экземпляр!
+          - generic [ref=e1876]: "Language: Russian"
+        - generic [ref=e1878]:
+          - generic [ref=e1879]: Jó foxim és don Quijote húszwattos lámpánál ülve egy pár bűvös cipőt készít.
+          - generic [ref=e1880]: "Language: Hungarian"
+        - generic [ref=e1882]:
+          - generic [ref=e1883]: Victor jagt zwölf Boxkämpfer quer über den großen Sylter Deich.
+          - generic [ref=e1884]: "Language: German"
+        - generic [ref=e1886]:
+          - generic [ref=e1887]: Do bạch kim rất quý nên sẽ dùng để lắp vô xương.
+          - generic [ref=e1888]: "Language: Vietnameese"
+    - generic [ref=e1890]:
+      - generic [ref=e1891]: ● Two scripts, over 430 languages
+      - generic [ref=e1894]:
+        - generic [ref=e1895]: Language Support
+        - generic [ref=e1898]: The character set supports over 430 languages. It covers Christoph Koeberlin’s Latin M character set, standard for Latin-based languages. When it comes to the Cyrillic script, Exat supports the Adobe Extended Cyrillic Glyph set for Russian, Belarussian, Bulgarian, Ukrainian, Serbian, and Macedonian.
+      - generic [ref=e1903]:
+        - generic [ref=e1904] [cursor=pointer]
+        - generic [ref=e1907] [cursor=pointer]
+  - contentinfo [ref=e1913]:
+    - generic [ref=e1914]:
+      - link "Get Exat →" [ref=e1918] [cursor=pointer]:
+        - /url: https://hottype.co/fonts/exat
+        - generic [ref=e1919]: Get Exat
+        - generic [ref=e1920]: →
+      - generic [ref=e1923]:
+        - generic [ref=e1924]:
+          - generic [ref=e1925]:
+            - img "logo" [ref=e1926]
+            - text: Hot Type © 2025, All rights reserved.
+          - generic [ref=e1927]:
+            - link "Privacy Policy" [ref=e1928] [cursor=pointer]:
+              - /url: https://hottype.co/info
+            - link "Instagram" [ref=e1929] [cursor=pointer]:
+              - /url: https://www.instagram.com/hottypeco/
+        - generic [ref=e1931]:
+          - text: Designed by
+          - link "Studio Size" [ref=e1932] [cursor=pointer]:
+            - /url: https://studio-size.com/
+          - text: ", developed by"
+          - link "RISE2 Studio" [ref=e1933] [cursor=pointer]:
+            - /url: https://rise2.studio/

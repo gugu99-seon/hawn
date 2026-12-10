@@ -1,0 +1,261 @@
+- generic [active] [ref=f1e1]:
+  - banner:
+    - generic:
+      - generic:
+        - button "Search toggle" [ref=f1e2] [cursor=pointer]
+        - link "Made Thought — Global Creative Office logo" [ref=f1e8] [cursor=pointer]:
+          - /url: https://madethought.com
+        - button "Navigation toggle" [ref=f1e11] [cursor=pointer]
+  - generic [ref=f1e15]:
+    - main [ref=f1e16]:
+      - generic [ref=f1e17]:
+        - region "masthead-work" [ref=f1e18]:
+          - img "MADE_THOUGHT_NOTHING_TECH_HERO_1" [ref=f1e22]
+          - generic [ref=f1e24]:
+            - heading "Nothing Tech" [level=1] [ref=f1e25]
+            - heading "Human connection at the heart of a global launch campaign" [level=2] [ref=f1e26]
+            - link "Campaign & Content" [ref=f1e28] [cursor=pointer]:
+              - /url: https://madethought.com/work/disciplines/campaign-content/
+        - region "media-carousel" [ref=f1e29]:
+          - figure [ref=f1e30]:
+            - img "MADE_THOUGHT_NOTHING_TECH_HERO_1" [ref=f1e38]
+        - region "lede" [ref=f1e39]:
+          - generic [ref=f1e41]:
+            - paragraph [ref=f1e43]: Nothing wants you to be energised by your smartphone, not attached to it. In an age of endless scrolling and instant gratification, they reimagine smartphone tech so that every interaction feels more intentional, more intuitive to how users see the world. As Nothing prepared to launch Phone (2a), a challenger to the ever-present iPhone, they needed a global campaign and visual direction as distinctive as the device.
+            - button "Project Information toggle" [ref=f1e46] [cursor=pointer]: Read Deeper
+          - button [aria-hidden]:
+            - generic: Read Deeper
+        - region "media-cover" [ref=f1e47]:
+          - img "Made_Thought_Nothing_3" [ref=f1e52]
+        - region "media-cover" [ref=f1e53]:
+          - img "Made_Thought_Nothing_4" [ref=f1e58]
+        - region "media-carousel" [ref=f1e59]:
+          - figure [ref=f1e60]:
+            - img "MADE_THOUGHT_NOTHING_TECH_SECTOR" [ref=f1e68]
+        - region "media-pair" [ref=f1e69]:
+          - generic [ref=f1e70]:
+            - generic [ref=f1e72]:
+              - img "MT_Nothing-CoverA"
+            - generic [ref=f1e74]:
+              - img "MT_Nothing-Additional Image"
+        - region "media-cover" [ref=f1e75]:
+          - img "Made_Thought_Nothing_7" [ref=f1e80]
+        - region "media-carousel" [ref=f1e81]:
+          - figure [ref=f1e82]:
+            - img "MT_Nothing_12" [ref=f1e90]
+        - region "media-cover" [ref=f1e91]:
+          - img "MT_Nothing-CoverB" [ref=f1e96]
+        - region "media-cover" [ref=f1e97]:
+          - img "Made_Thought_Nothing_15" [ref=f1e102]
+        - region "media-carousel" [ref=f1e103]:
+          - figure [ref=f1e104]:
+            - img "Made_Thought_Nothing_16" [ref=f1e112]
+        - region "media-cover" [ref=f1e113]:
+          - img "Made_Thought_Nothing_17" [ref=f1e118]
+        - separator [ref=f1e119]
+        - region "index-related-work" [ref=f1e120]:
+          - generic [ref=f1e121]:
+            - article [ref=f1e123]:
+              - link "Feeld" [ref=f1e124] [cursor=pointer]:
+                - /url: https://madethought.com/work/feeld/
+                - img "MADE_THOUGHT_FEELD-Cover" [ref=f1e128]
+                - generic [ref=f1e129]:
+                  - heading "Feeld" [level=3] [ref=f1e130]
+                  - generic [ref=f1e131]: Finding joy in the future of connection
+            - article [ref=f1e133]:
+              - link "Xeros" [ref=f1e134] [cursor=pointer]:
+                - /url: https://madethought.com/work/xeros/
+                - img "MADE_THOUGHT_XEROS_HERO_MOBILE" [ref=f1e138]
+                - generic [ref=f1e139]:
+                  - heading "Xeros" [level=3] [ref=f1e140]
+                  - generic [ref=f1e141]: Giving a sustainable leader the tools to tell its story
+    - region "index-sectors" [ref=f1e142]:
+      - navigation "Work sectors" [ref=f1e144]:
+        - link "View Beauty projects" [ref=f1e146] [cursor=pointer]:
+          - /url: /work/beauty/
+          - generic [ref=f1e147]: Beauty
+        - link "View Taste projects" [ref=f1e149] [cursor=pointer]:
+          - /url: /work/taste/
+          - generic [ref=f1e150]: Taste
+        - link "View Innovation projects" [ref=f1e152] [cursor=pointer]:
+          - /url: /work/innovation/
+          - generic [ref=f1e153]: Innovation
+        - link "View Hospitality projects" [ref=f1e155] [cursor=pointer]:
+          - /url: /work/hospitality/
+          - generic [ref=f1e156]: Hospitality
+        - link "View Fashion projects" [ref=f1e158] [cursor=pointer]:
+          - /url: /work/fashion/
+          - generic [ref=f1e159]: Fashion
+        - link "View Place projects" [ref=f1e161] [cursor=pointer]:
+          - /url: /work/place/
+          - generic [ref=f1e162]: Place
+        - link "View Design projects" [ref=f1e164] [cursor=pointer]:
+          - /url: /work/design/
+          - generic [ref=f1e165]: Design
+        - link "View Culture projects" [ref=f1e167] [cursor=pointer]:
+          - /url: /work/culture/
+          - generic [ref=f1e168]: Culture
+        - link "All Work" [ref=f1e170] [cursor=pointer]:
+          - /url: https://madethought.com/work/
+        - link [ref=f1e173] [cursor=pointer]:
+          - /url: /work/beauty/
+          - generic [ref=f1e174]: Beauty
+        - link [ref=f1e176] [cursor=pointer]:
+          - /url: /work/taste/
+          - generic [ref=f1e177]: Taste
+        - link [ref=f1e179] [cursor=pointer]:
+          - /url: /work/innovation/
+          - generic [ref=f1e180]: Innovation
+        - link [ref=f1e182] [cursor=pointer]:
+          - /url: /work/hospitality/
+          - generic [ref=f1e183]: Hospitality
+        - link [ref=f1e185] [cursor=pointer]:
+          - /url: /work/fashion/
+          - generic [ref=f1e186]: Fashion
+        - link [ref=f1e188] [cursor=pointer]:
+          - /url: /work/place/
+          - generic [ref=f1e189]: Place
+        - link [ref=f1e191] [cursor=pointer]:
+          - /url: /work/design/
+          - generic [ref=f1e192]: Design
+        - link [ref=f1e194] [cursor=pointer]:
+          - /url: /work/culture/
+          - generic [ref=f1e195]: Culture
+        - link [ref=f1e197] [cursor=pointer]:
+          - /url: https://madethought.com/work/
+          - generic [ref=f1e198]: All Work
+        - link [ref=f1e200] [cursor=pointer]:
+          - /url: /work/beauty/
+          - generic [ref=f1e201]: Beauty
+        - link [ref=f1e203] [cursor=pointer]:
+          - /url: /work/taste/
+          - generic [ref=f1e204]: Taste
+        - link [ref=f1e206] [cursor=pointer]:
+          - /url: /work/innovation/
+          - generic [ref=f1e207]: Innovation
+        - link [ref=f1e209] [cursor=pointer]:
+          - /url: /work/hospitality/
+          - generic [ref=f1e210]: Hospitality
+        - link [ref=f1e212] [cursor=pointer]:
+          - /url: /work/fashion/
+          - generic [ref=f1e213]: Fashion
+        - link [ref=f1e215] [cursor=pointer]:
+          - /url: /work/place/
+          - generic [ref=f1e216]: Place
+        - link [ref=f1e218] [cursor=pointer]:
+          - /url: /work/design/
+          - generic [ref=f1e219]: Design
+        - link [ref=f1e221] [cursor=pointer]:
+          - /url: /work/culture/
+          - generic [ref=f1e222]: Culture
+        - link [ref=f1e224] [cursor=pointer]:
+          - /url: https://madethought.com/work/
+          - generic [ref=f1e225]: All Work
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - img "BEAUTY"
+        - generic:
+          - generic:
+            - generic:
+              - img "TASTE"
+        - generic:
+          - generic:
+            - generic:
+              - img "INNOVATION"
+        - generic:
+          - generic:
+            - generic:
+              - img "HOSIPITALITY"
+        - generic:
+          - generic:
+            - generic:
+              - img "MT_SARAH&SEBASTIAN"
+        - generic:
+          - generic:
+            - generic:
+              - img "PLACE"
+        - generic:
+          - generic:
+            - generic:
+              - img "DESIGN"
+        - generic:
+          - generic:
+            - generic:
+              - img "CULTURE"
+    - contentinfo [ref=f1e226]:
+      - generic [ref=f1e227]:
+        - heading "A Global Creative Office" [level=2] [ref=f1e228]
+        - generic [ref=f1e229]:
+          - generic [ref=f1e230]:
+            - generic [ref=f1e231]: 1 St John’s Ln.
+            - generic [ref=f1e232]: London
+            - generic [ref=f1e233]: 12:39:06
+          - generic [ref=f1e234]:
+            - generic [ref=f1e235]: 72 Spring St.
+            - generic [ref=f1e236]: New York
+            - generic [ref=f1e237]: 07:39:06
+      - generic [ref=f1e238]:
+        - generic [ref=f1e239]: Proudly part of
+        - link "AKQA Website" [ref=f1e240] [cursor=pointer]:
+          - /url: https://www.akqa.com
+      - navigation "Footer navigation" [ref=f1e246]:
+        - list [ref=f1e247]:
+          - listitem [ref=f1e248]:
+            - list [ref=f1e249]:
+              - listitem [ref=f1e250]:
+                - link "Ask a Question" [ref=f1e251] [cursor=pointer]:
+                  - /url: mailto:info@madethought.com?subject=Ask%20a%C2%A0Question
+              - listitem [ref=f1e252]:
+                - link "Share a Brief" [ref=f1e253] [cursor=pointer]:
+                  - /url: mailto:collaborate@madethought.com?subject=Share%20a%C2%A0Brief
+          - listitem [ref=f1e254]:
+            - list [ref=f1e255]:
+              - listitem [ref=f1e256]:
+                - link "The New Standard" [ref=f1e257] [cursor=pointer]:
+                  - /url: https://thenewstandard.group
+              - listitem [ref=f1e258]:
+                - link "Newsletter" [ref=f1e259] [cursor=pointer]:
+                  - /url: https://mailchi.mp/dedcdef3efec/made-thought-bulletin
+              - listitem [ref=f1e260]:
+                - button "Social toggle" [ref=f1e261] [cursor=pointer]:
+                  - generic [ref=f1e262]: Social
+                - generic:
+                  - link "Instagram":
+                    - /url: https://www.instagram.com/made_thought/
+                  - link "LinkedIn":
+                    - /url: https://uk.linkedin.com/company/madethought/
+          - listitem [ref=f1e266]:
+            - list [ref=f1e267]:
+              - listitem [ref=f1e268]:
+                - button "Legal toggle" [ref=f1e269] [cursor=pointer]:
+                  - generic [ref=f1e270]: Legal
+                - generic:
+                  - link "Privacy & Data":
+                    - /url: https://madethought.com/legal/privacy-data/
+                  - link "Cookies":
+                    - /url: https://madethought.com/legal/cookies/
+                  - link "Responsible Disclosure":
+                    - /url: https://madethought.com/legal/responsible-disclosure/
+              - listitem [ref=f1e274]:
+                - button "Policies toggle" [ref=f1e275] [cursor=pointer]:
+                  - generic [ref=f1e276]: Policies
+                - generic:
+                  - link "Client Privacy":
+                    - /url: https://madethought.com/policies/client-privacy/
+                  - link "Supplier Privacy":
+                    - /url: https://madethought.com/policies/supplier-privacy/
+                  - link "Recruitment Privacy":
+                    - /url: https://madethought.com/policies/recruitment-privacy/
+  - dialog "Privacy" [ref=f1e281]:
+    - generic [ref=f1e283]:
+      - generic [ref=f1e286]:
+        - text: We use cookies to offer you a better browsing experience, analyse site traffic and personalise content. Read about how we use cookies on our
+        - link "More information about your privacy, opens in a new tab" [ref=f1e287] [cursor=pointer]:
+          - /url: https://madethought.com/legal/cookies/
+          - text: Cookie Policy
+      - generic [ref=f1e289]:
+        - button "Settings, Opens the preference center dialog" [ref=f1e290] [cursor=pointer]: Settings
+        - button "Reject" [ref=f1e291] [cursor=pointer]
+        - button "Accept" [ref=f1e292] [cursor=pointer]
